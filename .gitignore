@@ -3,3 +3,6 @@ node_modules/
 
 # dist/ is intentionally COMMITTED: it holds the published library,
 # manifest.json and the gallery — everything a consumer needs with no build step.
+
+# generated Go demo artifacts (recreate: cd kaiju && go run ./cmd/headless -seed <x>)
+kaiju/out/

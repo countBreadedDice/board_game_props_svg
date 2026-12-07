@@ -35,24 +35,46 @@ Run: `npm run kaiju:mesh && npm run kaiju:export`
 | `dist/kaiju/sprites/*.png` + `sprite.json` | 4× transparent rasters of 32 curated props (card fronts/back, dice in materials: bone/obsidian/brass/jade…) + size metadata, ready for texture atlases / sprite sheets. `--all` rasters the full library. |
 | `kit/session-server.mjs` | **The protocol, running**: JSONL-over-stdio server exposing `new/act/bot/run/record/replay/state` (covered by stdio tests). Kaiju spawns it as a child process — or any WebSocket shim in front for network play. |
 
-## Phase 1 — Go prototype (the first real integration)
+## Phase 1 — Go prototype ✅ (shipped in this repo: `kaiju/`)
 
-One Kaiju scene: table plane, dice tray, one d20 entity. Go code (~150 lines):
-1. Load `d20.obj`; build textures from face groups + the exported sprite set (a tiny
-   per-face number atlas — the OBJ UVs are planar per face, so a strip texture works).
+**The Go side is now real, tested, and runs today** — everything except opening a Vulkan window:
+
+```
+kaiju/
+├── session/client.go      — JSONL-over-stdio client: New/Act/Bot/Run/Record/Replay/State
+│                             (spawns node kit/session-server.mjs; errors surface as Go errors)
+├── render/plan.go         — journal → keyframe render plan, RULES-AGNOSTIC: replays the match
+│                             through the live server and JSON-diffs each state transition
+│                             (add/remove/replace bag diffs for hands/tables)
+├── cmd/headless/          — end-to-end: go run ./cmd/headless -seed dusk-vale → plan JSON
+│                             (verified byte-identical across runs)
+└── tests                  — client e2e against the Node server, diff unit tests
+```
+
+Verified in CI-equivalent runs: Go client → Node Session (authority) → deterministic replay →
+render plan of 6 keyframes with winner attribution, byte-stable across processes.
+
+What a Kaiju scene now has to do: load `plan.json` and interpret keyframes as animations.
+Every `changes[].path` is a presentation instruction — `table[0]` replace → "card arrives at
+slot 0", `lastTrickWinner` replace → "flash trick winner", `hands[0][]` remove → "a card
+left Red's hand (keep the count, not the content!)".
+
+## Phase 2 — Kaiju scene (Go, needs the engine + SDK)
+
+One Kaiju scene: table plane, dice tray, one d20 entity. Go code (~150 lines) wiring the
+already-built packages:
+1. `scene.Load()`: `d20.obj` mesh, `sprite.json` textures (`g face_<value>` groups align with
+   `dice.json` normals for settle-to-result).
 2. At `StartMatch`: spawn `node kit/session-server.mjs`, send `{"cmd":"new","rules":"ember-duel","seed":…}`.
 3. On player input: send `{"cmd":"act"}`. For dice actions, read the response's state and
    **drive physics to land showing the authoritative value** — impulse, tumble, then a
    short constrained settle targeting the quaternion from `dice.json` for that face. Physics
    sells it; the server decides it. Add clack audio/particles on contact — pure presentation.
 4. Render state deltas: Ember Duel cards as sprites at table coords from state.
-
-## Phase 2 — full Ember Duel native
-
-Zones become table layouts; hidden information becomes "opponent hand renders face-down
-toward *you*" (the journal already tracks ownership — the server never sends hidden state
-to the wrong seat when you gate `state` per client); replay = `{"cmd":"replay"}` + fast
-re-animation of the journal.
+5. Full-game pass: zones become table layouts; hidden information becomes "opponent hand
+   renders face-down toward *you*" (the journal already tracks ownership — the server never
+   sends hidden state to the wrong seat when you gate `state` per client); replay =
+   `{"cmd":"replay"}` fed through `render.Build` for fast re-animation of the journal.
 
 ## Phase 3 — where this goes next
 
@@ -71,10 +93,15 @@ We deliberately keep Kaiju *stateless about rules* — otherwise we re-derive th
 in two languages and lose the determinism guarantee that makes replays/AI/netplay work.
 The journal seam is the whole trick: **presentation is disposable, the log is the game.**
 
-## Verify the bridge right now (no Go needed)
+## Verify the bridge right now (no Go or Vulkan needed for P0/P1)
 
 ```powershell
-echo '{"id":1,"cmd":"new","rules":"ember-duel","seed":"kaiju"}'      | node kit/session-server.mjs
-# and a scripted match + replay proof:
-npm run test    # includes the stdio handshake tests
+# scripted handshake by hand:
+echo '{"id":1,"cmd":"new","rules":"ember-duel","seed":"demo"}' | node kit/session-server.mjs
+
+# full Go pipeline — server spawn, bot match, replay, render plan (needs Go 1.26):
+cd kaiju; go test ./...; go run ./cmd/headless -seed dusk-vale   # → kaiju/out/plan-*.json
+
+# npm side:
+npm run test            # includes the stdio handshake tests (35 tests)
 ```
