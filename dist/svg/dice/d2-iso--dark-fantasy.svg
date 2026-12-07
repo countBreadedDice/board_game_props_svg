@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d2-iso--dark-fantasy bgg-die bgg-die--d2-iso" data-category="dice" data-size="25mm" data-title="d2 (Spindle)" data-type="d2-iso" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 50 50">
+  <style>
+    .d2-iso--dark-fantasy .lens-a { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d2-iso--dark-fantasy .lens-b { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d2-iso--dark-fantasy .seam { stroke: var(--mat-edge, var(--ink)); stroke-width: .8; fill: none; }
+    .d2-iso--dark-fantasy .num { font-family: var(--font-display); font-weight: 700; font-size: 7px; text-anchor: middle; dominant-baseline: central;
+      fill: var(--mat-pip, var(--ink)); }
+    .d2-iso--dark-fantasy .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse cx="25" cy="44" class="shadow" rx="17" ry="2.6"/>
+  <g id="spindle--d2-iso--dark-fantasy">
+    <path d="M7 25q18-21 18 0T7 25Z" class="lens-a"/>
+    <path d="M43 25Q25 4 25 25t18 0Z" class="lens-b"/>
+    <path d="M25 9v32" class="seam"/>
+    <text x="17" y="25" class="num">1</text>
+    <text x="33" y="25" class="num">2</text>
+  </g>
+</svg>

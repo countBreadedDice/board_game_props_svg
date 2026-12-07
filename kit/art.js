@@ -5,6 +5,8 @@
  */
 export const THEMES = {"bw-pnp":{"name":"B/W Print & Play","style":{"--paper":"#ffffff","--primary":"#000000","--primary-2":"#1a1a1a","--secondary":"#f0f0f0","--ink":"#000000","--ink-soft":"#4d4d4d","--on-primary":"#ffffff","--gold":"#000000","--font-display":"Georgia, serif","--font-body":"Verdana, Arial, sans-serif"}},"dark-fantasy":{"name":"Dark Fantasy","style":{"--paper":"#241b12","--primary":"#6b4a1f","--primary-2":"#8a5f26","--secondary":"#3a2c18","--ink":"#e8dcc0","--ink-soft":"#a89873","--on-primary":"#f3e3b8","--gold":"#c9a227","--font-display":"Georgia, 'Palatino Linotype', serif","--font-body":"Georgia, serif"}},"kids":{"name":"Kids Bright","style":{"--paper":"#fffdf2","--primary":"#ff5d8f","--primary-2":"#7b5ce6","--secondary":"#ffe066","--ink":"#2d2a32","--ink-soft":"#8a8393","--on-primary":"#ffffff","--gold":"#ff9f1c","--font-display":"'Trebuchet MS', 'Comic Sans MS', sans-serif","--font-body":"Verdana, 'Segoe UI', sans-serif"}},"minimal":{"name":"Minimal Light","style":{"--paper":"#fbfaf7","--primary":"#1f2430","--primary-2":"#39415a","--secondary":"#dde7f2","--ink":"#20242c","--ink-soft":"#6b7280","--on-primary":"#f7f8fa","--gold":"#8a8f9c","--font-display":"'Trebuchet MS', 'Segoe UI', sans-serif","--font-body":"'Segoe UI', Arial, sans-serif"}},"noir":{"name":"Noir Crimson","style":{"--paper":"#18181d","--primary":"#2a2b33","--primary-2":"#3c3d49","--secondary":"#232329","--ink":"#d8d8de","--ink-soft":"#7d7e89","--on-primary":"#eaeaf0","--gold":"#b3162b","--font-display":"Georgia, 'Times New Roman', serif","--font-body":"'Courier New', monospace"}},"scifi":{"name":"Sci-Fi Neon","style":{"--paper":"#0d1526","--primary":"#152447","--primary-2":"#20335f","--secondary":"#12203c","--ink":"#a8dcff","--ink-soft":"#5f7fa6","--on-primary":"#d9f4ff","--gold":"#00e5ff","--font-display":"Bahnschrift, 'Segoe UI', sans-serif","--font-body":"'Segoe UI', sans-serif"}}};
 
+export const MATERIALS = {"bone":{"name":"Bone","style":{"--mat-face":"#efe8d4","--mat-face2":"#e3dac2","--mat-face3":"#d8cdb0","--mat-face4":"#cfc2a3","--mat-pip":"#3c3324","--mat-pip-inv":"#efe8d4","--mat-edge":"#5a4d38","--mat-shade":"#3c3324"}},"brass":{"name":"Brass Metal","style":{"--mat-face":"#d8b34c","--mat-face2":"#c39a33","--mat-face3":"#b08a2a","--mat-face4":"#977420","--mat-pip":"#40300b","--mat-pip-inv":"#f6e9bc","--mat-edge":"#6b5312","--mat-shade":"#40300b"}},"jade":{"name":"Jade Resin","style":{"--mat-face":"#2f9e6e","--mat-face2":"#278a5e","--mat-face3":"#1f7550","--mat-face4":"#186041","--mat-pip":"#062616","--mat-pip-inv":"#eafff4","--mat-edge":"#0c3f28","--mat-shade":"#062616"}},"obsidian":{"name":"Obsidian","style":{"--mat-face":"#23262e","--mat-face2":"#1b1e25","--mat-face3":"#2c303a","--mat-face4":"#15171c","--mat-pip":"#f2f4f8","--mat-pip-inv":"#f2f4f8","--mat-edge":"#000000","--mat-shade":"#000000"}},"pearl":{"name":"Pearl Ivory","style":{"--mat-face":"#f6f3ec","--mat-face2":"#ece7dc","--mat-face3":"#e1dbcd","--mat-face4":"#d6cebc","--mat-pip":"#2b2b33","--mat-pip-inv":"#2b2b33","--mat-edge":"#9a9482","--mat-shade":"#2b2b33"}},"ruby":{"name":"Ruby Resin","style":{"--mat-face":"#b3263f","--mat-face2":"#9c1e35","--mat-face3":"#84182b","--mat-face4":"#6d1222","--mat-pip":"#2e060f","--mat-pip-inv":"#ffe9ee","--mat-edge":"#4a0d1b","--mat-shade":"#2e060f"}}};
+
 export const ART = {
   "action": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
@@ -927,13 +929,77 @@ export const ART = {
   </g>
   <text id="footer--scene--minimal" x="68" y="60.2" class="footer">· 103 ·</text>
 </svg>`,
+  "d2-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d2-iso--minimal bgg-die bgg-die--d2-iso" data-category="dice" data-size="25mm" data-title="d2 (Spindle)" data-type="d2-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .d2-iso--minimal .lens-a { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d2-iso--minimal .lens-b { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d2-iso--minimal .seam { stroke: var(--mat-edge, var(--ink)); stroke-width: .8; fill: none; }
+    .d2-iso--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 7px; text-anchor: middle; dominant-baseline: central;
+      fill: var(--mat-pip, var(--ink)); }
+    .d2-iso--minimal .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse cx="25" cy="44" class="shadow" rx="17" ry="2.6"/>
+  <g id="spindle--d2-iso--minimal">
+    <path d="M7 25q18-21 18 0T7 25Z" class="lens-a"/>
+    <path d="M43 25Q25 4 25 25t18 0Z" class="lens-b"/>
+    <path d="M25 9v32" class="seam"/>
+    <text x="17" y="25" class="num">1</text>
+    <text x="33" y="25" class="num">2</text>
+  </g>
+</svg>`,
+  "d3-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--minimal bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .d3-iso--minimal .cap { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d3-iso--minimal .band-a { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d3-iso--minimal .band-b { fill: var(--mat-face4, var(--primary-2)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .d3-iso--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 6px; text-anchor: middle; dominant-baseline: central;
+      fill: var(--mat-pip, var(--ink)); }
+    .d3-iso--minimal .num-inv { fill: var(--mat-face, var(--paper)); }
+    .d3-iso--minimal .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse cx="25" cy="45" class="shadow" rx="15" ry="2.4"/>
+  <g id="d3--d3-iso--minimal">
+    <path d="m25 30 16-8v14q0 6-7 8l-9 1Z" class="band-b"/>
+    <path d="m9 22 16 8v15l-9-1q-7-2-7-8Z" class="band-a"/>
+    <path d="M25 6q8 1 16 16l-16 8-16-8Q17 7 25 6Z" class="cap"/>
+    <text x="25" y="17" class="num">3</text>
+    <text x="17" y="35" class="num">1</text>
+    <text x="33" y="34" class="num num-inv">2</text>
+  </g>
+</svg>`,
+  "d3-net": `<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="68mm" class="d3-net--minimal bgg-die bgg-die--d3-net" data-category="dice" data-debug="off" data-title="d3 Net (print)" data-type="d3-net" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 60 68">
+  <style>
+    .d3-net--minimal .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
+    .d3-net--minimal .cap { fill: var(--secondary); stroke: var(--ink); stroke-width: .7; }
+    .d3-net--minimal .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.2 .9; }
+    .d3-net--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 7px; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d3-net--minimal .note { font-family: var(--font-body); font-size: 2.6px; fill: var(--ink-soft); }
+  </style>
+  <g id="faces--d3-net--minimal">
+    <rect width="20" height="20" x="20" y="20" class="cell" rx="2.5"/>
+    <rect width="20" height="20" y="20" class="cell" rx="2.5"/>
+    <rect width="20" height="20" x="40" y="20" class="cell" rx="2.5"/>
+    <path d="M22 18h16L30 4Z" class="cap"/>
+    <path d="M22 42h16l-8 14Z" class="cap"/>
+  </g>
+  <g id="folds--d3-net--minimal">
+    <path d="M20 20v20" class="fold"/>
+    <path d="M40 20v20" class="fold"/>
+  </g>
+  <g id="numbers--d3-net--minimal">
+    <text x="10" y="30" class="num">1</text>
+    <text x="30" y="30" class="num">2</text>
+    <text x="50" y="30" class="num">3</text>
+  </g>
+  <text x="1.5" y="64" class="note">D3 net · print at 100% · fold around band, glue caps</text>
+</svg>`,
   "d4-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d4-iso--minimal bgg-die bgg-die--d4-iso" data-category="dice" data-size="25mm" data-title="d4 (Isometric)" data-type="d4-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .d4-iso--minimal .f-left { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d4-iso--minimal .f-right { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d4-iso--minimal .f-front { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d4-iso--minimal .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--ink); text-anchor: middle; }
-    .d4-iso--minimal .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--on-primary); text-anchor: middle; }
+    .d4-iso--minimal .f-left { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--minimal .f-right { fill: var(--mat-face2, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--minimal .f-front { fill: var(--mat-face3, var(--primary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--minimal .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--mat-pip, var(--ink)); text-anchor: middle; }
+    .d4-iso--minimal .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--mat-pip-inv, var(--on-primary)); text-anchor: middle; }
     .d4-iso--minimal .shadow { fill: var(--ink); opacity: .15; }
   </style>
   <ellipse id="shadow--d4-iso--minimal" cx="25" cy="43" class="shadow" rx="16" ry="2.6"/>
@@ -948,15 +1014,14 @@ export const ART = {
 </svg>`,
   "d6-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--minimal bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .d6-iso--minimal .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
-    /* shading overlays: structural black (theme-independent darkening, like debug guides).
-       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
-    .d6-iso--minimal .shade-left { fill: #000000; opacity: .10; }
-    .d6-iso--minimal .shade-right { fill: #000000; opacity: .20; }
-    .d6-iso--minimal .edge { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
-    .d6-iso--minimal .rim { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
-    .d6-iso--minimal .pip { fill: var(--ink); }
-    .d6-iso--minimal .pip-lip { fill: var(--paper); }
+    .d6-iso--minimal .body { fill: var(--mat-face, var(--paper)); stroke: var(--mat-face, var(--paper)); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: material shade, default structural black (theme-independent darkening) */
+    .d6-iso--minimal .shade-left { fill: var(--mat-shade, #000000); opacity: .10; }
+    .d6-iso--minimal .shade-right { fill: var(--mat-shade, #000000); opacity: .20; }
+    .d6-iso--minimal .edge { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .d6-iso--minimal .rim { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .d6-iso--minimal .pip { fill: var(--mat-pip, var(--ink)); }
+    .d6-iso--minimal .pip-lip { fill: var(--mat-face, var(--paper)); }
   </style>
   <defs>
     <radialGradient id="die-shadow--d6-iso--minimal" cx="50%" cy="50%" r="50%">
@@ -1060,12 +1125,12 @@ export const ART = {
 </svg>`,
   "d8-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d8-iso--minimal bgg-die bgg-die--d8-iso" data-category="dice" data-size="25mm" data-title="d8 (Isometric)" data-type="d8-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .d8-iso--minimal .f-nw { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--minimal .f-ne { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--minimal .f-sw { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--minimal .f-se { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--minimal .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--ink); text-anchor: middle; }
-    .d8-iso--minimal .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--on-primary); text-anchor: middle; }
+    .d8-iso--minimal .f-nw { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .f-ne { fill: var(--mat-face2, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .f-sw { fill: var(--mat-face3, var(--primary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .f-se { fill: var(--mat-face4, var(--primary-2)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--mat-pip, var(--ink)); text-anchor: middle; }
+    .d8-iso--minimal .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--mat-pip-inv, var(--on-primary)); text-anchor: middle; }
     .d8-iso--minimal .shadow { fill: var(--ink); opacity: .15; }
   </style>
   <ellipse id="shadow--d8-iso--minimal" cx="25" cy="46" class="shadow" rx="15" ry="2.4"/>
@@ -1716,6 +1781,52 @@ export const ART = {
   </g>
   <text class="note" x="1.5" y="66.5">D8 net · print at 100% · edge 18 mm · fold along dashed lines</text>
 </svg>`,
+  "d10-net": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 66.3" width="120.8mm" height="66.3mm"
+     class="d10-net--minimal bgg-die bgg-die--d10-net" data-category="dice" data-type="d10-net"
+     data-title="D10 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .d10-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
+    .d10-net--minimal .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.3 1; }
+    .d10-net--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 5.1px; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d10-net--minimal .note { font-family: var(--font-body); font-size: 3px; fill: var(--ink-soft); }
+  </style>
+  <g id="faces--d10-net--minimal">
+    <polygon class="face" id="face-1--d10-net--minimal" points="36.16,26.66 21.78,33.67 18.38,26.66 21.78,19.65"/>
+    <polygon class="face" id="face-2--d10-net--minimal" points="36.16,26.66 21.78,19.65 25.21,12.65 32.82,11.01"/>
+    <polygon class="face" id="face-3--d10-net--minimal" points="36.16,26.66 32.82,11.01 40.44,9.40 46.43,14.39"/>
+    <polygon class="face" id="face-4--d10-net--minimal" points="36.16,26.66 46.43,38.93 40.44,43.91 32.82,42.30"/>
+    <polygon class="face" id="face-5--d10-net--minimal" points="36.16,26.66 32.82,42.30 25.21,40.66 21.78,33.67"/>
+    <polygon class="face" id="face-7--d10-net--minimal" points="18.38,12.64 21.78,19.65 18.38,26.66 4.00,19.65"/>
+    <polygon class="face" id="face-6--d10-net--minimal" points="7.34,4.00 14.95,5.64 18.38,12.64 4.00,19.65"/>
+    <polygon class="face" id="face-10--d10-net--minimal" points="40.44,43.91 46.43,38.93 54.05,40.54 50.71,56.18"/>
+    <polygon class="face" id="face-9--d10-net--minimal" points="25.21,40.66 32.82,42.30 36.25,49.30 21.87,56.31"/>
+    <polygon class="face" id="face-8--d10-net--minimal" points="18.38,26.66 21.78,33.67 18.38,40.68 4.00,33.67"/>
+  </g>
+  <g id="fold-lines--d10-net--minimal">
+    <line class="fold" x1="21.78" y1="33.67" x2="36.16" y2="26.66"/>
+    <line class="fold" x1="18.38" y1="26.66" x2="21.78" y2="33.67"/>
+    <line class="fold" x1="21.78" y1="19.65" x2="18.38" y2="26.66"/>
+    <line class="fold" x1="36.16" y1="26.66" x2="21.78" y2="19.65"/>
+    <line class="fold" x1="32.82" y1="42.30" x2="36.16" y2="26.66"/>
+    <line class="fold" x1="25.21" y1="40.66" x2="32.82" y2="42.30"/>
+    <line class="fold" x1="18.38" y1="12.64" x2="4.00" y2="19.65"/>
+    <line class="fold" x1="36.16" y1="26.66" x2="32.82" y2="11.01"/>
+    <line class="fold" x1="40.44" y1="43.91" x2="46.43" y2="38.93"/>
+  </g>
+  <g id="numbers--d10-net--minimal">
+    <text class="num" x="24.52" y="26.66">1</text>
+    <text class="num" x="28.99" y="17.49">2</text>
+    <text class="num" x="38.96" y="15.36">3</text>
+    <text class="num" x="38.96" y="37.95">4</text>
+    <text class="num" x="28.99" y="35.82">5</text>
+    <text class="num" x="15.64" y="19.65">7</text>
+    <text class="num" x="11.17" y="10.48">6</text>
+    <text class="num" x="47.91" y="44.89">10</text>
+    <text class="num" x="29.04" y="47.14">9</text>
+    <text class="num" x="15.64" y="33.67">8</text>
+  </g>
+  <text class="note" x="1.5" y="64.8">D10 net · print at 100% · edge 16 mm · fold along dashed lines</text>
+</svg>`,
   "d12-net": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 90.2" width="120.8mm" height="90.2mm"
      class="d12-net--minimal bgg-die bgg-die--d12-net" data-category="dice" data-type="d12-net"
      data-title="D12 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
@@ -1844,13 +1955,59 @@ export const ART = {
   </g>
   <text class="note" x="1.5" y="92.5">D20 net · print at 100% · edge 16 mm · fold along dashed lines</text>
 </svg>`,
+  "d100-net": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 66.3" width="120.8mm" height="66.3mm"
+     class="d100-net--minimal bgg-die bgg-die--d10-net" data-category="dice" data-type="d10-net"
+     data-title="D10 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .d100-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
+    .d100-net--minimal .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.3 1; }
+    .d100-net--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 5.1px; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d100-net--minimal .note { font-family: var(--font-body); font-size: 3px; fill: var(--ink-soft); }
+  </style>
+  <g id="faces--d100-net--minimal">
+    <polygon class="face" id="face-00--d100-net--minimal" points="36.16,26.66 21.78,33.67 18.38,26.66 21.78,19.65"/>
+    <polygon class="face" id="face-10--d100-net--minimal" points="36.16,26.66 21.78,19.65 25.21,12.65 32.82,11.01"/>
+    <polygon class="face" id="face-20--d100-net--minimal" points="36.16,26.66 32.82,11.01 40.44,9.40 46.43,14.39"/>
+    <polygon class="face" id="face-30--d100-net--minimal" points="36.16,26.66 46.43,38.93 40.44,43.91 32.82,42.30"/>
+    <polygon class="face" id="face-40--d100-net--minimal" points="36.16,26.66 32.82,42.30 25.21,40.66 21.78,33.67"/>
+    <polygon class="face" id="face-50--d100-net--minimal" points="18.38,12.64 21.78,19.65 18.38,26.66 4.00,19.65"/>
+    <polygon class="face" id="face-60--d100-net--minimal" points="7.34,4.00 14.95,5.64 18.38,12.64 4.00,19.65"/>
+    <polygon class="face" id="face-70--d100-net--minimal" points="40.44,43.91 46.43,38.93 54.05,40.54 50.71,56.18"/>
+    <polygon class="face" id="face-80--d100-net--minimal" points="25.21,40.66 32.82,42.30 36.25,49.30 21.87,56.31"/>
+    <polygon class="face" id="face-90--d100-net--minimal" points="18.38,26.66 21.78,33.67 18.38,40.68 4.00,33.67"/>
+  </g>
+  <g id="fold-lines--d100-net--minimal">
+    <line class="fold" x1="21.78" y1="33.67" x2="36.16" y2="26.66"/>
+    <line class="fold" x1="18.38" y1="26.66" x2="21.78" y2="33.67"/>
+    <line class="fold" x1="21.78" y1="19.65" x2="18.38" y2="26.66"/>
+    <line class="fold" x1="36.16" y1="26.66" x2="21.78" y2="19.65"/>
+    <line class="fold" x1="32.82" y1="42.30" x2="36.16" y2="26.66"/>
+    <line class="fold" x1="25.21" y1="40.66" x2="32.82" y2="42.30"/>
+    <line class="fold" x1="18.38" y1="12.64" x2="4.00" y2="19.65"/>
+    <line class="fold" x1="36.16" y1="26.66" x2="32.82" y2="11.01"/>
+    <line class="fold" x1="40.44" y1="43.91" x2="46.43" y2="38.93"/>
+  </g>
+  <g id="numbers--d100-net--minimal">
+    <text class="num" x="24.52" y="26.66">00</text>
+    <text class="num" x="28.99" y="17.49">10</text>
+    <text class="num" x="38.96" y="15.36">20</text>
+    <text class="num" x="38.96" y="37.95">30</text>
+    <text class="num" x="28.99" y="35.82">40</text>
+    <text class="num" x="15.64" y="19.65">50</text>
+    <text class="num" x="11.17" y="10.48">60</text>
+    <text class="num" x="47.91" y="44.89">70</text>
+    <text class="num" x="29.04" y="47.14">80</text>
+    <text class="num" x="15.64" y="33.67">90</text>
+  </g>
+  <text class="note" x="1.5" y="64.8">D10 net · print at 100% · edge 16 mm · fold along dashed lines</text>
+</svg>`,
   "d4-solid": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d4-solid--minimal bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
      data-title="D4 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <style>
-    .d4-solid--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .d4-solid--minimal .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .d4-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d4-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d4-solid--minimal .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d4-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d4-solid--minimal" cx="50%" cy="50%" r="50%">
@@ -1873,9 +2030,9 @@ export const ART = {
      class="d8-solid--minimal bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
      data-title="D8 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <style>
-    .d8-solid--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .d8-solid--minimal .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .d8-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d8-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d8-solid--minimal .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d8-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d8-solid--minimal" cx="50%" cy="50%" r="50%">
@@ -1896,13 +2053,46 @@ export const ART = {
       <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
   </g>
 </svg>`,
+  "d10-solid": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="d10-solid--minimal bgg-die bgg-die--d10-solid" data-category="dice" data-type="d10-solid"
+     data-title="D10 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .d10-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d10-solid--minimal .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d10-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d10-solid--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d10-solid--minimal)"/>
+  <g id="solid--d10-solid--minimal" transform="translate(2 2)">
+      <polygon class="face" points="22.86,20.30 28.00,14.60 24.19,20.94 20.02,27.10"/>
+      <polygon class="shade" points="22.86,20.30 28.00,14.60 24.19,20.94 20.02,27.10" opacity="0.369"/>
+      <polygon class="face" points="22.86,20.30 20.02,27.10 11.77,27.46 5.95,25.58"/>
+      <polygon class="shade" points="22.86,20.30 20.02,27.10 11.77,27.46 5.95,25.58" opacity="0.067"/>
+      <polygon class="face" points="22.86,20.30 20.60,2.54 24.83,6.95 28.00,14.60"/>
+      <polygon class="shade" points="22.86,20.30 20.60,2.54 24.83,6.95 28.00,14.60" opacity="0.490"/>
+      <polygon class="face" points="22.86,20.30 5.95,25.58 2.00,17.06 5.00,8.88"/>
+      <polygon class="shade" points="22.86,20.30 5.95,25.58 2.00,17.06 5.00,8.88" opacity="0.125"/>
+      <polygon class="face" points="22.86,20.30 5.00,8.88 11.17,2.60 20.60,2.54"/>
+      <polygon class="shade" points="22.86,20.30 5.00,8.88 11.17,2.60 20.60,2.54" opacity="0.462"/>
+      <text class="val" x="14.91" y="25.43" font-size="3.00">2</text>
+      <text class="val" x="24.27" y="10.74" font-size="3.01">5</text>
+      <text class="val" x="8.47" y="18.07" font-size="3.29">3</text>
+      <text class="val" x="14.81" y="8.10" font-size="3.29">4</text>
+  </g>
+</svg>`,
   "d12-solid": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d12-solid--minimal bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
      data-title="D12 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <style>
-    .d12-solid--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .d12-solid--minimal .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .d12-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d12-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d12-solid--minimal .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d12-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d12-solid--minimal" cx="50%" cy="50%" r="50%">
@@ -1931,9 +2121,9 @@ export const ART = {
      class="d20-solid--minimal bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
      data-title="D20 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <style>
-    .d20-solid--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .d20-solid--minimal .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .d20-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d20-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d20-solid--minimal .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d20-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d20-solid--minimal" cx="50%" cy="50%" r="50%">
@@ -1966,6 +2156,39 @@ export const ART = {
       <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
       <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
       <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>`,
+  "d100-solid": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="d100-solid--minimal bgg-die bgg-die--d10-solid" data-category="dice" data-type="d10-solid"
+     data-title="D10 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .d100-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d100-solid--minimal .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d100-solid--minimal .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d100-solid--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d100-solid--minimal)"/>
+  <g id="solid--d100-solid--minimal" transform="translate(2 2)">
+      <polygon class="face" points="22.86,20.30 28.00,14.60 24.19,20.94 20.02,27.10"/>
+      <polygon class="shade" points="22.86,20.30 28.00,14.60 24.19,20.94 20.02,27.10" opacity="0.369"/>
+      <polygon class="face" points="22.86,20.30 20.02,27.10 11.77,27.46 5.95,25.58"/>
+      <polygon class="shade" points="22.86,20.30 20.02,27.10 11.77,27.46 5.95,25.58" opacity="0.067"/>
+      <polygon class="face" points="22.86,20.30 20.60,2.54 24.83,6.95 28.00,14.60"/>
+      <polygon class="shade" points="22.86,20.30 20.60,2.54 24.83,6.95 28.00,14.60" opacity="0.490"/>
+      <polygon class="face" points="22.86,20.30 5.95,25.58 2.00,17.06 5.00,8.88"/>
+      <polygon class="shade" points="22.86,20.30 5.95,25.58 2.00,17.06 5.00,8.88" opacity="0.125"/>
+      <polygon class="face" points="22.86,20.30 5.00,8.88 11.17,2.60 20.60,2.54"/>
+      <polygon class="shade" points="22.86,20.30 5.00,8.88 11.17,2.60 20.60,2.54" opacity="0.462"/>
+      <text class="val" x="14.91" y="25.43" font-size="3.00">10</text>
+      <text class="val" x="24.27" y="10.74" font-size="3.01">40</text>
+      <text class="val" x="8.47" y="18.07" font-size="3.29">20</text>
+      <text class="val" x="14.81" y="8.10" font-size="3.29">30</text>
   </g>
 </svg>`,
   "hex-grid": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70.50 64.29" width="70.5mm" height="64.3mm"

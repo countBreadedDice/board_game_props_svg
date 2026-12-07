@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · D10 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="d100-solid--scifi bgg-die bgg-die--d10-solid" data-category="dice" data-type="d10-solid"
+     data-title="D10 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <style>
+    .d100-solid--scifi .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d100-solid--scifi .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d100-solid--scifi .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d100-solid--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d100-solid--scifi)"/>
+  <g id="solid--d100-solid--scifi" transform="translate(2 2)">
+      <polygon class="face" points="22.86,20.30 28.00,14.60 24.19,20.94 20.02,27.10"/>
+      <polygon class="shade" points="22.86,20.30 28.00,14.60 24.19,20.94 20.02,27.10" opacity="0.369"/>
+      <polygon class="face" points="22.86,20.30 20.02,27.10 11.77,27.46 5.95,25.58"/>
+      <polygon class="shade" points="22.86,20.30 20.02,27.10 11.77,27.46 5.95,25.58" opacity="0.067"/>
+      <polygon class="face" points="22.86,20.30 20.60,2.54 24.83,6.95 28.00,14.60"/>
+      <polygon class="shade" points="22.86,20.30 20.60,2.54 24.83,6.95 28.00,14.60" opacity="0.490"/>
+      <polygon class="face" points="22.86,20.30 5.95,25.58 2.00,17.06 5.00,8.88"/>
+      <polygon class="shade" points="22.86,20.30 5.95,25.58 2.00,17.06 5.00,8.88" opacity="0.125"/>
+      <polygon class="face" points="22.86,20.30 5.00,8.88 11.17,2.60 20.60,2.54"/>
+      <polygon class="shade" points="22.86,20.30 5.00,8.88 11.17,2.60 20.60,2.54" opacity="0.462"/>
+      <text class="val" x="14.91" y="25.43" font-size="3.00">10</text>
+      <text class="val" x="24.27" y="10.74" font-size="3.01">40</text>
+      <text class="val" x="8.47" y="18.07" font-size="3.29">20</text>
+      <text class="val" x="14.81" y="8.10" font-size="3.29">30</text>
+  </g>
+</svg>

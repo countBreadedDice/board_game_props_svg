@@ -151,7 +151,8 @@ dependency-free JS.
 | Cards (portrait) | resource, action, character, equipment, event, objective, monster, building, reference, rules + card back — each in **poker 63×88, bridge 57×80, jumbo 88×122** (auto-scaled family; back also fits mini/tarot) |
 | Cards (landscape) | scene, duel (Top-Trumps style stat card), mission banner + landscape back — **landscape 88×63 and bridge-landscape 80×57** |
 | Cards (native) | mystic (**tarot 70×120**, arch composition) and mini resource card (**44×67**, drawn for its size, not squished) |
-| Dice | isometric d4/d6/d8, flat die faces 1–6 (UI/print), true-scale paper nets d4–d20 + d6, baked 3D perspective renders d4/d8/d12/d20 |
+| Dice | full set: **d2 spindle, d3 rounded prism (Regele-style) + net, d4/d6/d8 iso views, flat faces 1–6, paper nets d4–d20 incl. percentile d100** (trapezohedron kite geometry, hinge-unfolded + overlap-proven), baked 3D renders of d4/d8/d10/d12/d20/d100 |
+| Materials | six dice surface treatments — bone, pearl, obsidian, brass, jade, ruby — composed over any theme as CSS-variable packs |
 | Pawns | meeple, knight, rabbit, wizard, standee (cardboard miniature with base) |
 | Tokens | currency chip, gold coin, resource cube, victory star, turn-marker arrow |
 | Animated | chip bob, d6 tumble spinner, gem pulse, coin spin, card flip, marker ping |
@@ -168,6 +169,22 @@ only for near-uniform aspects (poker→bridge→jumbo differ by <1%), which is w
 tarot got native templates instead of squished copies. Landscape cards are a separate
 native family (width is composition, not a rotated crop). A new card type only needs
 `data-sizes` on its root to exist across the whole portrait family.
+
+### Materials — the same trick on a second axis
+
+A material is **five variables, not a re-draw**: `--mat-face`, `--mat-pip`, `--mat-edge`,
+`--mat-shade` (+`-2/-3/-4` for multifacet dice). Every die template and 3D renderer paints
+through `var(--mat-face, var(--paper))` chains, so with no material set the art falls back
+to the current theme exactly; with one set, it's bone/obsidian/brass/jade/ruby/pearl in any
+theme. `tokens/materials/*.json` defines the packs; the build bakes a material × prop matrix
+into `dist/svg/materials/`; `<bg-die material="bone">` applies them live at runtime; and the
+docs site toolbar switcher rewrites the variables of every dice tile on the page — proof
+again that surfaces, like themes, are data here.
+
+Geometry note: **d10/d100 are not Platonic** — they're pentagonal trapezohedra (10 kite
+faces). The generator gained explicit-face solids (`SOLIDS.d10`), and the kite coordinates
+are exactly coplanar (poles at ±1, rings at z ≈ ±0.1056) — verified numerically, and the
+same hinge-unfold + SAT machinery from the nets reuses them unchanged.
 
 ## How customization works
 

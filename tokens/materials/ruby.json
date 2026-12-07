@@ -1,0 +1,14 @@
+{
+  "id": "ruby",
+  "name": "Ruby Resin",
+  "style": {
+    "--mat-face": "#b3263f",
+    "--mat-face2": "#9c1e35",
+    "--mat-face3": "#84182b",
+    "--mat-face4": "#6d1222",
+    "--mat-pip": "#2e060f",
+    "--mat-pip-inv": "#ffe9ee",
+    "--mat-edge": "#4a0d1b",
+    "--mat-shade": "#2e060f"
+  }
+}

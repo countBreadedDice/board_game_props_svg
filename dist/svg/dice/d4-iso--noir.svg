@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d4-iso--noir bgg-die bgg-die--d4-iso" data-category="dice" data-size="25mm" data-title="d4 (Isometric)" data-type="d4-iso" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
   <style>
-    .d4-iso--noir .f-left { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d4-iso--noir .f-right { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d4-iso--noir .f-front { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d4-iso--noir .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--ink); text-anchor: middle; }
-    .d4-iso--noir .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--on-primary); text-anchor: middle; }
+    .d4-iso--noir .f-left { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--noir .f-right { fill: var(--mat-face2, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--noir .f-front { fill: var(--mat-face3, var(--primary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--noir .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--mat-pip, var(--ink)); text-anchor: middle; }
+    .d4-iso--noir .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--mat-pip-inv, var(--on-primary)); text-anchor: middle; }
     .d4-iso--noir .shadow { fill: var(--ink); opacity: .15; }
   </style>
   <ellipse id="shadow--d4-iso--noir" cx="25" cy="43" class="shadow" rx="16" ry="2.6"/>

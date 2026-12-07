@@ -1,0 +1,14 @@
+{
+  "id": "bone",
+  "name": "Bone",
+  "style": {
+    "--mat-face": "#efe8d4",
+    "--mat-face2": "#e3dac2",
+    "--mat-face3": "#d8cdb0",
+    "--mat-face4": "#cfc2a3",
+    "--mat-pip": "#3c3324",
+    "--mat-pip-inv": "#efe8d4",
+    "--mat-edge": "#5a4d38",
+    "--mat-shade": "#3c3324"
+  }
+}

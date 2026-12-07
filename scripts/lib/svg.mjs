@@ -1,9 +1,13 @@
-/** Replace the {{THEME_VARS}} placeholder with a CSS declaration string. */
+/** Replace the {{THEME_VARS}} placeholder with a CSS declaration string.
+ *  Hard guard: an unresolved placeholder means the template was consumed
+ *  without injection — fail loudly rather than ship a broken file. */
 export function injectVars(markup, vars) {
   if (!markup.includes('{{THEME_VARS}}')) {
     throw new Error('template is missing the {{THEME_VARS}} placeholder')
   }
-  return markup.replaceAll('{{THEME_VARS}}', vars)
+  const out = markup.replaceAll('{{THEME_VARS}}', vars)
+  if (/\{\{[A-Z_]+\}\}/.test(out)) throw new Error('unresolved placeholder after injection')
+  return out
 }
 
 /** Namespace all ids in a file (id="gem" -> "gem--resource-minimal") and

@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--dark-fantasy bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 50 50">
   <style>
-    .d6-iso--dark-fantasy .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
-    /* shading overlays: structural black (theme-independent darkening, like debug guides).
-       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
-    .d6-iso--dark-fantasy .shade-left { fill: #000000; opacity: .10; }
-    .d6-iso--dark-fantasy .shade-right { fill: #000000; opacity: .20; }
-    .d6-iso--dark-fantasy .edge { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
-    .d6-iso--dark-fantasy .rim { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
-    .d6-iso--dark-fantasy .pip { fill: var(--ink); }
-    .d6-iso--dark-fantasy .pip-lip { fill: var(--paper); }
+    .d6-iso--dark-fantasy .body { fill: var(--mat-face, var(--paper)); stroke: var(--mat-face, var(--paper)); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: material shade, default structural black (theme-independent darkening) */
+    .d6-iso--dark-fantasy .shade-left { fill: var(--mat-shade, #000000); opacity: .10; }
+    .d6-iso--dark-fantasy .shade-right { fill: var(--mat-shade, #000000); opacity: .20; }
+    .d6-iso--dark-fantasy .edge { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .d6-iso--dark-fantasy .rim { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .d6-iso--dark-fantasy .pip { fill: var(--mat-pip, var(--ink)); }
+    .d6-iso--dark-fantasy .pip-lip { fill: var(--mat-face, var(--paper)); }
   </style>
   <defs>
     <radialGradient id="die-shadow--d6-iso--dark-fantasy" cx="50%" cy="50%" r="50%">

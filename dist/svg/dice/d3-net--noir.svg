@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="68mm" class="d3-net--noir bgg-die bgg-die--d3-net" data-category="dice" data-debug="off" data-title="d3 Net (print)" data-type="d3-net" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 60 68">
+  <style>
+    .d3-net--noir .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
+    .d3-net--noir .cap { fill: var(--secondary); stroke: var(--ink); stroke-width: .7; }
+    .d3-net--noir .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.2 .9; }
+    .d3-net--noir .num { font-family: var(--font-display); font-weight: 700; font-size: 7px; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d3-net--noir .note { font-family: var(--font-body); font-size: 2.6px; fill: var(--ink-soft); }
+  </style>
+  <g id="faces--d3-net--noir">
+    <rect width="20" height="20" x="20" y="20" class="cell" rx="2.5"/>
+    <rect width="20" height="20" y="20" class="cell" rx="2.5"/>
+    <rect width="20" height="20" x="40" y="20" class="cell" rx="2.5"/>
+    <path d="M22 18h16L30 4Z" class="cap"/>
+    <path d="M22 42h16l-8 14Z" class="cap"/>
+  </g>
+  <g id="folds--d3-net--noir">
+    <path d="M20 20v20" class="fold"/>
+    <path d="M40 20v20" class="fold"/>
+  </g>
+  <g id="numbers--d3-net--noir">
+    <text x="10" y="30" class="num">1</text>
+    <text x="30" y="30" class="num">2</text>
+    <text x="50" y="30" class="num">3</text>
+  </g>
+  <text x="1.5" y="64" class="note">D3 net · print at 100% · fold around band, glue caps</text>
+</svg>

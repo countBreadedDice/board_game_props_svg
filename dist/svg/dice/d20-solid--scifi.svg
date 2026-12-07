@@ -7,9 +7,9 @@
      class="d20-solid--scifi bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
      data-title="D20 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
   <style>
-    .d20-solid--scifi .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .d20-solid--scifi .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .d20-solid--scifi .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d20-solid--scifi .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .d20-solid--scifi .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .d20-solid--scifi .val { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d20-solid--scifi" cx="50%" cy="50%" r="50%">

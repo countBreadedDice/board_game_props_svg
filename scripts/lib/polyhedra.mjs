@@ -21,6 +21,7 @@ const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const len = (v) => Math.hypot(v[0], v[1], v[2]);
 const unit = (v) => { const l = len(v); return [v[0] / l, v[1] / l, v[2] / l]; };
+const neg = (v) => v.map((x) => -x);
 
 const icosaVerts = () => {
   const v = [];
@@ -36,7 +37,10 @@ const dodecaVerts = () => {
   return v;
 };
 
-/** key: edges = side length in mm when printed, oppositeSum = pip convention. */
+/** key: edges = side length in mm when printed, oppositeSum = pip convention.
+ *  d10 is NOT Platonic — pentagonal trapezohedron with explicit kite faces:
+ *  poles (0,0,±1); upper ring z=+t, lower ring z=−t rotated 36°, and t chosen
+ *  so {N,U_k,L_k,U_{k+1}} is planar (h/t = 1.809/0.191). */
 export const SOLIDS = {
   d4: {
     verts: () => [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]],
@@ -50,12 +54,44 @@ export const SOLIDS = {
   },
   d12: { verts: dodecaVerts, normals: () => icosaVerts().map(unit), edge: 12, oppositeSum: 13 },
   d20: { verts: icosaVerts, normals: () => dodecaVerts().map(unit), edge: 16, oppositeSum: 21 },
+  d10: {
+    verts: () => {
+      const v = [[0, 0, 1], [0, 0, -1]];
+      const t = 0.105572809; // coplanarity: (t+h)(1-cos36) = h-t  with h=1, ring radius 1
+      for (let k = 0; k < 5; k++) {
+        const a = (Math.PI * 2 * k) / 5;
+        v.push([Math.cos(a), Math.sin(a), t]);
+      }
+      for (let k = 0; k < 5; k++) {
+        const a = (Math.PI * 2 * (k + 0.5)) / 5;
+        v.push([Math.cos(a), Math.sin(a), -t]);
+      }
+      return v;
+    },
+    // explicit kite faces: [N, U_k, L_k, U_{k+1}] top half / [S, L_k, U_{k+1}, L_{k+1}] bottom
+    faces: () => {
+      const F = [];
+      for (let k = 0; k < 5; k++) F.push([0, 2 + k, 7 + k, 2 + ((k + 1) % 5)]);
+      for (let k = 0; k < 5; k++) F.push([1, 7 + k, 2 + ((k + 1) % 5), 7 + ((k + 1) % 5)]);
+      return F;
+    },
+    edge: 16, oppositeSum: 11,
+  },
 };
 
 /* ---------- faces ---------- */
 
 export function getFaces(solid) {
   const V = solid.verts();
+  if (solid.faces) {
+    // explicit faces (non-Platonic solids, e.g. d10 trapezohedron kites):
+    // normalize to outward winding, CCW seen from outside
+    return solid.faces().map((f) => {
+      const c = f.reduce((a, i) => add(a, V[i]), [0, 0, 0]).map((x) => x / f.length);
+      const n = cross(sub(V[f[1]], V[f[0]]), sub(V[f[2]], V[f[0]]));
+      return dot(n, c) >= 0 ? f.slice() : f.slice().reverse();
+    });
+  }
   return solid.normals().map((n) => {
     const ds = V.map((v) => dot(v, n));
     const m = Math.max(...ds);
@@ -66,6 +102,16 @@ export function getFaces(solid) {
     const ang = (i) => Math.atan2(dot(sub(V[i], c), e2), dot(sub(V[i], c), e1));
     idx.sort((a, b) => ang(a) - ang(b));
     return idx;
+  });
+}
+
+/** Outward unit normal per face (works for slicing- and explicit-face solids). */
+export function faceNormals(solid) {
+  const V = solid.verts();
+  return getFaces(solid).map((f) => {
+    const c = f.reduce((a, i) => add(a, V[i]), [0, 0, 0]).map((x) => x / f.length);
+    const n = unit(cross(sub(V[f[1]], V[f[0]]), sub(V[f[2]], V[f[0]])));
+    return dot(n, c) >= 0 ? n : neg(n);
   });
 }
 
@@ -128,7 +174,7 @@ function hasOverlap(polys) {
 /* ---------- face numbering ---------- */
 
 function faceValues(solid, faces) {
-  const normals = solid.normals();
+  const normals = faceNormals(solid);
   const F = faces.length;
   const val = new Array(F).fill(0);
   const pairs = [];
@@ -143,7 +189,7 @@ function faceValues(solid, faces) {
 
 /* ---------- net search + SVG ---------- */
 
-export function polyNetSvg(key, vars) {
+export function polyNetSvg(key, vars, opts) {
   const solid = SOLIDS[key];
   const V = solid.verts();
   const faces = getFaces(solid);
@@ -180,7 +226,7 @@ export function polyNetSvg(key, vars) {
 
   const pt = ([x, y]) => `${(x + ox).toFixed(2)},${(y + oy).toFixed(2)}`;
 
-  const values = faceValues(solid, faces);
+  const values = opts && opts.labels ? opts.labels : faceValues(solid, faces);
   const numSize = Math.max(3.4, solid.edge * 0.32);
 
   const faceMarkup = scaled

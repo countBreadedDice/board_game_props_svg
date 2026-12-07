@@ -545,6 +545,42 @@
       ]
     },
     {
+      "name": "d2-iso",
+      "type": "registry:component",
+      "title": "d2 (Spindle)",
+      "description": "Board-game prop “d2 (Spindle)” (dice, 25 x 25 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d2-iso.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d3-iso",
+      "type": "registry:component",
+      "title": "d3 (Rounded Prism)",
+      "description": "Board-game prop “d3 (Rounded Prism)” (dice, 25 x 25 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d3-iso.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d3-net",
+      "type": "registry:component",
+      "title": "d3 Net (print)",
+      "description": "Board-game prop “d3 Net (print)” (dice, 60 x 68 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d3-net.jsx"
+        }
+      ]
+    },
+    {
       "name": "d4-iso",
       "type": "registry:component",
       "title": "d4 (Isometric)",
@@ -893,6 +929,18 @@
       ]
     },
     {
+      "name": "d10-net",
+      "type": "registry:component",
+      "title": "D10 Net (print)",
+      "description": "Board-game prop “D10 Net (print)” (dice, 120.8 x 66.3 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d10-net.jsx"
+        }
+      ]
+    },
+    {
       "name": "d12-net",
       "type": "registry:component",
       "title": "D12 Net (print)",
@@ -913,6 +961,18 @@
         {
           "type": "registry:file",
           "path": "components/bgp/d20-net.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d100-net",
+      "type": "registry:component",
+      "title": "D100 Net (percentile)",
+      "description": "Board-game prop “D100 Net (percentile)” (dice, 120.8 x 66.3 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d100-net.jsx"
         }
       ]
     },
@@ -941,6 +1001,18 @@
       ]
     },
     {
+      "name": "d10-solid",
+      "type": "registry:component",
+      "title": "D10 (3D render)",
+      "description": "Board-game prop “D10 (3D render)” (dice, 34 x 39 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d10-solid.jsx"
+        }
+      ]
+    },
+    {
       "name": "d12-solid",
       "type": "registry:component",
       "title": "D12 (3D render)",
@@ -961,6 +1033,18 @@
         {
           "type": "registry:file",
           "path": "components/bgp/d20-solid.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d100-solid",
+      "type": "registry:component",
+      "title": "D100 (3D render, percentile)",
+      "description": "Board-game prop “D100 (3D render, percentile)” (dice, 34 x 39 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d100-solid.jsx"
         }
       ]
     },

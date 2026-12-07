@@ -15,15 +15,14 @@
      class="bgg-die bgg-die--d6-iso" data-category="dice" data-type="d6-iso"
      data-title="d6 (Isometric)" data-debug="off" style="{{THEME_VARS}}">
   <style>
-    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
-    /* shading overlays: structural black (theme-independent darkening, like debug guides).
-       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
-    .shade-left  { fill: #000000; opacity: .10; }
-    .shade-right { fill: #000000; opacity: .20; }
-    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
-    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
-    .pip   { fill: var(--ink); }
-    .pip-lip { fill: var(--paper); }
+    .body  { fill: var(--mat-face, var(--paper)); stroke: var(--mat-face, var(--paper)); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: material shade, default structural black (theme-independent darkening) */
+    .shade-left  { fill: var(--mat-shade, #000000); opacity: .10; }
+    .shade-right { fill: var(--mat-shade, #000000); opacity: .20; }
+    .edge  { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--mat-pip, var(--ink)); }
+    .pip-lip { fill: var(--mat-face, var(--paper)); }
   </style>
   <defs>
     <circle id="pip" r="2.05"/>

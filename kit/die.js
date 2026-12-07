@@ -4,14 +4,15 @@
  * then paints the tumble animation — cosmetic only, never load-bearing, so
  * replays/AI/netplay can trust the number the instant it is asked for.
  */
-import { ART, applyTheme } from './art.js';
+import { ART, MATERIALS, applyTheme } from './art.js';
 
 const PROP_FOR = {
-  4: 'd4-solid', 6: 'd6-iso', 8: 'd8-solid', 12: 'd12-solid', 20: 'd20-solid',
+  2: 'd2-iso', 4: 'd4-solid', 6: 'd6-iso', 8: 'd8-solid', 10: 'd10-solid',
+  12: 'd12-solid', 20: 'd20-solid', 100: 'd100-solid', 3: 'd3-iso',
 };
 
 export class BgDie extends HTMLElement {
-  static get observedAttributes() { return ['faces', 'theme']; }
+  static get observedAttributes() { return ['faces', 'theme', 'material']; }
 
   connectedCallback() {
     if (!this._faces) this._faces = Number(this.getAttribute('faces')) || 6;
@@ -29,7 +30,8 @@ export class BgDie extends HTMLElement {
   render() {
     const key = PROP_FOR[this._faces] || 'd6-iso';
     this.innerHTML = (ART[key] || ART['d6-iso']) + '<span class="bgp-readout" hidden></span>';
-    applyTheme(this);
+    const mat = this.getAttribute('material');
+    applyTheme(this, mat && MATERIALS[mat] ? MATERIALS[mat].style : null);
   }
 
   /** roll({ game, value, ms }) → Promise<value>. value/game fix the outcome. */

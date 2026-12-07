@@ -1,0 +1,14 @@
+{
+  "id": "jade",
+  "name": "Jade Resin",
+  "style": {
+    "--mat-face": "#2f9e6e",
+    "--mat-face2": "#278a5e",
+    "--mat-face3": "#1f7550",
+    "--mat-face4": "#186041",
+    "--mat-pip": "#062616",
+    "--mat-pip-inv": "#eafff4",
+    "--mat-edge": "#0c3f28",
+    "--mat-shade": "#062616"
+  }
+}

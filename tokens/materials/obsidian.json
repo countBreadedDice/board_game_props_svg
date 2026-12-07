@@ -1,0 +1,14 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian",
+  "style": {
+    "--mat-face": "#23262e",
+    "--mat-face2": "#1b1e25",
+    "--mat-face3": "#2c303a",
+    "--mat-face4": "#15171c",
+    "--mat-pip": "#f2f4f8",
+    "--mat-pip-inv": "#f2f4f8",
+    "--mat-edge": "#000000",
+    "--mat-shade": "#000000"
+  }
+}

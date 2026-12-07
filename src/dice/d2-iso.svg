@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · d2 spindle die (25x25). A lens with two faces: 1 and 2.
+     Material-aware: paints through the material variable chains like every die. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
+     class="bgg-die bgg-die--d2-iso" data-category="dice" data-type="d2-iso"
+     data-title="d2 (Spindle)" data-size="25mm" style="{{THEME_VARS}}">
+  <style>
+    .lens-a { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .lens-b { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .seam   { stroke: var(--mat-edge, var(--ink)); stroke-width: .8; fill: none; }
+    .num    { font-family: var(--font-display); font-weight: 700; font-size: 7px; text-anchor: middle; dominant-baseline: central;
+      fill: var(--mat-pip, var(--ink)); }
+    .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse class="shadow" cx="25" cy="44" rx="17" ry="2.6"/>
+  <g id="spindle">
+    <path class="lens-a" d="M7 25 Q25 4 25 25 Q25 46 7 25Z"/>
+    <path class="lens-b" d="M43 25 Q25 4 25 25 Q25 46 43 25Z"/>
+    <line class="seam" x1="25" y1="9" x2="25" y2="41"/>
+    <text class="num" x="17" y="25">1</text>
+    <text class="num" x="33" y="25">2</text>
+  </g>
+</svg>

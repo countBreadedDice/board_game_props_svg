@@ -1,0 +1,14 @@
+{
+  "id": "brass",
+  "name": "Brass Metal",
+  "style": {
+    "--mat-face": "#d8b34c",
+    "--mat-face2": "#c39a33",
+    "--mat-face3": "#b08a2a",
+    "--mat-face4": "#977420",
+    "--mat-pip": "#40300b",
+    "--mat-pip-inv": "#f6e9bc",
+    "--mat-edge": "#6b5312",
+    "--mat-shade": "#40300b"
+  }
+}

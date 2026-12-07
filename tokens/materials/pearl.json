@@ -1,0 +1,14 @@
+{
+  "id": "pearl",
+  "name": "Pearl Ivory",
+  "style": {
+    "--mat-face": "#f6f3ec",
+    "--mat-face2": "#ece7dc",
+    "--mat-face3": "#e1dbcd",
+    "--mat-face4": "#d6cebc",
+    "--mat-pip": "#2b2b33",
+    "--mat-pip-inv": "#2b2b33",
+    "--mat-edge": "#9a9482",
+    "--mat-shade": "#2b2b33"
+  }
+}

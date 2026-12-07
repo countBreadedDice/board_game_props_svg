@@ -8,7 +8,7 @@
  * numbering convention. Output is a static, themed, mm-unit SVG — what the
  * runtime wireframe tools (e.g. svg-3d) can't give us.
  */
-import { SOLIDS, getFaces } from './polyhedra.mjs'
+import { SOLIDS, getFaces, faceNormals } from './polyhedra.mjs'
 
 const PHI = (1 + Math.sqrt(5)) / 2;
 
@@ -26,7 +26,7 @@ const LIGHT = unit([-0.35, 0.85, 0.55]);
  * Render a solid to camera-space polygons.
  * @returns {{ polys: Array<{pts:[number,number][], shade:number, z:number, centroid:[number,number], scale:number}>, values:number[] }}
  */
-export function projectSolid(key, { yaw = 35, pitch = -18, cam = 5, box = 30 } = {}) {
+export function projectSolid(key, { yaw = 35, pitch = -18, cam = 5, box = 30, labels = null } = {}) {
   const solid = SOLIDS[key];
   const verts = solid.verts();
   const faces = getFaces(solid);
@@ -35,7 +35,7 @@ export function projectSolid(key, { yaw = 35, pitch = -18, cam = 5, box = 30 } =
   const rot = (v) => R(Y(v));
 
   const rv = verts.map(rot);
-  const values = faceValuesLocal(solid, faces);
+  const values = labels || faceValuesLocal(solid, faces);
 
   const polys = [];
   faces.forEach((f, fi) => {
@@ -83,9 +83,9 @@ export function projectSolid(key, { yaw = 35, pitch = -18, cam = 5, box = 30 } =
 const sub3 = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
 const cross3 = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 
-/** Same convention as polyhedra.faceValues, but local to avoid re-export churn. */
+/** Same convention as polyhedra.faceValues; works for slicing- and explicit-face solids. */
 function faceValuesLocal(solid, faces) {
-  const normals = solid.normals();
+  const normals = faceNormals(solid);
   const F = faces.length;
   const val = new Array(F).fill(0);
   let k = 1;
@@ -97,10 +97,10 @@ function faceValuesLocal(solid, faces) {
   return val;
 }
 
-/** Full SVG markup for a 3D render of a solid in a theme. */
-export function solidRenderSvg(key, vars, pose = {}) {
+/** Full SVG markup for a 3D render of a solid in a theme. opts.labels overrides face numbering (e.g. d100 percentile). */
+export function solidRenderSvg(key, vars, pose = {}, opts = {}) {
   const box = pose.box ?? 30;
-  const { polys } = projectSolid(key, { ...pose, box });
+  const { polys } = projectSolid(key, { ...pose, box, labels: opts.labels });
   if (!polys.length) throw new Error(`nothing visible for ${key} at this pose`);
 
   const faces = polys.map((p) => `      <polygon class="face" points="${p.pts2d.join(' ')}"/>
@@ -118,9 +118,9 @@ export function solidRenderSvg(key, vars, pose = {}) {
      class="bgg-die bgg-die--${key}-solid" data-category="dice" data-type="${key}-solid"
      data-title="${key.toUpperCase()} (3D render)" data-debug="off" style="${vars}">
   <style>
-    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .face  { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--mat-pip, var(--ink)); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow" cx="50%" cy="50%" r="50%">
@@ -142,6 +142,7 @@ ${values}
 export const RENDER_POSES = {
   d4: { yaw: 20, pitch: -25, cam: 4.5 },
   d8: { yaw: 38, pitch: -20, cam: 5 },
+  d10: { yaw: 24, pitch: -17, cam: 4.2 },
   d12: { yaw: 32, pitch: -14, cam: 5.5 },
   d20: { yaw: 28, pitch: -18, cam: 5 },
 };

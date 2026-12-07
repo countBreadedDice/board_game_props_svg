@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d8-iso--obsidian bgg-die bgg-die--d8-iso" data-category="dice" data-size="25mm" data-title="d8 (Isometric)" data-type="d8-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif;--mat-face:#23262e;--mat-face2:#1b1e25;--mat-face3:#2c303a;--mat-face4:#15171c;--mat-pip:#f2f4f8;--mat-pip-inv:#f2f4f8;--mat-edge:#000000;--mat-shade:#000000" viewBox="0 0 50 50">
+  <style>
+    .d8-iso--obsidian .f-nw { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--obsidian .f-ne { fill: var(--mat-face2, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--obsidian .f-sw { fill: var(--mat-face3, var(--primary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--obsidian .f-se { fill: var(--mat-face4, var(--primary-2)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--obsidian .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--mat-pip, var(--ink)); text-anchor: middle; }
+    .d8-iso--obsidian .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--mat-pip-inv, var(--on-primary)); text-anchor: middle; }
+    .d8-iso--obsidian .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse id="shadow--d8-iso--obsidian" cx="25" cy="46" class="shadow" rx="15" ry="2.4"/>
+  <g id="faces--d8-iso--obsidian">
+    <path d="M25 5 7 25l17 2Z" class="f-nw"/>
+    <path d="m25 5 18 20-19 2Z" class="f-ne"/>
+    <path d="m7 25 18 20-1-18Z" class="f-sw"/>
+    <path d="M43 25 25 45l-1-18Z" class="f-se"/>
+    <text x="18.5" y="21" class="num-dark">3</text>
+    <text x="31" y="21" class="num-dark">6</text>
+    <text x="18" y="33" class="num-light">1</text>
+    <text x="31" y="33" class="num-light">8</text>
+  </g>
+</svg>

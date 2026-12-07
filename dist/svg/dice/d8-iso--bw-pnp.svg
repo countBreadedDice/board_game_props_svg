@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d8-iso--bw-pnp bgg-die bgg-die--d8-iso" data-category="dice" data-size="25mm" data-title="d8 (Isometric)" data-type="d8-iso" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .d8-iso--bw-pnp .f-nw { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--bw-pnp .f-ne { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--bw-pnp .f-sw { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--bw-pnp .f-se { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .d8-iso--bw-pnp .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--ink); text-anchor: middle; }
-    .d8-iso--bw-pnp .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--on-primary); text-anchor: middle; }
+    .d8-iso--bw-pnp .f-nw { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--bw-pnp .f-ne { fill: var(--mat-face2, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--bw-pnp .f-sw { fill: var(--mat-face3, var(--primary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--bw-pnp .f-se { fill: var(--mat-face4, var(--primary-2)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--bw-pnp .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--mat-pip, var(--ink)); text-anchor: middle; }
+    .d8-iso--bw-pnp .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--mat-pip-inv, var(--on-primary)); text-anchor: middle; }
     .d8-iso--bw-pnp .shadow { fill: var(--ink); opacity: .15; }
   </style>
   <ellipse id="shadow--d8-iso--bw-pnp" cx="25" cy="46" class="shadow" rx="15" ry="2.4"/>

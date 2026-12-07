@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--obsidian bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif;--mat-face:#23262e;--mat-face2:#1b1e25;--mat-face3:#2c303a;--mat-face4:#15171c;--mat-pip:#f2f4f8;--mat-pip-inv:#f2f4f8;--mat-edge:#000000;--mat-shade:#000000" viewBox="0 0 50 50">
+  <style>
+    .d6-iso--obsidian .body { fill: var(--mat-face, var(--paper)); stroke: var(--mat-face, var(--paper)); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: material shade, default structural black (theme-independent darkening) */
+    .d6-iso--obsidian .shade-left { fill: var(--mat-shade, #000000); opacity: .10; }
+    .d6-iso--obsidian .shade-right { fill: var(--mat-shade, #000000); opacity: .20; }
+    .d6-iso--obsidian .edge { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .d6-iso--obsidian .rim { fill: none; stroke: var(--mat-edge, var(--ink)); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .d6-iso--obsidian .pip { fill: var(--mat-pip, var(--ink)); }
+    .d6-iso--obsidian .pip-lip { fill: var(--mat-face, var(--paper)); }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d6-iso--obsidian" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--obsidian" r="2.05"/>
+  </defs>
+  <ellipse id="shadow--d6-iso--obsidian" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--obsidian)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--obsidian">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--obsidian">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--obsidian"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--obsidian"/>
+    </g>
+    <g id="pips-face2--d6-iso--obsidian">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--obsidian"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--obsidian"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--obsidian"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--obsidian"/>
+    </g>
+    <g id="pips-face3--d6-iso--obsidian">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--obsidian"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--obsidian"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--obsidian"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--obsidian"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--obsidian"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--obsidian"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
+  </g>
+</svg>

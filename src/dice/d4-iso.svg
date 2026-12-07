@@ -5,11 +5,11 @@
      class="bgg-die bgg-die--d4-iso" data-category="dice" data-type="d4-iso"
      data-title="d4 (Isometric)" data-size="25mm" style="{{THEME_VARS}}">
   <style>
-    .f-left  { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .f-right { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .f-front { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--ink); text-anchor: middle; }
-    .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--on-primary); text-anchor: middle; }
+    .f-left  { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .f-right { fill: var(--mat-face2, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .f-front { fill: var(--mat-face3, var(--primary)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
+    .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--mat-pip, var(--ink)); text-anchor: middle; }
+    .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--mat-pip-inv, var(--on-primary)); text-anchor: middle; }
     .shadow { fill: var(--ink); opacity: .15; }
   </style>
   <g id="shadow">

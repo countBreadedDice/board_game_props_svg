@@ -1,22 +1,29 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
-import { join } from 'node:path'
+import { join, dirname } from 'node:path'
+import { loadMaterials } from './theme.mjs'
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const attr = (s) => esc(s).replace(/"/g, '&quot;')
 
 const CATEGORY_META = {
   cards:    { title: 'Cards',       lead: 'Portrait types (resource, action, character, equipment, event, objective, monster, building, reference, rules, back) across the poker/bridge/jumbo size family; landscape types (scene, duel, mission banner, back) at 88×63 and 80×57; native tarot and mini layouts.' },
-  dice:     { title: 'Dice',        lead: 'Isometric d4/d6/d8, flat faces 1–6, true-scale paper nets d4–d20 unfolded by exact hinge geometry, and baked 3D perspective renders.' },
+  dice:     { title: 'Dice',        lead: 'Isometric d2/d3/d4/d6/d8, flat faces 1–6, true-scale paper nets (d3 prism + d4–d20 trapezohedra & Platonic solids, incl. percentile d100) unfolded by exact hinge geometry, and baked 3D perspective renders.' },
+  materials:{ title: 'Materials',   lead: 'Surface treatments — bone, pearl, obsidian, brass, jade, ruby — as pure CSS-variable packs composed over the minimal theme. A material is not a re-draw; it is five more variables (--mat-face/-pip/-edge/-shade).' },
   pawns:    { title: 'Pawns',       lead: 'Meeple, knight, rabbit, wizard, and the cardboard standee — composed from editable primitives.' },
   tokens:   { title: 'Tokens',      lead: 'Currency chip, gold coin, resource cube, victory star, turn-marker arrow — all sized in millimetres.' },
   animated: { title: 'Animated',    lead: 'Digital-first props driven by scoped CSS keyframes — reduced-motion gated and print-static by design.' },
   boards:   { title: 'Boards',      lead: 'Generated hex grids, checker squares, race-track rings, and the dice tray — deterministic per theme.' },
   print:    { title: 'Print',       lead: 'A4 imposition sheets per size family — 9-up poker, 8-up landscape, 16-up mini, 4-up tarot — with trim outlines and crop marks.' },
 }
-const ORDER = ['cards', 'dice', 'pawns', 'tokens', 'animated', 'boards', 'print']
+const ORDER = ['cards', 'dice', 'materials', 'pawns', 'tokens', 'animated', 'boards', 'print']
 
 /** Build the docs-style showcase site (dist/gallery/index.html). */
 export function buildGallery(distDir, manifest, themes) {
+  let materialsMap = {}
+  try {
+    for (const m of loadMaterials(dirname(distDir))) materialsMap[m.id] = { name: m.name, style: m.style }
+  } catch { /* materials optional */ }
+  const materials = materialsMap
   let registry = null
   if (existsSync(join(distDir, 'registry.json'))) {
     try { registry = JSON.parse(readFileSync(join(distDir, 'registry.json'), 'utf8')) } catch { /* optional */ }
@@ -264,6 +271,10 @@ ${registryBlock}
     <div class="toolbar">
       <input id="q" placeholder="Search props…" size="22"/>
       <select id="retheme"><option value="">Original themes</option>${themeOptions}</select>
+      <select id="remat">
+        <option value="">Dice: material default</option>
+        ${Object.entries(materials || {}).map(([id, m]) => `<option value="${attr(id)}">${esc(m.name)}</option>`).join('')}
+      </select>
       <button class="btn sm" id="motion">Motion: on</button>
       <span class="hint">${manifest.length} assets · inline previews re-theme live</span>
     </div>
@@ -281,6 +292,7 @@ ${sections}
 <script>
 (function () {
   var THEMES = ${JSON.stringify(themes.map((t) => ({ id: t.id, name: t.name, style: t.style })))};
+  var MATERIALS = ${JSON.stringify(materials)};
   var BASE = ${JSON.stringify(registry ? registry.homepage : '.')};
   function varsOf(t) {
     var s = [];
@@ -307,6 +319,20 @@ ${sections}
       b.textContent = theme ? theme.name : (b.dataset.orig || '');
     });
     if (theme) toast('All previews re-themed: ' + theme.name);
+  });
+
+  document.getElementById('remat').addEventListener('change', function (e) {
+    var mat = MATERIALS[e.target.value];
+    document.querySelectorAll('.tile[data-cat="dice"] .preview svg, .tile[data-cat="animated"] .preview svg')
+      .forEach(function (svg) {
+        var base = svg.dataset.origStyle || svg.getAttribute('style') || '';
+        if (!svg.dataset.origStyle) svg.dataset.origStyle = base;
+        if (!mat) { svg.setAttribute('style', base); return; }
+        var keep = base.split(';').filter(function (d) { return d.trim() && d.indexOf('--mat-') !== 0; });
+        for (var k in mat.style) keep.push(k + ':' + mat.style[k]);
+        svg.setAttribute('style', keep.join(';'));
+      });
+    if (mat) toast('Dice materials: ' + mat.name);
   });
 
   var motionOn = true;

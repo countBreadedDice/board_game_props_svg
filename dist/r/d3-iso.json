@@ -1,0 +1,14 @@
+{
+  "name": "d3-iso",
+  "type": "registry:component",
+  "title": "d3 (Rounded Prism)",
+  "description": "Board-game prop “d3 (Rounded Prism)” (dice, 25 x 25 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+  "homepage": "https://countBreadedDice.github.io/board_game_props_svg",
+  "files": [
+    {
+      "type": "registry:file",
+      "path": "components/bgp/d3-iso.jsx",
+      "content": "// Board Game Props · d3 (Rounded Prism)\n// 1 user unit = 1 mm · themed via CSS custom properties. Override per instance:\n//   <BgpD3Iso themeVars={{ \"--gold\": \"#ff0000\" }} className=\"size-10\" />\nconst THEME = {\n  \"--paper\": \"#fbfaf7\",\n  \"--primary\": \"#1f2430\",\n  \"--primary-2\": \"#39415a\",\n  \"--secondary\": \"#dde7f2\",\n  \"--ink\": \"#20242c\",\n  \"--ink-soft\": \"#6b7280\",\n  \"--on-primary\": \"#f7f8fa\",\n  \"--gold\": \"#8a8f9c\",\n  \"--font-display\": \"'Trebuchet MS', 'Segoe UI', sans-serif\",\n  \"--font-body\": \"'Segoe UI', Arial, sans-serif\",\n}\n\nexport function BgpD3Iso({ themeVars = {}, ...props }) {\n  return (\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"25mm\" height=\"25mm\" className={\"d3-iso--minimal bgg-die bgg-die--d3-iso \" + (props.className ?? '')} data-category=\"dice\" data-size=\"25mm\" data-title=\"d3 (Rounded Prism)\" data-type=\"d3-iso\" viewBox=\"0 0 50 50\" {...props} style={{ ...THEME, ...themeVars }}>\r\n      <style>{`\r\n        .d3-iso--minimal .cap { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }\n        .d3-iso--minimal .band-a { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }\n        .d3-iso--minimal .band-b { fill: var(--mat-face4, var(--primary-2)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }\n        .d3-iso--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 6px; text-anchor: middle; dominant-baseline: central;\n          fill: var(--mat-pip, var(--ink)); }\n        .d3-iso--minimal .num-inv { fill: var(--mat-face, var(--paper)); }\n        .d3-iso--minimal .shadow { fill: var(--ink); opacity: .15; }\r\n      `}</style>\r\n      <ellipse cx=\"25\" cy=\"45\" className=\"shadow\" rx=\"15\" ry=\"2.4\"/>\r\n      <g id=\"d3--d3-iso--minimal\">\r\n        <path d=\"m25 30 16-8v14q0 6-7 8l-9 1Z\" className=\"band-b\"/>\r\n        <path d=\"m9 22 16 8v15l-9-1q-7-2-7-8Z\" className=\"band-a\"/>\r\n        <path d=\"M25 6q8 1 16 16l-16 8-16-8Q17 7 25 6Z\" className=\"cap\"/>\r\n        <text x=\"25\" y=\"17\" className=\"num\">3</text>\r\n        <text x=\"17\" y=\"35\" className=\"num\">1</text>\r\n        <text x=\"33\" y=\"34\" className=\"num num-inv\">2</text>\r\n      </g>\r\n    </svg>\r\n    \n  )\n}\n"
+    }
+  ]
+}

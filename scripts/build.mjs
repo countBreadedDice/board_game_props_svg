@@ -13,7 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs'
 import { join, dirname, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { loadThemes, themeVars } from './lib/theme.mjs'
+import { loadThemes, loadMaterials, themeVars } from './lib/theme.mjs'
 import { injectVars, namespaceIds, readMeta, optimize, svgoActive, scopeStyles, rescaleSvg } from './lib/svg.mjs'
 import { hexBoardSvg, squareBoardSvg, raceTrackSvg } from './lib/boards.mjs'
 import { generateRegistry } from './registry.mjs'
@@ -38,6 +38,10 @@ for (const cat of TEMPLATE_DIRS) {
   mkdirSync(join(DIST, 'svg', cat), { recursive: true })
   for (const file of readdirSync(dir).filter((f) => f.endsWith('.svg'))) {
     const tpl = readFileSync(join(dir, file), 'utf8')
+    // fail fast on the classic illegal-comment trap (SVGO's error is a stack dump)
+    for (const c of tpl.matchAll(/<!--[\s\S]*?-->/g))
+      if (c[0].slice(4, -3).includes('--'))
+        throw new Error(`${file}: illegal "--" sequence inside XML comment`)
     const name = basename(file, '.svg')
     const meta = readMeta(tpl)
     for (const theme of themes) {
@@ -72,8 +76,10 @@ for (const cat of TEMPLATE_DIRS) {
   }
 }
 
-// Polyhedral dice nets: d4 / d8 / d12 / d20, unfolded + overlap-checked
-for (const key of ['d4', 'd8', 'd12', 'd20']) {
+// Polyhedral dice nets: d4 / d8 / d10 / d12 / d20 unfolded + overlap-checked,
+// plus the d100 percentile variant (same trapezohedron, 00-90 labels)
+const PCT_LABELS = ['00', '10', '20', '30', '40', '50', '60', '70', '80', '90'];
+for (const key of ['d4', 'd8', 'd10', 'd12', 'd20']) {
   for (const theme of themes) {
     const id = `${key}-net--${theme.id}`
     const { markup, dims } = polyNetSvg(key, themeVars(theme))
@@ -93,8 +99,19 @@ for (const key of ['d4', 'd8', 'd12', 'd20']) {
     })
   }
 }
+for (const theme of themes) {
+  const id = `d100-net--${theme.id}`
+  const { markup, dims } = polyNetSvg('d10', themeVars(theme), { labels: PCT_LABELS })
+  const rel = `svg/dice/${id}.svg`
+  writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(markup, id), id))
+  manifest.push({
+    id, category: 'dice', type: 'd100-net',
+    title: 'D100 Net (percentile)', theme: { id: theme.id, name: theme.name },
+    size: '', dims, file: rel, bytes: markup.length, optimized: false,
+  })
+}
 
-// 3D perspective renders (baked): same solids, camera pose per solid
+// 3D perspective renders (baked): Platonic + trapezohedron solids, d100 labeled
 for (const key of Object.keys(RENDER_POSES)) {
   for (const theme of themes) {
     const id = `${key}-solid--${theme.id}`
@@ -112,6 +129,58 @@ for (const key of Object.keys(RENDER_POSES)) {
       file: rel,
       bytes: markup.length,
       optimized: false,
+    })
+  }
+}
+for (const theme of themes) {
+  const id = `d100-solid--${theme.id}`
+  const markup = solidRenderSvg('d10', themeVars(theme), RENDER_POSES.d10, { labels: PCT_LABELS })
+  const rel = `svg/dice/${id}.svg`
+  writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(markup, id), id))
+  manifest.push({
+    id, category: 'dice', type: 'd100-solid',
+    title: 'D100 (3D render, percentile)', theme: { id: theme.id, name: theme.name },
+    size: '', dims: '34 x 39 mm', file: rel, bytes: markup.length, optimized: false,
+  })
+}
+
+// Materials — surface treatment × dice props (rendered on the minimal theme base;
+// material vars override the --mat-* chains that every die template reads)
+const materials = loadMaterials(ROOT)
+const minimal = themes.find((t) => t.id === 'minimal')
+const matVars = (m) =>
+  Object.entries({ ...minimal.style, ...m.style }).map(([k, v]) => `${k}:${v}`).join(';')
+mkdirSync(join(DIST, 'svg', 'materials'), { recursive: true })
+
+const MATERIAL_TEMPLATES = ['d6-iso', 'd4-iso', 'd8-iso', 'd2-iso', 'd3-iso']
+for (const name of MATERIAL_TEMPLATES) {
+  const tpl = readFileSync(join(ROOT, 'src', 'dice', `${name}.svg`), 'utf8')
+  const meta = readMeta(tpl)
+  for (const m of materials) {
+    const id = `${name}--${m.id}`
+    let out = injectVars(tpl, matVars(m))
+    out = scopeStyles(out, id)
+    out = namespaceIds(out, id)
+    out = await optimize(out)
+    const rel = `svg/materials/${id}.svg`
+    writeFileSync(join(DIST, rel), out)
+    manifest.push({
+      id, category: 'materials', type: name, title: `${name.toUpperCase()} · ${m.name}`,
+      theme: { id: 'minimal', name: 'minimal' }, size: meta.size, dims: meta.dims,
+      file: rel, bytes: out.length, optimized: true, material: m.id,
+    })
+  }
+}
+for (const key of ['d10', 'd20', 'd12']) {
+  for (const m of materials) {
+    const id = `${key}-solid--${m.id}`
+    const markup = solidRenderSvg(key, matVars(m), RENDER_POSES[key])
+    const rel = `svg/materials/${id}.svg`
+    writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(markup, id), id))
+    manifest.push({
+      id, category: 'materials', type: `${key}-solid`, title: `${key.toUpperCase()} · ${m.name}`,
+      theme: { id: 'minimal', name: 'minimal' }, size: '', dims: '34 x 39 mm',
+      file: rel, bytes: markup.length, optimized: false, material: m.id,
     })
   }
 }

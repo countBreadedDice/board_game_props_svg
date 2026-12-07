@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · d3 rounded-prism die (25x25), Regele-style. 3/4 view:
+     rounded triangular cap + two band faces. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
+     class="bgg-die bgg-die--d3-iso" data-category="dice" data-type="d3-iso"
+     data-title="d3 (Rounded Prism)" data-size="25mm" style="{{THEME_VARS}}">
+  <style>
+    .cap  { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .band-a { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .band-b { fill: var(--mat-face4, var(--primary-2)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
+    .num  { font-family: var(--font-display); font-weight: 700; font-size: 6px; text-anchor: middle; dominant-baseline: central;
+      fill: var(--mat-pip, var(--ink)); }
+    .num-inv { fill: var(--mat-face, var(--paper)); }
+    .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse class="shadow" cx="25" cy="45" rx="15" ry="2.4"/>
+  <g id="d3">
+    <path class="band-b" d="M25 30 41 22 41 36 Q41 42 34 44 L25 45Z"/>
+    <path class="band-a" d="M9 22 25 30 25 45 16 44 Q9 42 9 36Z"/>
+    <path class="cap" d="M25 6 Q33 7 41 22 L25 30 9 22 Q17 7 25 6Z"/>
+    <text class="num" x="25" y="17">3</text>
+    <text class="num" x="17" y="35">1</text>
+    <text class="num num-inv" x="33" y="34">2</text>
+  </g>
+</svg>

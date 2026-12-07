@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T14:02:08.700Z",
-  "count": 522,
+  "generated": "2026-12-07T14:43:10.894Z",
+  "count": 612,
   "assets": [
     {
       "id": "action--bw-pnp",
@@ -4053,6 +4053,276 @@
       "optimized": true
     },
     {
+      "id": "d2-iso--bw-pnp",
+      "category": "dice",
+      "type": "d2-iso",
+      "title": "d2 (Spindle)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d2-iso--bw-pnp.svg",
+      "bytes": 1416,
+      "optimized": true
+    },
+    {
+      "id": "d2-iso--dark-fantasy",
+      "category": "dice",
+      "type": "d2-iso",
+      "title": "d2 (Spindle)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d2-iso--dark-fantasy.svg",
+      "bytes": 1467,
+      "optimized": true
+    },
+    {
+      "id": "d2-iso--kids",
+      "category": "dice",
+      "type": "d2-iso",
+      "title": "d2 (Spindle)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d2-iso--kids.svg",
+      "bytes": 1436,
+      "optimized": true
+    },
+    {
+      "id": "d2-iso--minimal",
+      "category": "dice",
+      "type": "d2-iso",
+      "title": "d2 (Spindle)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d2-iso--minimal.svg",
+      "bytes": 1450,
+      "optimized": true
+    },
+    {
+      "id": "d2-iso--noir",
+      "category": "dice",
+      "type": "d2-iso",
+      "title": "d2 (Spindle)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d2-iso--noir.svg",
+      "bytes": 1419,
+      "optimized": true
+    },
+    {
+      "id": "d2-iso--scifi",
+      "category": "dice",
+      "type": "d2-iso",
+      "title": "d2 (Spindle)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d2-iso--scifi.svg",
+      "bytes": 1426,
+      "optimized": true
+    },
+    {
+      "id": "d3-iso--bw-pnp",
+      "category": "dice",
+      "type": "d3-iso",
+      "title": "d3 (Rounded Prism)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d3-iso--bw-pnp.svg",
+      "bytes": 1608,
+      "optimized": true
+    },
+    {
+      "id": "d3-iso--dark-fantasy",
+      "category": "dice",
+      "type": "d3-iso",
+      "title": "d3 (Rounded Prism)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d3-iso--dark-fantasy.svg",
+      "bytes": 1665,
+      "optimized": true
+    },
+    {
+      "id": "d3-iso--kids",
+      "category": "dice",
+      "type": "d3-iso",
+      "title": "d3 (Rounded Prism)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d3-iso--kids.svg",
+      "bytes": 1626,
+      "optimized": true
+    },
+    {
+      "id": "d3-iso--minimal",
+      "category": "dice",
+      "type": "d3-iso",
+      "title": "d3 (Rounded Prism)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d3-iso--minimal.svg",
+      "bytes": 1643,
+      "optimized": true
+    },
+    {
+      "id": "d3-iso--noir",
+      "category": "dice",
+      "type": "d3-iso",
+      "title": "d3 (Rounded Prism)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d3-iso--noir.svg",
+      "bytes": 1609,
+      "optimized": true
+    },
+    {
+      "id": "d3-iso--scifi",
+      "category": "dice",
+      "type": "d3-iso",
+      "title": "d3 (Rounded Prism)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d3-iso--scifi.svg",
+      "bytes": 1617,
+      "optimized": true
+    },
+    {
+      "id": "d3-net--bw-pnp",
+      "category": "dice",
+      "type": "d3-net",
+      "title": "d3 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "60x68mm",
+      "dims": "60 x 68 mm",
+      "file": "svg/dice/d3-net--bw-pnp.svg",
+      "bytes": 1761,
+      "optimized": true
+    },
+    {
+      "id": "d3-net--dark-fantasy",
+      "category": "dice",
+      "type": "d3-net",
+      "title": "d3 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "60x68mm",
+      "dims": "60 x 68 mm",
+      "file": "svg/dice/d3-net--dark-fantasy.svg",
+      "bytes": 1824,
+      "optimized": true
+    },
+    {
+      "id": "d3-net--kids",
+      "category": "dice",
+      "type": "d3-net",
+      "title": "d3 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "60x68mm",
+      "dims": "60 x 68 mm",
+      "file": "svg/dice/d3-net--kids.svg",
+      "bytes": 1777,
+      "optimized": true
+    },
+    {
+      "id": "d3-net--minimal",
+      "category": "dice",
+      "type": "d3-net",
+      "title": "d3 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "60x68mm",
+      "dims": "60 x 68 mm",
+      "file": "svg/dice/d3-net--minimal.svg",
+      "bytes": 1797,
+      "optimized": true
+    },
+    {
+      "id": "d3-net--noir",
+      "category": "dice",
+      "type": "d3-net",
+      "title": "d3 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "60x68mm",
+      "dims": "60 x 68 mm",
+      "file": "svg/dice/d3-net--noir.svg",
+      "bytes": 1760,
+      "optimized": true
+    },
+    {
+      "id": "d3-net--scifi",
+      "category": "dice",
+      "type": "d3-net",
+      "title": "d3 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "60x68mm",
+      "dims": "60 x 68 mm",
+      "file": "svg/dice/d3-net--scifi.svg",
+      "bytes": 1769,
+      "optimized": true
+    },
+    {
       "id": "d4-iso--bw-pnp",
       "category": "dice",
       "type": "d4-iso",
@@ -4064,7 +4334,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--bw-pnp.svg",
-      "bytes": 1614,
+      "bytes": 1754,
       "optimized": true
     },
     {
@@ -4079,7 +4349,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--dark-fantasy.svg",
-      "bytes": 1677,
+      "bytes": 1817,
       "optimized": true
     },
     {
@@ -4094,7 +4364,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--kids.svg",
-      "bytes": 1630,
+      "bytes": 1770,
       "optimized": true
     },
     {
@@ -4109,7 +4379,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--minimal.svg",
-      "bytes": 1650,
+      "bytes": 1790,
       "optimized": true
     },
     {
@@ -4124,7 +4394,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--noir.svg",
-      "bytes": 1613,
+      "bytes": 1753,
       "optimized": true
     },
     {
@@ -4139,7 +4409,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--scifi.svg",
-      "bytes": 1622,
+      "bytes": 1762,
       "optimized": true
     },
     {
@@ -4154,7 +4424,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--bw-pnp.svg",
-      "bytes": 3113,
+      "bytes": 3158,
       "optimized": true
     },
     {
@@ -4169,7 +4439,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--dark-fantasy.svg",
-      "bytes": 3290,
+      "bytes": 3335,
       "optimized": true
     },
     {
@@ -4184,7 +4454,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--kids.svg",
-      "bytes": 3091,
+      "bytes": 3136,
       "optimized": true
     },
     {
@@ -4199,7 +4469,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--minimal.svg",
-      "bytes": 3168,
+      "bytes": 3213,
       "optimized": true
     },
     {
@@ -4214,7 +4484,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--noir.svg",
-      "bytes": 3074,
+      "bytes": 3119,
       "optimized": true
     },
     {
@@ -4229,7 +4499,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--scifi.svg",
-      "bytes": 3102,
+      "bytes": 3147,
       "optimized": true
     },
     {
@@ -4334,7 +4604,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--bw-pnp.svg",
-      "bytes": 1822,
+      "bytes": 1997,
       "optimized": true
     },
     {
@@ -4349,7 +4619,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--dark-fantasy.svg",
-      "bytes": 1891,
+      "bytes": 2066,
       "optimized": true
     },
     {
@@ -4364,7 +4634,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--kids.svg",
-      "bytes": 1836,
+      "bytes": 2011,
       "optimized": true
     },
     {
@@ -4379,7 +4649,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--minimal.svg",
-      "bytes": 1859,
+      "bytes": 2034,
       "optimized": true
     },
     {
@@ -4394,7 +4664,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--noir.svg",
-      "bytes": 1819,
+      "bytes": 1994,
       "optimized": true
     },
     {
@@ -4409,7 +4679,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--scifi.svg",
-      "bytes": 1829,
+      "bytes": 2004,
       "optimized": true
     },
     {
@@ -6663,6 +6933,96 @@
       "optimized": false
     },
     {
+      "id": "d10-net--bw-pnp",
+      "category": "dice",
+      "type": "d10-net",
+      "title": "D10 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d10-net--bw-pnp.svg",
+      "bytes": 3427,
+      "optimized": false
+    },
+    {
+      "id": "d10-net--dark-fantasy",
+      "category": "dice",
+      "type": "d10-net",
+      "title": "D10 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d10-net--dark-fantasy.svg",
+      "bytes": 3436,
+      "optimized": false
+    },
+    {
+      "id": "d10-net--kids",
+      "category": "dice",
+      "type": "d10-net",
+      "title": "D10 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d10-net--kids.svg",
+      "bytes": 3461,
+      "optimized": false
+    },
+    {
+      "id": "d10-net--minimal",
+      "category": "dice",
+      "type": "d10-net",
+      "title": "D10 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d10-net--minimal.svg",
+      "bytes": 3454,
+      "optimized": false
+    },
+    {
+      "id": "d10-net--noir",
+      "category": "dice",
+      "type": "d10-net",
+      "title": "D10 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d10-net--noir.svg",
+      "bytes": 3444,
+      "optimized": false
+    },
+    {
+      "id": "d10-net--scifi",
+      "category": "dice",
+      "type": "d10-net",
+      "title": "D10 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d10-net--scifi.svg",
+      "bytes": 3444,
+      "optimized": false
+    },
+    {
       "id": "d12-net--bw-pnp",
       "category": "dice",
       "type": "d12-net",
@@ -6843,6 +7203,96 @@
       "optimized": false
     },
     {
+      "id": "d100-net--bw-pnp",
+      "category": "dice",
+      "type": "d100-net",
+      "title": "D100 Net (percentile)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d100-net--bw-pnp.svg",
+      "bytes": 3445,
+      "optimized": false
+    },
+    {
+      "id": "d100-net--dark-fantasy",
+      "category": "dice",
+      "type": "d100-net",
+      "title": "D100 Net (percentile)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d100-net--dark-fantasy.svg",
+      "bytes": 3454,
+      "optimized": false
+    },
+    {
+      "id": "d100-net--kids",
+      "category": "dice",
+      "type": "d100-net",
+      "title": "D100 Net (percentile)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d100-net--kids.svg",
+      "bytes": 3479,
+      "optimized": false
+    },
+    {
+      "id": "d100-net--minimal",
+      "category": "dice",
+      "type": "d100-net",
+      "title": "D100 Net (percentile)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d100-net--minimal.svg",
+      "bytes": 3472,
+      "optimized": false
+    },
+    {
+      "id": "d100-net--noir",
+      "category": "dice",
+      "type": "d100-net",
+      "title": "D100 Net (percentile)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d100-net--noir.svg",
+      "bytes": 3462,
+      "optimized": false
+    },
+    {
+      "id": "d100-net--scifi",
+      "category": "dice",
+      "type": "d100-net",
+      "title": "D100 Net (percentile)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "120.8 x 66.3 mm",
+      "file": "svg/dice/d100-net--scifi.svg",
+      "bytes": 3462,
+      "optimized": false
+    },
+    {
       "id": "d4-solid--bw-pnp",
       "category": "dice",
       "type": "d4-solid",
@@ -6854,7 +7304,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--bw-pnp.svg",
-      "bytes": 2036,
+      "bytes": 2113,
       "optimized": false
     },
     {
@@ -6869,7 +7319,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--dark-fantasy.svg",
-      "bytes": 2045,
+      "bytes": 2122,
       "optimized": false
     },
     {
@@ -6884,7 +7334,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--kids.svg",
-      "bytes": 2070,
+      "bytes": 2147,
       "optimized": false
     },
     {
@@ -6899,7 +7349,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--minimal.svg",
-      "bytes": 2063,
+      "bytes": 2140,
       "optimized": false
     },
     {
@@ -6914,7 +7364,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--noir.svg",
-      "bytes": 2053,
+      "bytes": 2130,
       "optimized": false
     },
     {
@@ -6929,7 +7379,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--scifi.svg",
-      "bytes": 2053,
+      "bytes": 2130,
       "optimized": false
     },
     {
@@ -6944,7 +7394,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--bw-pnp.svg",
-      "bytes": 2207,
+      "bytes": 2284,
       "optimized": false
     },
     {
@@ -6959,7 +7409,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--dark-fantasy.svg",
-      "bytes": 2216,
+      "bytes": 2293,
       "optimized": false
     },
     {
@@ -6974,7 +7424,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--kids.svg",
-      "bytes": 2241,
+      "bytes": 2318,
       "optimized": false
     },
     {
@@ -6989,7 +7439,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--minimal.svg",
-      "bytes": 2234,
+      "bytes": 2311,
       "optimized": false
     },
     {
@@ -7004,7 +7454,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--noir.svg",
-      "bytes": 2224,
+      "bytes": 2301,
       "optimized": false
     },
     {
@@ -7019,7 +7469,97 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--scifi.svg",
-      "bytes": 2224,
+      "bytes": 2301,
+      "optimized": false
+    },
+    {
+      "id": "d10-solid--bw-pnp",
+      "category": "dice",
+      "type": "d10-solid",
+      "title": "D10 (3D render)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d10-solid--bw-pnp.svg",
+      "bytes": 2866,
+      "optimized": false
+    },
+    {
+      "id": "d10-solid--dark-fantasy",
+      "category": "dice",
+      "type": "d10-solid",
+      "title": "D10 (3D render)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d10-solid--dark-fantasy.svg",
+      "bytes": 2875,
+      "optimized": false
+    },
+    {
+      "id": "d10-solid--kids",
+      "category": "dice",
+      "type": "d10-solid",
+      "title": "D10 (3D render)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d10-solid--kids.svg",
+      "bytes": 2900,
+      "optimized": false
+    },
+    {
+      "id": "d10-solid--minimal",
+      "category": "dice",
+      "type": "d10-solid",
+      "title": "D10 (3D render)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d10-solid--minimal.svg",
+      "bytes": 2893,
+      "optimized": false
+    },
+    {
+      "id": "d10-solid--noir",
+      "category": "dice",
+      "type": "d10-solid",
+      "title": "D10 (3D render)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d10-solid--noir.svg",
+      "bytes": 2883,
+      "optimized": false
+    },
+    {
+      "id": "d10-solid--scifi",
+      "category": "dice",
+      "type": "d10-solid",
+      "title": "D10 (3D render)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d10-solid--scifi.svg",
+      "bytes": 2883,
       "optimized": false
     },
     {
@@ -7034,7 +7574,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--bw-pnp.svg",
-      "bytes": 2692,
+      "bytes": 2769,
       "optimized": false
     },
     {
@@ -7049,7 +7589,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--dark-fantasy.svg",
-      "bytes": 2701,
+      "bytes": 2778,
       "optimized": false
     },
     {
@@ -7064,7 +7604,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--kids.svg",
-      "bytes": 2726,
+      "bytes": 2803,
       "optimized": false
     },
     {
@@ -7079,7 +7619,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--minimal.svg",
-      "bytes": 2719,
+      "bytes": 2796,
       "optimized": false
     },
     {
@@ -7094,7 +7634,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--noir.svg",
-      "bytes": 2709,
+      "bytes": 2786,
       "optimized": false
     },
     {
@@ -7109,7 +7649,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--scifi.svg",
-      "bytes": 2709,
+      "bytes": 2786,
       "optimized": false
     },
     {
@@ -7124,7 +7664,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--bw-pnp.svg",
-      "bytes": 3293,
+      "bytes": 3370,
       "optimized": false
     },
     {
@@ -7139,7 +7679,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--dark-fantasy.svg",
-      "bytes": 3302,
+      "bytes": 3379,
       "optimized": false
     },
     {
@@ -7154,7 +7694,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--kids.svg",
-      "bytes": 3327,
+      "bytes": 3404,
       "optimized": false
     },
     {
@@ -7169,7 +7709,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--minimal.svg",
-      "bytes": 3320,
+      "bytes": 3397,
       "optimized": false
     },
     {
@@ -7184,7 +7724,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--noir.svg",
-      "bytes": 3310,
+      "bytes": 3387,
       "optimized": false
     },
     {
@@ -7199,8 +7739,866 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--scifi.svg",
-      "bytes": 3310,
+      "bytes": 3387,
       "optimized": false
+    },
+    {
+      "id": "d100-solid--bw-pnp",
+      "category": "dice",
+      "type": "d100-solid",
+      "title": "D100 (3D render, percentile)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d100-solid--bw-pnp.svg",
+      "bytes": 2870,
+      "optimized": false
+    },
+    {
+      "id": "d100-solid--dark-fantasy",
+      "category": "dice",
+      "type": "d100-solid",
+      "title": "D100 (3D render, percentile)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d100-solid--dark-fantasy.svg",
+      "bytes": 2879,
+      "optimized": false
+    },
+    {
+      "id": "d100-solid--kids",
+      "category": "dice",
+      "type": "d100-solid",
+      "title": "D100 (3D render, percentile)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d100-solid--kids.svg",
+      "bytes": 2904,
+      "optimized": false
+    },
+    {
+      "id": "d100-solid--minimal",
+      "category": "dice",
+      "type": "d100-solid",
+      "title": "D100 (3D render, percentile)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d100-solid--minimal.svg",
+      "bytes": 2897,
+      "optimized": false
+    },
+    {
+      "id": "d100-solid--noir",
+      "category": "dice",
+      "type": "d100-solid",
+      "title": "D100 (3D render, percentile)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d100-solid--noir.svg",
+      "bytes": 2887,
+      "optimized": false
+    },
+    {
+      "id": "d100-solid--scifi",
+      "category": "dice",
+      "type": "d100-solid",
+      "title": "D100 (3D render, percentile)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/dice/d100-solid--scifi.svg",
+      "bytes": 2887,
+      "optimized": false
+    },
+    {
+      "id": "d6-iso--bone",
+      "category": "materials",
+      "type": "d6-iso",
+      "title": "D6-ISO · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d6-iso--bone.svg",
+      "bytes": 3287,
+      "optimized": true,
+      "material": "bone"
+    },
+    {
+      "id": "d6-iso--brass",
+      "category": "materials",
+      "type": "d6-iso",
+      "title": "D6-ISO · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d6-iso--brass.svg",
+      "bytes": 3315,
+      "optimized": true,
+      "material": "brass"
+    },
+    {
+      "id": "d6-iso--jade",
+      "category": "materials",
+      "type": "d6-iso",
+      "title": "D6-ISO · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d6-iso--jade.svg",
+      "bytes": 3287,
+      "optimized": true,
+      "material": "jade"
+    },
+    {
+      "id": "d6-iso--obsidian",
+      "category": "materials",
+      "type": "d6-iso",
+      "title": "D6-ISO · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d6-iso--obsidian.svg",
+      "bytes": 3399,
+      "optimized": true,
+      "material": "obsidian"
+    },
+    {
+      "id": "d6-iso--pearl",
+      "category": "materials",
+      "type": "d6-iso",
+      "title": "D6-ISO · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d6-iso--pearl.svg",
+      "bytes": 3315,
+      "optimized": true,
+      "material": "pearl"
+    },
+    {
+      "id": "d6-iso--ruby",
+      "category": "materials",
+      "type": "d6-iso",
+      "title": "D6-ISO · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d6-iso--ruby.svg",
+      "bytes": 3287,
+      "optimized": true,
+      "material": "ruby"
+    },
+    {
+      "id": "d4-iso--bone",
+      "category": "materials",
+      "type": "d4-iso",
+      "title": "D4-ISO · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d4-iso--bone.svg",
+      "bytes": 1921,
+      "optimized": true,
+      "material": "bone"
+    },
+    {
+      "id": "d4-iso--brass",
+      "category": "materials",
+      "type": "d4-iso",
+      "title": "D4-ISO · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d4-iso--brass.svg",
+      "bytes": 1930,
+      "optimized": true,
+      "material": "brass"
+    },
+    {
+      "id": "d4-iso--jade",
+      "category": "materials",
+      "type": "d4-iso",
+      "title": "D4-ISO · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d4-iso--jade.svg",
+      "bytes": 1921,
+      "optimized": true,
+      "material": "jade"
+    },
+    {
+      "id": "d4-iso--obsidian",
+      "category": "materials",
+      "type": "d4-iso",
+      "title": "D4-ISO · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d4-iso--obsidian.svg",
+      "bytes": 1957,
+      "optimized": true,
+      "material": "obsidian"
+    },
+    {
+      "id": "d4-iso--pearl",
+      "category": "materials",
+      "type": "d4-iso",
+      "title": "D4-ISO · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d4-iso--pearl.svg",
+      "bytes": 1930,
+      "optimized": true,
+      "material": "pearl"
+    },
+    {
+      "id": "d4-iso--ruby",
+      "category": "materials",
+      "type": "d4-iso",
+      "title": "D4-ISO · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d4-iso--ruby.svg",
+      "bytes": 1921,
+      "optimized": true,
+      "material": "ruby"
+    },
+    {
+      "id": "d8-iso--bone",
+      "category": "materials",
+      "type": "d8-iso",
+      "title": "D8-ISO · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d8-iso--bone.svg",
+      "bytes": 2162,
+      "optimized": true,
+      "material": "bone"
+    },
+    {
+      "id": "d8-iso--brass",
+      "category": "materials",
+      "type": "d8-iso",
+      "title": "D8-ISO · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d8-iso--brass.svg",
+      "bytes": 2172,
+      "optimized": true,
+      "material": "brass"
+    },
+    {
+      "id": "d8-iso--jade",
+      "category": "materials",
+      "type": "d8-iso",
+      "title": "D8-ISO · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d8-iso--jade.svg",
+      "bytes": 2162,
+      "optimized": true,
+      "material": "jade"
+    },
+    {
+      "id": "d8-iso--obsidian",
+      "category": "materials",
+      "type": "d8-iso",
+      "title": "D8-ISO · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d8-iso--obsidian.svg",
+      "bytes": 2202,
+      "optimized": true,
+      "material": "obsidian"
+    },
+    {
+      "id": "d8-iso--pearl",
+      "category": "materials",
+      "type": "d8-iso",
+      "title": "D8-ISO · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d8-iso--pearl.svg",
+      "bytes": 2172,
+      "optimized": true,
+      "material": "pearl"
+    },
+    {
+      "id": "d8-iso--ruby",
+      "category": "materials",
+      "type": "d8-iso",
+      "title": "D8-ISO · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d8-iso--ruby.svg",
+      "bytes": 2162,
+      "optimized": true,
+      "material": "ruby"
+    },
+    {
+      "id": "d2-iso--bone",
+      "category": "materials",
+      "type": "d2-iso",
+      "title": "D2-ISO · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d2-iso--bone.svg",
+      "bytes": 1587,
+      "optimized": true,
+      "material": "bone"
+    },
+    {
+      "id": "d2-iso--brass",
+      "category": "materials",
+      "type": "d2-iso",
+      "title": "D2-ISO · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d2-iso--brass.svg",
+      "bytes": 1594,
+      "optimized": true,
+      "material": "brass"
+    },
+    {
+      "id": "d2-iso--jade",
+      "category": "materials",
+      "type": "d2-iso",
+      "title": "D2-ISO · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d2-iso--jade.svg",
+      "bytes": 1587,
+      "optimized": true,
+      "material": "jade"
+    },
+    {
+      "id": "d2-iso--obsidian",
+      "category": "materials",
+      "type": "d2-iso",
+      "title": "D2-ISO · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d2-iso--obsidian.svg",
+      "bytes": 1615,
+      "optimized": true,
+      "material": "obsidian"
+    },
+    {
+      "id": "d2-iso--pearl",
+      "category": "materials",
+      "type": "d2-iso",
+      "title": "D2-ISO · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d2-iso--pearl.svg",
+      "bytes": 1594,
+      "optimized": true,
+      "material": "pearl"
+    },
+    {
+      "id": "d2-iso--ruby",
+      "category": "materials",
+      "type": "d2-iso",
+      "title": "D2-ISO · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d2-iso--ruby.svg",
+      "bytes": 1587,
+      "optimized": true,
+      "material": "ruby"
+    },
+    {
+      "id": "d3-iso--bone",
+      "category": "materials",
+      "type": "d3-iso",
+      "title": "D3-ISO · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d3-iso--bone.svg",
+      "bytes": 1777,
+      "optimized": true,
+      "material": "bone"
+    },
+    {
+      "id": "d3-iso--brass",
+      "category": "materials",
+      "type": "d3-iso",
+      "title": "D3-ISO · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d3-iso--brass.svg",
+      "bytes": 1785,
+      "optimized": true,
+      "material": "brass"
+    },
+    {
+      "id": "d3-iso--jade",
+      "category": "materials",
+      "type": "d3-iso",
+      "title": "D3-ISO · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d3-iso--jade.svg",
+      "bytes": 1777,
+      "optimized": true,
+      "material": "jade"
+    },
+    {
+      "id": "d3-iso--obsidian",
+      "category": "materials",
+      "type": "d3-iso",
+      "title": "D3-ISO · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d3-iso--obsidian.svg",
+      "bytes": 1809,
+      "optimized": true,
+      "material": "obsidian"
+    },
+    {
+      "id": "d3-iso--pearl",
+      "category": "materials",
+      "type": "d3-iso",
+      "title": "D3-ISO · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d3-iso--pearl.svg",
+      "bytes": 1785,
+      "optimized": true,
+      "material": "pearl"
+    },
+    {
+      "id": "d3-iso--ruby",
+      "category": "materials",
+      "type": "d3-iso",
+      "title": "D3-ISO · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/materials/d3-iso--ruby.svg",
+      "bytes": 1777,
+      "optimized": true,
+      "material": "ruby"
+    },
+    {
+      "id": "d10-solid--bone",
+      "category": "materials",
+      "type": "d10-solid",
+      "title": "D10 · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d10-solid--bone.svg",
+      "bytes": 3051,
+      "optimized": false,
+      "material": "bone"
+    },
+    {
+      "id": "d10-solid--brass",
+      "category": "materials",
+      "type": "d10-solid",
+      "title": "D10 · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d10-solid--brass.svg",
+      "bytes": 3051,
+      "optimized": false,
+      "material": "brass"
+    },
+    {
+      "id": "d10-solid--jade",
+      "category": "materials",
+      "type": "d10-solid",
+      "title": "D10 · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d10-solid--jade.svg",
+      "bytes": 3051,
+      "optimized": false,
+      "material": "jade"
+    },
+    {
+      "id": "d10-solid--obsidian",
+      "category": "materials",
+      "type": "d10-solid",
+      "title": "D10 · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d10-solid--obsidian.svg",
+      "bytes": 3051,
+      "optimized": false,
+      "material": "obsidian"
+    },
+    {
+      "id": "d10-solid--pearl",
+      "category": "materials",
+      "type": "d10-solid",
+      "title": "D10 · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d10-solid--pearl.svg",
+      "bytes": 3051,
+      "optimized": false,
+      "material": "pearl"
+    },
+    {
+      "id": "d10-solid--ruby",
+      "category": "materials",
+      "type": "d10-solid",
+      "title": "D10 · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d10-solid--ruby.svg",
+      "bytes": 3051,
+      "optimized": false,
+      "material": "ruby"
+    },
+    {
+      "id": "d20-solid--bone",
+      "category": "materials",
+      "type": "d20-solid",
+      "title": "D20 · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d20-solid--bone.svg",
+      "bytes": 3555,
+      "optimized": false,
+      "material": "bone"
+    },
+    {
+      "id": "d20-solid--brass",
+      "category": "materials",
+      "type": "d20-solid",
+      "title": "D20 · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d20-solid--brass.svg",
+      "bytes": 3555,
+      "optimized": false,
+      "material": "brass"
+    },
+    {
+      "id": "d20-solid--jade",
+      "category": "materials",
+      "type": "d20-solid",
+      "title": "D20 · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d20-solid--jade.svg",
+      "bytes": 3555,
+      "optimized": false,
+      "material": "jade"
+    },
+    {
+      "id": "d20-solid--obsidian",
+      "category": "materials",
+      "type": "d20-solid",
+      "title": "D20 · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d20-solid--obsidian.svg",
+      "bytes": 3555,
+      "optimized": false,
+      "material": "obsidian"
+    },
+    {
+      "id": "d20-solid--pearl",
+      "category": "materials",
+      "type": "d20-solid",
+      "title": "D20 · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d20-solid--pearl.svg",
+      "bytes": 3555,
+      "optimized": false,
+      "material": "pearl"
+    },
+    {
+      "id": "d20-solid--ruby",
+      "category": "materials",
+      "type": "d20-solid",
+      "title": "D20 · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d20-solid--ruby.svg",
+      "bytes": 3555,
+      "optimized": false,
+      "material": "ruby"
+    },
+    {
+      "id": "d12-solid--bone",
+      "category": "materials",
+      "type": "d12-solid",
+      "title": "D12 · Bone",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d12-solid--bone.svg",
+      "bytes": 2954,
+      "optimized": false,
+      "material": "bone"
+    },
+    {
+      "id": "d12-solid--brass",
+      "category": "materials",
+      "type": "d12-solid",
+      "title": "D12 · Brass Metal",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d12-solid--brass.svg",
+      "bytes": 2954,
+      "optimized": false,
+      "material": "brass"
+    },
+    {
+      "id": "d12-solid--jade",
+      "category": "materials",
+      "type": "d12-solid",
+      "title": "D12 · Jade Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d12-solid--jade.svg",
+      "bytes": 2954,
+      "optimized": false,
+      "material": "jade"
+    },
+    {
+      "id": "d12-solid--obsidian",
+      "category": "materials",
+      "type": "d12-solid",
+      "title": "D12 · Obsidian",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d12-solid--obsidian.svg",
+      "bytes": 2954,
+      "optimized": false,
+      "material": "obsidian"
+    },
+    {
+      "id": "d12-solid--pearl",
+      "category": "materials",
+      "type": "d12-solid",
+      "title": "D12 · Pearl Ivory",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d12-solid--pearl.svg",
+      "bytes": 2954,
+      "optimized": false,
+      "material": "pearl"
+    },
+    {
+      "id": "d12-solid--ruby",
+      "category": "materials",
+      "type": "d12-solid",
+      "title": "D12 · Ruby Resin",
+      "theme": {
+        "id": "minimal",
+        "name": "minimal"
+      },
+      "size": "",
+      "dims": "34 x 39 mm",
+      "file": "svg/materials/d12-solid--ruby.svg",
+      "bytes": 2954,
+      "optimized": false,
+      "material": "ruby"
     },
     {
       "id": "hex-grid-8x6--bw-pnp",
