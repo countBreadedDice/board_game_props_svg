@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 14 14">
+  <style>
+    .bgg-anim--gem-pulse .gem   { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .bgg-anim--gem-pulse .val   { font-family: var(--font-display); font-weight: 700; font-size: 5.2px; fill: var(--on-primary); text-anchor: middle; }
+    .bgg-anim--gem-pulse .ring  { fill: none; stroke: var(--gold); stroke-width: .45; stroke-dasharray: 1.2 .9; }
+    .bgg-anim--gem-pulse .pulse {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: pulseGem 1.4s ease-in-out infinite alternate;
+    }
+    .bgg-anim--gem-pulse .ring-wave {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: pulseGemRing 1.4s ease-out infinite;
+    }
+    @keyframes pulseGem {
+      from { transform: scale(1); }
+      to   { transform: scale(1.1); }
+    }
+    @keyframes pulseGemRing {
+      from { transform: scale(0.92); opacity: 0.9; }
+      to   { transform: scale(1.22); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bgg-anim--gem-pulse .pulse, .bgg-anim--gem-pulse .ring-wave { animation: none; }
+      .bgg-anim--gem-pulse .ring-wave { opacity: .45; }
+    }
+    @media print {
+      .bgg-anim--gem-pulse .pulse, .bgg-anim--gem-pulse .ring-wave { animation: none; }
+      .bgg-anim--gem-pulse .ring-wave { opacity: .45; }
+    }
+  </style>
+  <g id="placement--gem-pulse--bw-pnp" transform="translate(7 7)">
+    <circle r="6" class="ring ring-wave"/>
+    <g class="pulse">
+      <path d="m0-5.3 4.6 2.7v5.2L0 5.3l-4.6-2.7v-5.2Z" class="gem"/>
+      <text y="1.9" class="val">4</text>
+    </g>
+  </g>
+</svg>

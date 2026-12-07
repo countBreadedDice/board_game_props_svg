@@ -39,6 +39,7 @@ If the target repo already has a props pipeline (e.g. `scripts/build.mjs` + `tok
 - `<use>` inherits custom properties from its **original tree** in some renderers — inline content or re-declare vars at the use site for runtime theming.
 - **CSS `transform` animations overwrite an element's `transform="translate(…)"` attribute** (same property — the animation wins, the object flies away). Animate a child `<g>` inside a static wrapper `<g transform>`, never the positioned element itself.
 - **`transform-origin` percentages resolve against the SVG viewport unless `transform-box: fill-box`** is set — rotation/scaling pivots land in the wrong place (worse in Safari). Set both on every animated element. Details + loop/stagger recipes: `references/animation.md`.
+- **Class selectors and `@keyframes` names are document-global when SVGs are inlined together** — two files defining `.bob` or `@keyframes bounce` collide last-one-wins, silently restyling each other. Scope rules through the root variant class (`.bgg-anim--chip-bob .bob {…}`) and name keyframes uniquely per prop (`bobChip`, `tumbleDie`). Gallery pages and bundlers make this bite immediately; standalone files hide it.
 
 ## References
 

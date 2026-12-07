@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T10:51:57.767Z",
-  "count": 90,
+  "generated": "2026-12-07T11:14:39.439Z",
+  "count": 108,
   "assets": [
     {
       "id": "action--bw-pnp",
@@ -810,6 +810,276 @@
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--scifi.svg",
       "bytes": 1170,
+      "optimized": true
+    },
+    {
+      "id": "chip-bob--bw-pnp",
+      "category": "animated",
+      "type": "chip-bob",
+      "title": "Currency Chip (bobbing)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/animated/chip-bob--bw-pnp.svg",
+      "bytes": 2180,
+      "optimized": true
+    },
+    {
+      "id": "chip-bob--dark-fantasy",
+      "category": "animated",
+      "type": "chip-bob",
+      "title": "Currency Chip (bobbing)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/animated/chip-bob--dark-fantasy.svg",
+      "bytes": 2201,
+      "optimized": true
+    },
+    {
+      "id": "chip-bob--kids",
+      "category": "animated",
+      "type": "chip-bob",
+      "title": "Currency Chip (bobbing)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/animated/chip-bob--kids.svg",
+      "bytes": 2210,
+      "optimized": true
+    },
+    {
+      "id": "chip-bob--minimal",
+      "category": "animated",
+      "type": "chip-bob",
+      "title": "Currency Chip (bobbing)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/animated/chip-bob--minimal.svg",
+      "bytes": 2209,
+      "optimized": true
+    },
+    {
+      "id": "chip-bob--noir",
+      "category": "animated",
+      "type": "chip-bob",
+      "title": "Currency Chip (bobbing)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/animated/chip-bob--noir.svg",
+      "bytes": 2193,
+      "optimized": true
+    },
+    {
+      "id": "chip-bob--scifi",
+      "category": "animated",
+      "type": "chip-bob",
+      "title": "Currency Chip (bobbing)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/animated/chip-bob--scifi.svg",
+      "bytes": 2195,
+      "optimized": true
+    },
+    {
+      "id": "d6-tumble--bw-pnp",
+      "category": "animated",
+      "type": "d6-tumble",
+      "title": "d6 (tumble spinner)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/animated/d6-tumble--bw-pnp.svg",
+      "bytes": 3150,
+      "optimized": true
+    },
+    {
+      "id": "d6-tumble--dark-fantasy",
+      "category": "animated",
+      "type": "d6-tumble",
+      "title": "d6 (tumble spinner)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/animated/d6-tumble--dark-fantasy.svg",
+      "bytes": 3207,
+      "optimized": true
+    },
+    {
+      "id": "d6-tumble--kids",
+      "category": "animated",
+      "type": "d6-tumble",
+      "title": "d6 (tumble spinner)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/animated/d6-tumble--kids.svg",
+      "bytes": 3168,
+      "optimized": true
+    },
+    {
+      "id": "d6-tumble--minimal",
+      "category": "animated",
+      "type": "d6-tumble",
+      "title": "d6 (tumble spinner)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/animated/d6-tumble--minimal.svg",
+      "bytes": 3185,
+      "optimized": true
+    },
+    {
+      "id": "d6-tumble--noir",
+      "category": "animated",
+      "type": "d6-tumble",
+      "title": "d6 (tumble spinner)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/animated/d6-tumble--noir.svg",
+      "bytes": 3151,
+      "optimized": true
+    },
+    {
+      "id": "d6-tumble--scifi",
+      "category": "animated",
+      "type": "d6-tumble",
+      "title": "d6 (tumble spinner)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/animated/d6-tumble--scifi.svg",
+      "bytes": 3159,
+      "optimized": true
+    },
+    {
+      "id": "gem-pulse--bw-pnp",
+      "category": "animated",
+      "type": "gem-pulse",
+      "title": "Cost Gem (pulse)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "14mm",
+      "dims": "14 x 14 mm",
+      "file": "svg/animated/gem-pulse--bw-pnp.svg",
+      "bytes": 2041,
+      "optimized": true
+    },
+    {
+      "id": "gem-pulse--dark-fantasy",
+      "category": "animated",
+      "type": "gem-pulse",
+      "title": "Cost Gem (pulse)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "14mm",
+      "dims": "14 x 14 mm",
+      "file": "svg/animated/gem-pulse--dark-fantasy.svg",
+      "bytes": 2056,
+      "optimized": true
+    },
+    {
+      "id": "gem-pulse--kids",
+      "category": "animated",
+      "type": "gem-pulse",
+      "title": "Cost Gem (pulse)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "14mm",
+      "dims": "14 x 14 mm",
+      "file": "svg/animated/gem-pulse--kids.svg",
+      "bytes": 2073,
+      "optimized": true
+    },
+    {
+      "id": "gem-pulse--minimal",
+      "category": "animated",
+      "type": "gem-pulse",
+      "title": "Cost Gem (pulse)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "14mm",
+      "dims": "14 x 14 mm",
+      "file": "svg/animated/gem-pulse--minimal.svg",
+      "bytes": 2069,
+      "optimized": true
+    },
+    {
+      "id": "gem-pulse--noir",
+      "category": "animated",
+      "type": "gem-pulse",
+      "title": "Cost Gem (pulse)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "14mm",
+      "dims": "14 x 14 mm",
+      "file": "svg/animated/gem-pulse--noir.svg",
+      "bytes": 2056,
+      "optimized": true
+    },
+    {
+      "id": "gem-pulse--scifi",
+      "category": "animated",
+      "type": "gem-pulse",
+      "title": "Cost Gem (pulse)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "14mm",
+      "dims": "14 x 14 mm",
+      "file": "svg/animated/gem-pulse--scifi.svg",
+      "bytes": 2057,
       "optimized": true
     },
     {

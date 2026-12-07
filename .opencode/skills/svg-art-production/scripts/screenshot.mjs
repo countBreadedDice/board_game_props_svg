@@ -24,6 +24,7 @@ const out = resolve(flag('out', 'screenshot.png'));
 const [w, h] = String(flag('window', '1280,800')).split(',');
 const scale = flag('scale', '1');
 const timeout = Number(flag('timeout', '45000'));
+const virtualTime = flag('virtual-time', null); // ms of virtual clock to fast-forward — captures animation frames at deterministic phases
 const transparent = argv.includes('--transparent') || target.endsWith('.svg');
 
 const env = process.env;
@@ -72,6 +73,7 @@ const args = [
   `--screenshot=${out}`,
 ];
 if (transparent) args.push('--default-background-color=00000000');
+if (virtualTime !== null) args.push(`--virtual-time-budget=${virtualTime}`);
 args.push(url);
 
 const res = spawnSync(bin, args, { timeout });

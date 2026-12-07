@@ -7,7 +7,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  *  already namespaced, so no collisions), with category/theme filters and a
  *  light/dark backdrop toggle. */
 export function buildGallery(distDir, manifest, themesFull) {
-  const order = ['cards', 'dice', 'pawns', 'tokens', 'boards', 'print']
+  const order = ['cards', 'dice', 'pawns', 'tokens', 'animated', 'boards', 'print']
   const themes = themesFull || [...new Map(manifest.map((a) => [a.theme.id, a.theme])).values()]
 
   const groups = order

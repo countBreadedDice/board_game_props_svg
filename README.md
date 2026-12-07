@@ -22,6 +22,7 @@ so the gallery works straight from this repo.
 | Dice | d6 isometric + d6 net + **d4/d8/d12/d20 nets** (true polyhedron unfoldings) | 6 |
 | Pawns | meeple | 6 |
 | Tokens | currency chip | 6 |
+| Animated | chip bob, d6 tumble spinner, cost-gem pulse — CSS-animated, reduced-motion + print gated | 6 |
 | Boards | generated 8×6 hex-grid | 6 |
 | Print | **A4 9-up imposition sheets** with trim outlines + crop marks | 6 |
 
@@ -51,6 +52,7 @@ src/                    # EDITABLE TEMPLATES (one per prop)
   dice/                 #   d6 isometric + d6 flat net
   pawns/                #   meeple (primitive-composed — head/arms/base all editable)
   tokens/               #   currency chip
+  animated/             #   chip-bob, d6-tumble, gem-pulse (see the svg-art-production skill)
 scripts/
   build.mjs             # pipeline: templates → themed assets → nets → boards → manifest → gallery
   impose.mjs            # A4 9-up print sheets (style-scoped nested svg instances)

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  bgg · TEMPLATE · animated currency chip — idle bob (digital category)
+  The theme placeholder in the root style attribute is replaced by
+  scripts/build.mjs with theme CSS vars, same as every other template.
+  Animation rules per references/animation.md: root-class-scoped selectors,
+  unique keyframe names, static wrapper + animated child, fill-box origins,
+  prefers-reduced-motion + @media print gates (the file still prints as the
+  resting frame).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20mm" height="20mm"
+     class="bgg-anim bgg-anim--chip-bob" data-category="animated" data-type="chip-bob"
+     data-title="Currency Chip (bobbing)" data-size="20mm" style="{{THEME_VARS}}">
+  <style>
+    .bgg-anim--chip-bob .rim   { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
+    .bgg-anim--chip-bob .face  { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }
+    .bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .bgg-anim--chip-bob .shadow { fill: var(--ink); opacity: .15; }
+    .bgg-anim--chip-bob .bob {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      animation: bobChip 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
+    }
+    .bgg-anim--chip-bob .shadow-pulse {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: bobChipShadow 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
+    }
+    @keyframes bobChip {
+      0%   { transform: translateY(0) scale(1, 1); }
+      50%  { transform: translateY(-0.8px) scale(0.985, 1.03); }
+      100% { transform: translateY(-1.6px) scale(1, 1); }
+    }
+    @keyframes bobChipShadow {
+      0%   { transform: scale(1); }
+      100% { transform: scale(0.78); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bgg-anim--chip-bob .bob, .bgg-anim--chip-bob .shadow-pulse { animation: none; }
+    }
+    @media print {
+      .bgg-anim--chip-bob .bob, .bgg-anim--chip-bob .shadow-pulse { animation: none; }
+    }
+  </style>
+
+  <g id="shadow" transform="translate(10 17.4)">
+    <ellipse class="shadow shadow-pulse" cx="0" cy="0" rx="6.8" ry="1.3"/>
+  </g>
+
+  <g id="placement" transform="translate(10 10)">
+    <g class="bob">
+      <circle class="rim" r="7.6"/>
+      <circle class="face" r="5.4"/>
+      <text class="denom" x="0" y="2.2">5</text>
+    </g>
+  </g>
+</svg>

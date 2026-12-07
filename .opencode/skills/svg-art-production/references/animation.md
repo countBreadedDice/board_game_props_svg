@@ -60,6 +60,10 @@ copy-width, and always `linear` timing (any other easing jerks at the loop seam)
 
 - Keyframes live inside the SVG's own `<style>` — CSS animations run even when the file is
   loaded via `<img>` or CSS `background` (no JS inside SVG ever does; don't add any).
+- **Collision discipline (gallery/inline context):** scope every rule through the root variant
+  class (`.bgg-anim--chip-bob .bob {…}`, never bare `.bob`) and give each prop's `@keyframes` a
+  unique name (`bobChip`, not `bounce`) — in one HTML document, class rules and keyframe names
+  are global and later files overwrite earlier ones.
 - Animated colors still come from variables (`fill: var(--gold)`); theme swapping keeps working.
 - **Reduced motion is mandatory for production web:**
   `@media (prefers-reduced-motion: reduce) { .bouncing, .layer { animation: none } }`

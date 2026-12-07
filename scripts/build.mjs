@@ -21,7 +21,7 @@ import { buildGallery } from './lib/gallery.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
-const TEMPLATE_DIRS = ['cards', 'dice', 'pawns', 'tokens']
+const TEMPLATE_DIRS = ['cards', 'dice', 'pawns', 'tokens', 'animated']
 
 rmSync(DIST, { recursive: true, force: true })
 mkdirSync(DIST, { recursive: true })
