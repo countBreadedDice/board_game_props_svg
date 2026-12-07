@@ -10,9 +10,33 @@ npm run impose     # generate dist/print A4 sheets + refresh gallery
 npm run sheets     # both in one go
 ```
 
-Open `dist/gallery/index.html` — every generated asset, filterable by category and theme,
-with a backdrop toggle and one-click SVG downloads. No server needed; `dist/` is committed,
-so the gallery works straight from this repo.
+Open `dist/gallery/index.html` — the **documentation-style showcase site**: hero with live-animated
+props, sidebar docs (Theming, Registry), every asset in themed tiles with *Copy SVG / download /
+install* actions, a **live re-theme switcher** (one attribute swap restyles all 108 inline previews —
+the architecture demonstrating itself), motion toggle, dark mode, and search. No server needed.
+
+## Install with shadcn
+
+`npm run build` also emits a **shadcn-compatible component registry** (`dist/registry.json` +
+`dist/r/*.json` — one JSX component per prop, 17 total). Serve `dist/` (GitHub Pages works) and:
+
+```bash
+npx shadcn@latest add https://<your-site>/registry.json          # browse & pick
+npx shadcn@latest add https://<your-site>/r/chip-bob.json        # one component
+```
+
+Each component ships the mm-unit SVG as JSX plus the default theme as a CSS-variable map:
+
+```jsx
+import { BgpChipBob } from "@/components/bgp/chip-bob"
+
+<BgpChipBob className="w-10" themeVars={{ "--gold": "#c9a227" }} />
+```
+
+> The registry base URL is generated from `BGP_SITE_BASE` (env var, defaults to
+> `https://countBreadedDice.github.io/board_game_props_svg`). Enable GitHub Pages on `main`
+> with `/dist` as source… or keep `dist/gallery` reachable at that path, then components,
+> previews and `npx shadcn add` all work off the same static folder with zero build infra.
 
 ## What's in the library
 
@@ -54,7 +78,8 @@ src/                    # EDITABLE TEMPLATES (one per prop)
   tokens/               #   currency chip
   animated/             #   chip-bob, d6-tumble, gem-pulse (see the svg-art-production skill)
 scripts/
-  build.mjs             # pipeline: templates → themed assets → nets → boards → manifest → gallery
+  build.mjs             # pipeline: templates → themed assets → nets → boards → registry → manifest → site
+  registry.mjs          # shadcn registry: dist/registry.json + dist/r/*.json (JSX, themeVars prop)
   impose.mjs            # A4 9-up print sheets (style-scoped nested svg instances)
   lib/theme.mjs         # theme loading → CSS var strings
   lib/svg.mjs           # placeholder injection, id namespacing, svgo (optional)

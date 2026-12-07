@@ -1,0 +1,212 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "board-game-props",
+  "homepage": "https://countBreadedDice.github.io/board_game_props_svg",
+  "description": "Production SVG board-game props — cards, dice, pawns, tokens, animated chips — as installable React components.",
+  "items": [
+    {
+      "name": "action",
+      "type": "registry:component",
+      "title": "Action Card",
+      "description": "Board-game prop “Action Card” (cards, 63 x 88 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/action.jsx"
+        }
+      ]
+    },
+    {
+      "name": "card-back",
+      "type": "registry:component",
+      "title": "Card Back",
+      "description": "Board-game prop “Card Back” (cards, 63 x 88 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/card-back.jsx"
+        }
+      ]
+    },
+    {
+      "name": "character",
+      "type": "registry:component",
+      "title": "Character Card",
+      "description": "Board-game prop “Character Card” (cards, 63 x 88 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/character.jsx"
+        }
+      ]
+    },
+    {
+      "name": "equipment",
+      "type": "registry:component",
+      "title": "Equipment Card",
+      "description": "Board-game prop “Equipment Card” (cards, 63 x 88 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/equipment.jsx"
+        }
+      ]
+    },
+    {
+      "name": "resource",
+      "type": "registry:component",
+      "title": "Resource Card",
+      "description": "Board-game prop “Resource Card” (cards, 63 x 88 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/resource.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d6-iso",
+      "type": "registry:component",
+      "title": "d6 (Isometric)",
+      "description": "Board-game prop “d6 (Isometric)” (dice, 25 x 25 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d6-iso.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d6-net",
+      "type": "registry:component",
+      "title": "d6 Net (print)",
+      "description": "Board-game prop “d6 Net (print)” (dice, 60 x 80 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d6-net.jsx"
+        }
+      ]
+    },
+    {
+      "name": "meeple",
+      "type": "registry:component",
+      "title": "Meeple",
+      "description": "Board-game prop “Meeple” (pawns, 20 x 20 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/meeple.jsx"
+        }
+      ]
+    },
+    {
+      "name": "chip",
+      "type": "registry:component",
+      "title": "Currency Chip",
+      "description": "Board-game prop “Currency Chip” (tokens, 20 x 20 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/chip.jsx"
+        }
+      ]
+    },
+    {
+      "name": "chip-bob",
+      "type": "registry:component",
+      "title": "Currency Chip (bobbing)",
+      "description": "Board-game prop “Currency Chip (bobbing)” (animated, 20 x 20 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/chip-bob.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d6-tumble",
+      "type": "registry:component",
+      "title": "d6 (tumble spinner)",
+      "description": "Board-game prop “d6 (tumble spinner)” (animated, 25 x 25 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d6-tumble.jsx"
+        }
+      ]
+    },
+    {
+      "name": "gem-pulse",
+      "type": "registry:component",
+      "title": "Cost Gem (pulse)",
+      "description": "Board-game prop “Cost Gem (pulse)” (animated, 14 x 14 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/gem-pulse.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d4-net",
+      "type": "registry:component",
+      "title": "D4 Net (print)",
+      "description": "Board-game prop “D4 Net (print)” (dice, 118.9 x 54.0 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d4-net.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d8-net",
+      "type": "registry:component",
+      "title": "D8 Net (print)",
+      "description": "Board-game prop “D8 Net (print)” (dice, 118.9 x 68.0 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d8-net.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d12-net",
+      "type": "registry:component",
+      "title": "D12 Net (print)",
+      "description": "Board-game prop “D12 Net (print)” (dice, 120.8 x 90.2 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d12-net.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d20-net",
+      "type": "registry:component",
+      "title": "D20 Net (print)",
+      "description": "Board-game prop “D20 Net (print)” (dice, 120.8 x 94.0 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d20-net.jsx"
+        }
+      ]
+    },
+    {
+      "name": "hex-grid-8x6",
+      "type": "registry:component",
+      "title": "Hex Board 8x6",
+      "description": "Board-game prop “Hex Board 8x6” (boards, 70.5 x 64 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/hex-grid-8x6.jsx"
+        }
+      ]
+    }
+  ]
+}

@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url'
 import { loadThemes, themeVars } from './lib/theme.mjs'
 import { injectVars, namespaceIds, readMeta, optimize, svgoActive } from './lib/svg.mjs'
 import { hexBoardSvg } from './lib/boards.mjs'
+import { generateRegistry } from './registry.mjs'
 import { polyNetSvg } from './lib/polyhedra.mjs'
 import { buildGallery } from './lib/gallery.mjs'
 
@@ -106,6 +107,7 @@ writeFileSync(
   join(DIST, 'manifest.json'),
   JSON.stringify({ generated: new Date().toISOString(), count: manifest.length, assets: manifest }, null, 2),
 )
+generateRegistry(DIST, manifest)
 buildGallery(DIST, manifest, themes)
 
 console.log(`\n  Board Game Props build`)
