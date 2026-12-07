@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  bgg · TEMPLATE · currency chip token (20x20, 1 unit = 1 mm at 20 mm chip)
+  Rings are concentric circles — swap the .denom text for any value.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="20mm" height="20mm"
+     class="bgg-token bgg-token--chip" data-category="tokens" data-type="chip"
+     data-title="Currency Chip" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .rim  { fill: var(--primary); stroke: var(--ink); stroke-width: 1; }
+    .face { fill: var(--paper); }
+    .ring { fill: none; stroke: var(--gold); stroke-width: 1; stroke-dasharray: 2.4 1.4; }
+    .denom { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; }
+    .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="chip">
+    <ellipse class="shadow" cx="25" cy="47.5" rx="20" ry="2.4"/>
+    <circle class="rim"  cx="25" cy="25" r="23.6"/>
+    <circle class="face" cx="25" cy="25" r="19"/>
+    <circle class="ring" cx="25" cy="25" r="15.5"/>
+    <text class="denom" x="25" y="31">5</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  bgg · TEMPLATE · card back (poker 63x88, 1 unit = 1 mm)
+  The theme placeholder in the root style attribute is replaced by
+  scripts/build.mjs with theme CSS vars. Lattice field is a <pattern>;
+  change tile size by editing pattern width/height (both together).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
+     class="bgg-card bgg-card--back" data-category="cards" data-type="card-back"
+     data-title="Card Back" data-size="poker" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame     { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .field     { fill: url(#lattice); stroke: var(--gold); stroke-width: .6; }
+    .medallion { fill: var(--primary); stroke: var(--gold); stroke-width: 1; }
+    .ring      { fill: none; stroke: var(--on-primary); stroke-width: .5; stroke-dasharray: 1.6 1.1; opacity: .85; }
+    .star      { fill: var(--gold); stroke: var(--on-primary); stroke-width: .4; }
+    .corner    { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .debug     { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .bgg-card[data-debug="on"] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <pattern id="lattice" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="var(--paper)"/>
+      <path d="M3.5.8 6.2 3.5 3.5 6.2.8 3.5Z" fill="none" stroke="var(--primary-2)" stroke-width=".55"/>
+      <circle cx="3.5" cy="3.5" r=".7" fill="var(--gold)" opacity=".65"/>
+    </pattern>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="61" height="86" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="57.4" height="82.4" rx="2"/>
+  </g>
+
+  <g id="field">
+    <rect class="field" x="6.5" y="6.5" width="50" height="75" rx="1.8"/>
+  </g>
+
+  <g id="corner-ornaments">
+    <rect class="corner" x="8.2"  y="8.2"  width="3.6" height="3.6" transform="rotate(45 10 10)"/>
+    <rect class="corner" x="51.2" y="8.2"  width="3.6" height="3.6" transform="rotate(45 53 10)"/>
+    <rect class="corner" x="8.2"  y="76.2" width="3.6" height="3.6" transform="rotate(45 10 78)"/>
+    <rect class="corner" x="51.2" y="76.2" width="3.6" height="3.6" transform="rotate(45 53 78)"/>
+  </g>
+
+  <g id="medallion">
+    <circle class="medallion" cx="31.5" cy="44" r="14.5"/>
+    <circle class="ring" cx="31.5" cy="44" r="11"/>
+    <path class="star" d="M31.5 35 38.5 44 31.5 53 24.5 44Z"/>
+    <circle cx="31.5" cy="44" r="1.7" fill="var(--on-primary)"/>
+  </g>
+
+  <g id="debug">
+    <rect class="debug" x="3" y="3" width="57" height="82" rx="1.5"/>
+  </g>
+</svg>

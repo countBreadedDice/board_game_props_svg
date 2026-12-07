@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · hex board grid 8x6, hex R=5mm, 1 unit = 1 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70.50 64.29" width="70.5mm" height="64.3mm"
+     class="bgg-board" data-category="boards" data-type="hex-grid"
+     data-title="Hex Board 8x6" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .tile   { stroke: var(--ink); stroke-width: .45; }
+    .t-plain  { fill: var(--paper); }
+    .t-forest { fill: var(--secondary); }
+    .t-gold   { fill: var(--gold); }
+  </style>
+  <defs>
+    <polygon id="hex--hex-grid-8x6--kids" points="5.00,0.00 2.50,4.33 -2.50,4.33 -5.00,0.00 -2.50,-4.33 2.50,-4.33"/>
+  </defs>
+  <g id="hex-grid--hex-grid-8x6--kids">
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-gold" transform="translate(9.00 8.33)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(9.00 16.99)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(9.00 25.65)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(9.00 34.31)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(9.00 42.97)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(9.00 51.63)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(16.50 12.66)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(16.50 21.32)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(16.50 29.98)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(16.50 38.64)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(16.50 47.30)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(16.50 55.96)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(24.00 8.33)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(24.00 16.99)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(24.00 25.65)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(24.00 34.31)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(24.00 42.97)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(24.00 51.63)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(31.50 12.66)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(31.50 21.32)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(31.50 29.98)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-gold" transform="translate(31.50 38.64)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(31.50 47.30)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(31.50 55.96)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(39.00 8.33)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(39.00 16.99)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(39.00 25.65)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(39.00 34.31)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(39.00 42.97)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-gold" transform="translate(39.00 51.63)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(46.50 12.66)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-gold" transform="translate(46.50 21.32)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(46.50 29.98)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(46.50 38.64)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(46.50 47.30)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(46.50 55.96)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(54.00 8.33)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(54.00 16.99)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(54.00 25.65)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(54.00 34.31)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-gold" transform="translate(54.00 42.97)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(54.00 51.63)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(61.50 12.66)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-forest" transform="translate(61.50 21.32)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-gold" transform="translate(61.50 29.98)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(61.50 38.64)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(61.50 47.30)"/>
+    <use href="#hex--hex-grid-8x6--kids" class="tile t-plain" transform="translate(61.50 55.96)"/>
+  </g>
+</svg>

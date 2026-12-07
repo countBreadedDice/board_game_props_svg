@@ -1,0 +1,27 @@
+{
+  "name": "board-game-props",
+  "version": "0.1.0",
+  "description": "Themeable SVG library for board game props: cards, dice, pawns, tokens, boards. Digital-first, print-capable (mm units).",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "impose": "node scripts/impose.mjs",
+    "sheets": "node scripts/build.mjs && node scripts/impose.mjs",
+    "clean": "node -e \"import('node:fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\""
+  },
+  "keywords": [
+    "svg",
+    "board-game",
+    "cards",
+    "dice",
+    "tabletop",
+    "print-and-play"
+  ],
+  "license": "MIT",
+  "optionalDependencies": {
+    "svgo": "^3.3.0"
+  }
+}

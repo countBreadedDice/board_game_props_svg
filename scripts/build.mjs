@@ -1,0 +1,115 @@
+#!/usr/bin/env node
+/**
+ * build.mjs — generates the themeable prop library.
+ *
+ *   src/<category>/<template>.svg   (templates, {{THEME_VARS}} placeholder)
+ *      × tokens/themes/*.json
+ *   → dist/svg/<category>/<template>--<theme>.svg   (finalized, ids namespaced)
+ *   → dist/svg/boards/*.svg                          (generated hex boards)
+ *   → dist/manifest.json + dist/gallery/index.html
+ *
+ * Usage: npm run build
+ */
+import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs'
+import { join, dirname, basename } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { loadThemes, themeVars } from './lib/theme.mjs'
+import { injectVars, namespaceIds, readMeta, optimize, svgoActive } from './lib/svg.mjs'
+import { hexBoardSvg } from './lib/boards.mjs'
+import { polyNetSvg } from './lib/polyhedra.mjs'
+import { buildGallery } from './lib/gallery.mjs'
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+const DIST = join(ROOT, 'dist')
+const TEMPLATE_DIRS = ['cards', 'dice', 'pawns', 'tokens']
+
+rmSync(DIST, { recursive: true, force: true })
+mkdirSync(DIST, { recursive: true })
+
+const themes = loadThemes(ROOT)
+const manifest = []
+
+for (const cat of TEMPLATE_DIRS) {
+  const dir = join(ROOT, 'src', cat)
+  mkdirSync(join(DIST, 'svg', cat), { recursive: true })
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.svg'))) {
+    const tpl = readFileSync(join(dir, file), 'utf8')
+    const name = basename(file, '.svg')
+    const meta = readMeta(tpl)
+    for (const theme of themes) {
+      const id = `${name}--${theme.id}`
+      let out = injectVars(tpl, themeVars(theme))
+      out = namespaceIds(out, id)
+      const before = out.length
+      out = await optimize(out)
+      const rel = `svg/${cat}/${id}.svg`
+      writeFileSync(join(DIST, rel), out)
+      manifest.push({
+        id,
+        category: cat,
+        type: meta.type,
+        title: meta.title || name,
+        theme: { id: theme.id, name: theme.name },
+        size: meta.size,
+        dims: meta.dims,
+        file: rel,
+        bytes: out.length,
+        optimized: before !== out.length,
+      })
+    }
+  }
+}
+
+// Polyhedral dice nets: d4 / d8 / d12 / d20, unfolded + overlap-checked
+for (const key of ['d4', 'd8', 'd12', 'd20']) {
+  for (const theme of themes) {
+    const id = `${key}-net--${theme.id}`
+    const { markup, dims } = polyNetSvg(key, themeVars(theme))
+    const rel = `svg/dice/${id}.svg`
+    writeFileSync(join(DIST, rel), namespaceIds(markup, id))
+    manifest.push({
+      id,
+      category: 'dice',
+      type: `${key}-net`,
+      title: `${key.toUpperCase()} Net (print)`,
+      theme: { id: theme.id, name: theme.name },
+      size: '',
+      dims,
+      file: rel,
+      bytes: markup.length,
+      optimized: false,
+    })
+  }
+}
+
+mkdirSync(join(DIST, 'svg', 'boards'), { recursive: true })
+for (const theme of themes) {
+  const id = `hex-grid-8x6--${theme.id}`
+  const svg = hexBoardSvg(themeVars(theme), { cols: 8, rows: 6, r: 5 })
+  const rel = `svg/boards/${id}.svg`
+  writeFileSync(join(DIST, rel), namespaceIds(svg, id))
+  manifest.push({
+    id,
+    category: 'boards',
+    type: 'hex-grid',
+    title: 'Hex Board 8x6',
+    theme: { id: theme.id, name: theme.name },
+    size: '',
+    dims: '70.5 x 64 mm',
+    file: rel,
+    bytes: svg.length,
+    optimized: false,
+  })
+}
+
+writeFileSync(
+  join(DIST, 'manifest.json'),
+  JSON.stringify({ generated: new Date().toISOString(), count: manifest.length, assets: manifest }, null, 2),
+)
+buildGallery(DIST, manifest, themes)
+
+console.log(`\n  Board Game Props build`)
+console.log(`  themes      : ${themes.map((t) => t.id).join(', ')}`)
+console.log(`  assets      : ${manifest.length} SVGs → dist/svg/`)
+console.log(`  svgo        : ${svgoActive() ? 'enabled' : 'not installed (npm i svgo to enable)'}\n`)
+console.log(`  open dist/gallery/index.html to browse.\n`)

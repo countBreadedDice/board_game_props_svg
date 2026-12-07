@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="bgg-token bgg-token--chip" data-category="tokens" data-debug="off" data-size="20mm" data-title="Currency Chip" data-type="chip" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <style>
+    .rim  { fill: var(--primary); stroke: var(--ink); stroke-width: 1; }
+    .face { fill: var(--paper); }
+    .ring { fill: none; stroke: var(--gold); stroke-width: 1; stroke-dasharray: 2.4 1.4; }
+    .denom { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; }
+    .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="chip--chip--scifi">
+    <ellipse cx="25" cy="47.5" class="shadow" rx="20" ry="2.4"/>
+    <circle cx="25" cy="25" r="23.6" class="rim"/>
+    <circle cx="25" cy="25" r="19" class="face"/>
+    <circle cx="25" cy="25" r="15.5" class="ring"/>
+    <text x="25" y="31" class="denom">5</text>
+  </g>
+</svg>

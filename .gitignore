@@ -1,0 +1,5 @@
+node_modules/
+*.log
+
+# dist/ is intentionally COMMITTED: it holds the published library,
+# manifest.json and the gallery — everything a consumer needs with no build step.

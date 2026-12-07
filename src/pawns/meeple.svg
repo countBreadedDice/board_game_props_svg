@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  bgg · TEMPLATE · meeple pawn (20x20, 1 unit = 1 mm at 20 mm base)
+  Built from overlapping primitives sharing one fill — seamless silhouette,
+  and every part (head, torso, arms, base) stays individually editable.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="20mm" height="20mm"
+     class="bgg-pawn bgg-pawn--meeple" data-category="pawns" data-type="meeple"
+     data-title="Meeple" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .body  { fill: var(--primary); }
+    .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="meeple">
+    <ellipse class="shade" cx="50" cy="94" rx="26" ry="4"/>
+    <g class="body">
+      <circle id="head" cx="50" cy="20.5" r="13"/>
+      <rect id="torso" x="41" y="32" width="18" height="17" rx="4"/>
+      <rect id="arm-left"  x="17" y="34" width="32" height="10" rx="5" transform="rotate(15 46 39)"/>
+      <rect id="arm-right" x="51" y="34" width="32" height="10" rx="5" transform="rotate(-15 54 39)"/>
+      <path id="base" d="M39 44 H61 L68 79 Q69.5 86 62.5 86 H57 Q51.5 86 50.8 81 L50 72 L49.2 81 Q48.5 86 43 86 H37.5 Q30.5 86 32 79 Z"/>
+    </g>
+  </g>
+</svg>

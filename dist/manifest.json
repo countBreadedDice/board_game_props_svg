@@ -1,0 +1,1638 @@
+{
+  "generated": "2026-12-07T10:34:32.591Z",
+  "count": 90,
+  "assets": [
+    {
+      "id": "action--bw-pnp",
+      "category": "cards",
+      "type": "action",
+      "title": "Action Card",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/action--bw-pnp.svg",
+      "bytes": 3642,
+      "optimized": true
+    },
+    {
+      "id": "action--dark-fantasy",
+      "category": "cards",
+      "type": "action",
+      "title": "Action Card",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/action--dark-fantasy.svg",
+      "bytes": 3717,
+      "optimized": true
+    },
+    {
+      "id": "action--kids",
+      "category": "cards",
+      "type": "action",
+      "title": "Action Card",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/action--kids.svg",
+      "bytes": 3654,
+      "optimized": true
+    },
+    {
+      "id": "action--minimal",
+      "category": "cards",
+      "type": "action",
+      "title": "Action Card",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/action--minimal.svg",
+      "bytes": 3680,
+      "optimized": true
+    },
+    {
+      "id": "action--noir",
+      "category": "cards",
+      "type": "action",
+      "title": "Action Card",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/action--noir.svg",
+      "bytes": 3637,
+      "optimized": true
+    },
+    {
+      "id": "action--scifi",
+      "category": "cards",
+      "type": "action",
+      "title": "Action Card",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/action--scifi.svg",
+      "bytes": 3648,
+      "optimized": true
+    },
+    {
+      "id": "card-back--bw-pnp",
+      "category": "cards",
+      "type": "card-back",
+      "title": "Card Back",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/card-back--bw-pnp.svg",
+      "bytes": 2580,
+      "optimized": true
+    },
+    {
+      "id": "card-back--dark-fantasy",
+      "category": "cards",
+      "type": "card-back",
+      "title": "Card Back",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/card-back--dark-fantasy.svg",
+      "bytes": 2625,
+      "optimized": true
+    },
+    {
+      "id": "card-back--kids",
+      "category": "cards",
+      "type": "card-back",
+      "title": "Card Back",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/card-back--kids.svg",
+      "bytes": 2602,
+      "optimized": true
+    },
+    {
+      "id": "card-back--minimal",
+      "category": "cards",
+      "type": "card-back",
+      "title": "Card Back",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/card-back--minimal.svg",
+      "bytes": 2613,
+      "optimized": true
+    },
+    {
+      "id": "card-back--noir",
+      "category": "cards",
+      "type": "card-back",
+      "title": "Card Back",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/card-back--noir.svg",
+      "bytes": 2585,
+      "optimized": true
+    },
+    {
+      "id": "card-back--scifi",
+      "category": "cards",
+      "type": "card-back",
+      "title": "Card Back",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/card-back--scifi.svg",
+      "bytes": 2591,
+      "optimized": true
+    },
+    {
+      "id": "character--bw-pnp",
+      "category": "cards",
+      "type": "character",
+      "title": "Character Card",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/character--bw-pnp.svg",
+      "bytes": 4354,
+      "optimized": true
+    },
+    {
+      "id": "character--dark-fantasy",
+      "category": "cards",
+      "type": "character",
+      "title": "Character Card",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/character--dark-fantasy.svg",
+      "bytes": 4423,
+      "optimized": true
+    },
+    {
+      "id": "character--kids",
+      "category": "cards",
+      "type": "character",
+      "title": "Character Card",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/character--kids.svg",
+      "bytes": 4368,
+      "optimized": true
+    },
+    {
+      "id": "character--minimal",
+      "category": "cards",
+      "type": "character",
+      "title": "Character Card",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/character--minimal.svg",
+      "bytes": 4391,
+      "optimized": true
+    },
+    {
+      "id": "character--noir",
+      "category": "cards",
+      "type": "character",
+      "title": "Character Card",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/character--noir.svg",
+      "bytes": 4351,
+      "optimized": true
+    },
+    {
+      "id": "character--scifi",
+      "category": "cards",
+      "type": "character",
+      "title": "Character Card",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/character--scifi.svg",
+      "bytes": 4361,
+      "optimized": true
+    },
+    {
+      "id": "equipment--bw-pnp",
+      "category": "cards",
+      "type": "equipment",
+      "title": "Equipment Card",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/equipment--bw-pnp.svg",
+      "bytes": 4945,
+      "optimized": true
+    },
+    {
+      "id": "equipment--dark-fantasy",
+      "category": "cards",
+      "type": "equipment",
+      "title": "Equipment Card",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/equipment--dark-fantasy.svg",
+      "bytes": 5032,
+      "optimized": true
+    },
+    {
+      "id": "equipment--kids",
+      "category": "cards",
+      "type": "equipment",
+      "title": "Equipment Card",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/equipment--kids.svg",
+      "bytes": 4953,
+      "optimized": true
+    },
+    {
+      "id": "equipment--minimal",
+      "category": "cards",
+      "type": "equipment",
+      "title": "Equipment Card",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/equipment--minimal.svg",
+      "bytes": 4985,
+      "optimized": true
+    },
+    {
+      "id": "equipment--noir",
+      "category": "cards",
+      "type": "equipment",
+      "title": "Equipment Card",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/equipment--noir.svg",
+      "bytes": 4936,
+      "optimized": true
+    },
+    {
+      "id": "equipment--scifi",
+      "category": "cards",
+      "type": "equipment",
+      "title": "Equipment Card",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/equipment--scifi.svg",
+      "bytes": 4949,
+      "optimized": true
+    },
+    {
+      "id": "resource--bw-pnp",
+      "category": "cards",
+      "type": "resource",
+      "title": "Resource Card",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/resource--bw-pnp.svg",
+      "bytes": 3749,
+      "optimized": true
+    },
+    {
+      "id": "resource--dark-fantasy",
+      "category": "cards",
+      "type": "resource",
+      "title": "Resource Card",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/resource--dark-fantasy.svg",
+      "bytes": 3824,
+      "optimized": true
+    },
+    {
+      "id": "resource--kids",
+      "category": "cards",
+      "type": "resource",
+      "title": "Resource Card",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/resource--kids.svg",
+      "bytes": 3761,
+      "optimized": true
+    },
+    {
+      "id": "resource--minimal",
+      "category": "cards",
+      "type": "resource",
+      "title": "Resource Card",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/resource--minimal.svg",
+      "bytes": 3787,
+      "optimized": true
+    },
+    {
+      "id": "resource--noir",
+      "category": "cards",
+      "type": "resource",
+      "title": "Resource Card",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/resource--noir.svg",
+      "bytes": 3744,
+      "optimized": true
+    },
+    {
+      "id": "resource--scifi",
+      "category": "cards",
+      "type": "resource",
+      "title": "Resource Card",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "poker",
+      "dims": "63 x 88 mm",
+      "file": "svg/cards/resource--scifi.svg",
+      "bytes": 3755,
+      "optimized": true
+    },
+    {
+      "id": "d6-iso--bw-pnp",
+      "category": "dice",
+      "type": "d6-iso",
+      "title": "d6 (Isometric)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d6-iso--bw-pnp.svg",
+      "bytes": 2143,
+      "optimized": true
+    },
+    {
+      "id": "d6-iso--dark-fantasy",
+      "category": "dice",
+      "type": "d6-iso",
+      "title": "d6 (Isometric)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d6-iso--dark-fantasy.svg",
+      "bytes": 2248,
+      "optimized": true
+    },
+    {
+      "id": "d6-iso--kids",
+      "category": "dice",
+      "type": "d6-iso",
+      "title": "d6 (Isometric)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d6-iso--kids.svg",
+      "bytes": 2145,
+      "optimized": true
+    },
+    {
+      "id": "d6-iso--minimal",
+      "category": "dice",
+      "type": "d6-iso",
+      "title": "d6 (Isometric)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d6-iso--minimal.svg",
+      "bytes": 2186,
+      "optimized": true
+    },
+    {
+      "id": "d6-iso--noir",
+      "category": "dice",
+      "type": "d6-iso",
+      "title": "d6 (Isometric)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d6-iso--noir.svg",
+      "bytes": 2128,
+      "optimized": true
+    },
+    {
+      "id": "d6-iso--scifi",
+      "category": "dice",
+      "type": "d6-iso",
+      "title": "d6 (Isometric)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "25x25mm",
+      "dims": "25 x 25 mm",
+      "file": "svg/dice/d6-iso--scifi.svg",
+      "bytes": 2144,
+      "optimized": true
+    },
+    {
+      "id": "d6-net--bw-pnp",
+      "category": "dice",
+      "type": "d6-net",
+      "title": "d6 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "60x80mm",
+      "dims": "60 x 80 mm",
+      "file": "svg/dice/d6-net--bw-pnp.svg",
+      "bytes": 3463,
+      "optimized": true
+    },
+    {
+      "id": "d6-net--dark-fantasy",
+      "category": "dice",
+      "type": "d6-net",
+      "title": "d6 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "60x80mm",
+      "dims": "60 x 80 mm",
+      "file": "svg/dice/d6-net--dark-fantasy.svg",
+      "bytes": 3658,
+      "optimized": true
+    },
+    {
+      "id": "d6-net--kids",
+      "category": "dice",
+      "type": "d6-net",
+      "title": "d6 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "60x80mm",
+      "dims": "60 x 80 mm",
+      "file": "svg/dice/d6-net--kids.svg",
+      "bytes": 3435,
+      "optimized": true
+    },
+    {
+      "id": "d6-net--minimal",
+      "category": "dice",
+      "type": "d6-net",
+      "title": "d6 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "60x80mm",
+      "dims": "60 x 80 mm",
+      "file": "svg/dice/d6-net--minimal.svg",
+      "bytes": 3521,
+      "optimized": true
+    },
+    {
+      "id": "d6-net--noir",
+      "category": "dice",
+      "type": "d6-net",
+      "title": "d6 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "60x80mm",
+      "dims": "60 x 80 mm",
+      "file": "svg/dice/d6-net--noir.svg",
+      "bytes": 3418,
+      "optimized": true
+    },
+    {
+      "id": "d6-net--scifi",
+      "category": "dice",
+      "type": "d6-net",
+      "title": "d6 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "60x80mm",
+      "dims": "60 x 80 mm",
+      "file": "svg/dice/d6-net--scifi.svg",
+      "bytes": 3449,
+      "optimized": true
+    },
+    {
+      "id": "meeple--bw-pnp",
+      "category": "pawns",
+      "type": "meeple",
+      "title": "Meeple",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/pawns/meeple--bw-pnp.svg",
+      "bytes": 1212,
+      "optimized": true
+    },
+    {
+      "id": "meeple--dark-fantasy",
+      "category": "pawns",
+      "type": "meeple",
+      "title": "Meeple",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/pawns/meeple--dark-fantasy.svg",
+      "bytes": 1257,
+      "optimized": true
+    },
+    {
+      "id": "meeple--kids",
+      "category": "pawns",
+      "type": "meeple",
+      "title": "Meeple",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/pawns/meeple--kids.svg",
+      "bytes": 1234,
+      "optimized": true
+    },
+    {
+      "id": "meeple--minimal",
+      "category": "pawns",
+      "type": "meeple",
+      "title": "Meeple",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/pawns/meeple--minimal.svg",
+      "bytes": 1245,
+      "optimized": true
+    },
+    {
+      "id": "meeple--noir",
+      "category": "pawns",
+      "type": "meeple",
+      "title": "Meeple",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/pawns/meeple--noir.svg",
+      "bytes": 1217,
+      "optimized": true
+    },
+    {
+      "id": "meeple--scifi",
+      "category": "pawns",
+      "type": "meeple",
+      "title": "Meeple",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/pawns/meeple--scifi.svg",
+      "bytes": 1223,
+      "optimized": true
+    },
+    {
+      "id": "chip--bw-pnp",
+      "category": "tokens",
+      "type": "chip",
+      "title": "Currency Chip",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/tokens/chip--bw-pnp.svg",
+      "bytes": 1154,
+      "optimized": true
+    },
+    {
+      "id": "chip--dark-fantasy",
+      "category": "tokens",
+      "type": "chip",
+      "title": "Currency Chip",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/tokens/chip--dark-fantasy.svg",
+      "bytes": 1169,
+      "optimized": true
+    },
+    {
+      "id": "chip--kids",
+      "category": "tokens",
+      "type": "chip",
+      "title": "Currency Chip",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/tokens/chip--kids.svg",
+      "bytes": 1186,
+      "optimized": true
+    },
+    {
+      "id": "chip--minimal",
+      "category": "tokens",
+      "type": "chip",
+      "title": "Currency Chip",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/tokens/chip--minimal.svg",
+      "bytes": 1182,
+      "optimized": true
+    },
+    {
+      "id": "chip--noir",
+      "category": "tokens",
+      "type": "chip",
+      "title": "Currency Chip",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/tokens/chip--noir.svg",
+      "bytes": 1169,
+      "optimized": true
+    },
+    {
+      "id": "chip--scifi",
+      "category": "tokens",
+      "type": "chip",
+      "title": "Currency Chip",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "20mm",
+      "dims": "20 x 20 mm",
+      "file": "svg/tokens/chip--scifi.svg",
+      "bytes": 1170,
+      "optimized": true
+    },
+    {
+      "id": "d4-net--bw-pnp",
+      "category": "dice",
+      "type": "d4-net",
+      "title": "D4 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "118.9 x 54.0 mm",
+      "file": "svg/dice/d4-net--bw-pnp.svg",
+      "bytes": 2076,
+      "optimized": false
+    },
+    {
+      "id": "d4-net--dark-fantasy",
+      "category": "dice",
+      "type": "d4-net",
+      "title": "D4 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "118.9 x 54.0 mm",
+      "file": "svg/dice/d4-net--dark-fantasy.svg",
+      "bytes": 2085,
+      "optimized": false
+    },
+    {
+      "id": "d4-net--kids",
+      "category": "dice",
+      "type": "d4-net",
+      "title": "D4 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "118.9 x 54.0 mm",
+      "file": "svg/dice/d4-net--kids.svg",
+      "bytes": 2110,
+      "optimized": false
+    },
+    {
+      "id": "d4-net--minimal",
+      "category": "dice",
+      "type": "d4-net",
+      "title": "D4 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "118.9 x 54.0 mm",
+      "file": "svg/dice/d4-net--minimal.svg",
+      "bytes": 2103,
+      "optimized": false
+    },
+    {
+      "id": "d4-net--noir",
+      "category": "dice",
+      "type": "d4-net",
+      "title": "D4 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "118.9 x 54.0 mm",
+      "file": "svg/dice/d4-net--noir.svg",
+      "bytes": 2093,
+      "optimized": false
+    },
+    {
+      "id": "d4-net--scifi",
+      "category": "dice",
+      "type": "d4-net",
+      "title": "D4 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "118.9 x 54.0 mm",
+      "file": "svg/dice/d4-net--scifi.svg",
+      "bytes": 2093,
+      "optimized": false
+    },
+    {
+      "id": "d8-net--bw-pnp",
+      "category": "dice",
+      "type": "d8-net",
+      "title": "D8 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "118.9 x 68.0 mm",
+      "file": "svg/dice/d8-net--bw-pnp.svg",
+      "bytes": 2891,
+      "optimized": false
+    },
+    {
+      "id": "d8-net--dark-fantasy",
+      "category": "dice",
+      "type": "d8-net",
+      "title": "D8 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "118.9 x 68.0 mm",
+      "file": "svg/dice/d8-net--dark-fantasy.svg",
+      "bytes": 2900,
+      "optimized": false
+    },
+    {
+      "id": "d8-net--kids",
+      "category": "dice",
+      "type": "d8-net",
+      "title": "D8 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "118.9 x 68.0 mm",
+      "file": "svg/dice/d8-net--kids.svg",
+      "bytes": 2925,
+      "optimized": false
+    },
+    {
+      "id": "d8-net--minimal",
+      "category": "dice",
+      "type": "d8-net",
+      "title": "D8 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "118.9 x 68.0 mm",
+      "file": "svg/dice/d8-net--minimal.svg",
+      "bytes": 2918,
+      "optimized": false
+    },
+    {
+      "id": "d8-net--noir",
+      "category": "dice",
+      "type": "d8-net",
+      "title": "D8 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "118.9 x 68.0 mm",
+      "file": "svg/dice/d8-net--noir.svg",
+      "bytes": 2908,
+      "optimized": false
+    },
+    {
+      "id": "d8-net--scifi",
+      "category": "dice",
+      "type": "d8-net",
+      "title": "D8 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "118.9 x 68.0 mm",
+      "file": "svg/dice/d8-net--scifi.svg",
+      "bytes": 2908,
+      "optimized": false
+    },
+    {
+      "id": "d12-net--bw-pnp",
+      "category": "dice",
+      "type": "d12-net",
+      "title": "D12 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "120.8 x 90.2 mm",
+      "file": "svg/dice/d12-net--bw-pnp.svg",
+      "bytes": 4013,
+      "optimized": false
+    },
+    {
+      "id": "d12-net--dark-fantasy",
+      "category": "dice",
+      "type": "d12-net",
+      "title": "D12 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "120.8 x 90.2 mm",
+      "file": "svg/dice/d12-net--dark-fantasy.svg",
+      "bytes": 4022,
+      "optimized": false
+    },
+    {
+      "id": "d12-net--kids",
+      "category": "dice",
+      "type": "d12-net",
+      "title": "D12 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "120.8 x 90.2 mm",
+      "file": "svg/dice/d12-net--kids.svg",
+      "bytes": 4047,
+      "optimized": false
+    },
+    {
+      "id": "d12-net--minimal",
+      "category": "dice",
+      "type": "d12-net",
+      "title": "D12 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "120.8 x 90.2 mm",
+      "file": "svg/dice/d12-net--minimal.svg",
+      "bytes": 4040,
+      "optimized": false
+    },
+    {
+      "id": "d12-net--noir",
+      "category": "dice",
+      "type": "d12-net",
+      "title": "D12 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "120.8 x 90.2 mm",
+      "file": "svg/dice/d12-net--noir.svg",
+      "bytes": 4030,
+      "optimized": false
+    },
+    {
+      "id": "d12-net--scifi",
+      "category": "dice",
+      "type": "d12-net",
+      "title": "D12 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "120.8 x 90.2 mm",
+      "file": "svg/dice/d12-net--scifi.svg",
+      "bytes": 4030,
+      "optimized": false
+    },
+    {
+      "id": "d20-net--bw-pnp",
+      "category": "dice",
+      "type": "d20-net",
+      "title": "D20 Net (print)",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "120.8 x 94.0 mm",
+      "file": "svg/dice/d20-net--bw-pnp.svg",
+      "bytes": 5378,
+      "optimized": false
+    },
+    {
+      "id": "d20-net--dark-fantasy",
+      "category": "dice",
+      "type": "d20-net",
+      "title": "D20 Net (print)",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "120.8 x 94.0 mm",
+      "file": "svg/dice/d20-net--dark-fantasy.svg",
+      "bytes": 5387,
+      "optimized": false
+    },
+    {
+      "id": "d20-net--kids",
+      "category": "dice",
+      "type": "d20-net",
+      "title": "D20 Net (print)",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "120.8 x 94.0 mm",
+      "file": "svg/dice/d20-net--kids.svg",
+      "bytes": 5412,
+      "optimized": false
+    },
+    {
+      "id": "d20-net--minimal",
+      "category": "dice",
+      "type": "d20-net",
+      "title": "D20 Net (print)",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "120.8 x 94.0 mm",
+      "file": "svg/dice/d20-net--minimal.svg",
+      "bytes": 5405,
+      "optimized": false
+    },
+    {
+      "id": "d20-net--noir",
+      "category": "dice",
+      "type": "d20-net",
+      "title": "D20 Net (print)",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "120.8 x 94.0 mm",
+      "file": "svg/dice/d20-net--noir.svg",
+      "bytes": 5395,
+      "optimized": false
+    },
+    {
+      "id": "d20-net--scifi",
+      "category": "dice",
+      "type": "d20-net",
+      "title": "D20 Net (print)",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "120.8 x 94.0 mm",
+      "file": "svg/dice/d20-net--scifi.svg",
+      "bytes": 5395,
+      "optimized": false
+    },
+    {
+      "id": "hex-grid-8x6--bw-pnp",
+      "category": "boards",
+      "type": "hex-grid",
+      "title": "Hex Board 8x6",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "",
+      "dims": "70.5 x 64 mm",
+      "file": "svg/boards/hex-grid-8x6--bw-pnp.svg",
+      "bytes": 4678,
+      "optimized": false
+    },
+    {
+      "id": "hex-grid-8x6--dark-fantasy",
+      "category": "boards",
+      "type": "hex-grid",
+      "title": "Hex Board 8x6",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "",
+      "dims": "70.5 x 64 mm",
+      "file": "svg/boards/hex-grid-8x6--dark-fantasy.svg",
+      "bytes": 4687,
+      "optimized": false
+    },
+    {
+      "id": "hex-grid-8x6--kids",
+      "category": "boards",
+      "type": "hex-grid",
+      "title": "Hex Board 8x6",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "",
+      "dims": "70.5 x 64 mm",
+      "file": "svg/boards/hex-grid-8x6--kids.svg",
+      "bytes": 4712,
+      "optimized": false
+    },
+    {
+      "id": "hex-grid-8x6--minimal",
+      "category": "boards",
+      "type": "hex-grid",
+      "title": "Hex Board 8x6",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "",
+      "dims": "70.5 x 64 mm",
+      "file": "svg/boards/hex-grid-8x6--minimal.svg",
+      "bytes": 4705,
+      "optimized": false
+    },
+    {
+      "id": "hex-grid-8x6--noir",
+      "category": "boards",
+      "type": "hex-grid",
+      "title": "Hex Board 8x6",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "",
+      "dims": "70.5 x 64 mm",
+      "file": "svg/boards/hex-grid-8x6--noir.svg",
+      "bytes": 4695,
+      "optimized": false
+    },
+    {
+      "id": "hex-grid-8x6--scifi",
+      "category": "boards",
+      "type": "hex-grid",
+      "title": "Hex Board 8x6",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "",
+      "dims": "70.5 x 64 mm",
+      "file": "svg/boards/hex-grid-8x6--scifi.svg",
+      "bytes": 4695,
+      "optimized": false
+    },
+    {
+      "id": "a4-cards--bw-pnp",
+      "category": "print",
+      "type": "a4-cards",
+      "title": "A4 Card Sheet · B/W Print & Play",
+      "theme": {
+        "id": "bw-pnp",
+        "name": "B/W Print & Play"
+      },
+      "size": "A4",
+      "dims": "210 x 297 mm",
+      "file": "print/a4-cards--bw-pnp.svg",
+      "bytes": 45176,
+      "optimized": false,
+      "cells": [
+        {
+          "x": 6.5,
+          "y": 12,
+          "asset": "action--bw-pnp"
+        },
+        {
+          "x": 73.5,
+          "y": 12,
+          "asset": "character--bw-pnp"
+        },
+        {
+          "x": 140.5,
+          "y": 12,
+          "asset": "equipment--bw-pnp"
+        },
+        {
+          "x": 6.5,
+          "y": 104,
+          "asset": "resource--bw-pnp"
+        },
+        {
+          "x": 73.5,
+          "y": 104,
+          "asset": "action--bw-pnp"
+        },
+        {
+          "x": 140.5,
+          "y": 104,
+          "asset": "character--bw-pnp"
+        },
+        {
+          "x": 6.5,
+          "y": 196,
+          "asset": "equipment--bw-pnp"
+        },
+        {
+          "x": 73.5,
+          "y": 196,
+          "asset": "resource--bw-pnp"
+        },
+        {
+          "x": 140.5,
+          "y": 196,
+          "asset": "action--bw-pnp"
+        }
+      ]
+    },
+    {
+      "id": "a4-cards--dark-fantasy",
+      "category": "print",
+      "type": "a4-cards",
+      "title": "A4 Card Sheet · Dark Fantasy",
+      "theme": {
+        "id": "dark-fantasy",
+        "name": "Dark Fantasy"
+      },
+      "size": "A4",
+      "dims": "210 x 297 mm",
+      "file": "print/a4-cards--dark-fantasy.svg",
+      "bytes": 45901,
+      "optimized": false,
+      "cells": [
+        {
+          "x": 6.5,
+          "y": 12,
+          "asset": "action--dark-fantasy"
+        },
+        {
+          "x": 73.5,
+          "y": 12,
+          "asset": "character--dark-fantasy"
+        },
+        {
+          "x": 140.5,
+          "y": 12,
+          "asset": "equipment--dark-fantasy"
+        },
+        {
+          "x": 6.5,
+          "y": 104,
+          "asset": "resource--dark-fantasy"
+        },
+        {
+          "x": 73.5,
+          "y": 104,
+          "asset": "action--dark-fantasy"
+        },
+        {
+          "x": 140.5,
+          "y": 104,
+          "asset": "character--dark-fantasy"
+        },
+        {
+          "x": 6.5,
+          "y": 196,
+          "asset": "equipment--dark-fantasy"
+        },
+        {
+          "x": 73.5,
+          "y": 196,
+          "asset": "resource--dark-fantasy"
+        },
+        {
+          "x": 140.5,
+          "y": 196,
+          "asset": "action--dark-fantasy"
+        }
+      ]
+    },
+    {
+      "id": "a4-cards--kids",
+      "category": "print",
+      "type": "a4-cards",
+      "title": "A4 Card Sheet · Kids Bright",
+      "theme": {
+        "id": "kids",
+        "name": "Kids Bright"
+      },
+      "size": "A4",
+      "dims": "210 x 297 mm",
+      "file": "print/a4-cards--kids.svg",
+      "bytes": 45244,
+      "optimized": false,
+      "cells": [
+        {
+          "x": 6.5,
+          "y": 12,
+          "asset": "action--kids"
+        },
+        {
+          "x": 73.5,
+          "y": 12,
+          "asset": "character--kids"
+        },
+        {
+          "x": 140.5,
+          "y": 12,
+          "asset": "equipment--kids"
+        },
+        {
+          "x": 6.5,
+          "y": 104,
+          "asset": "resource--kids"
+        },
+        {
+          "x": 73.5,
+          "y": 104,
+          "asset": "action--kids"
+        },
+        {
+          "x": 140.5,
+          "y": 104,
+          "asset": "character--kids"
+        },
+        {
+          "x": 6.5,
+          "y": 196,
+          "asset": "equipment--kids"
+        },
+        {
+          "x": 73.5,
+          "y": 196,
+          "asset": "resource--kids"
+        },
+        {
+          "x": 140.5,
+          "y": 196,
+          "asset": "action--kids"
+        }
+      ]
+    },
+    {
+      "id": "a4-cards--minimal",
+      "category": "print",
+      "type": "a4-cards",
+      "title": "A4 Card Sheet · Minimal Light",
+      "theme": {
+        "id": "minimal",
+        "name": "Minimal Light"
+      },
+      "size": "A4",
+      "dims": "210 x 297 mm",
+      "file": "print/a4-cards--minimal.svg",
+      "bytes": 45515,
+      "optimized": false,
+      "cells": [
+        {
+          "x": 6.5,
+          "y": 12,
+          "asset": "action--minimal"
+        },
+        {
+          "x": 73.5,
+          "y": 12,
+          "asset": "character--minimal"
+        },
+        {
+          "x": 140.5,
+          "y": 12,
+          "asset": "equipment--minimal"
+        },
+        {
+          "x": 6.5,
+          "y": 104,
+          "asset": "resource--minimal"
+        },
+        {
+          "x": 73.5,
+          "y": 104,
+          "asset": "action--minimal"
+        },
+        {
+          "x": 140.5,
+          "y": 104,
+          "asset": "character--minimal"
+        },
+        {
+          "x": 6.5,
+          "y": 196,
+          "asset": "equipment--minimal"
+        },
+        {
+          "x": 73.5,
+          "y": 196,
+          "asset": "resource--minimal"
+        },
+        {
+          "x": 140.5,
+          "y": 196,
+          "asset": "action--minimal"
+        }
+      ]
+    },
+    {
+      "id": "a4-cards--noir",
+      "category": "print",
+      "type": "a4-cards",
+      "title": "A4 Card Sheet · Noir Crimson",
+      "theme": {
+        "id": "noir",
+        "name": "Noir Crimson"
+      },
+      "size": "A4",
+      "dims": "210 x 297 mm",
+      "file": "print/a4-cards--noir.svg",
+      "bytes": 45093,
+      "optimized": false,
+      "cells": [
+        {
+          "x": 6.5,
+          "y": 12,
+          "asset": "action--noir"
+        },
+        {
+          "x": 73.5,
+          "y": 12,
+          "asset": "character--noir"
+        },
+        {
+          "x": 140.5,
+          "y": 12,
+          "asset": "equipment--noir"
+        },
+        {
+          "x": 6.5,
+          "y": 104,
+          "asset": "resource--noir"
+        },
+        {
+          "x": 73.5,
+          "y": 104,
+          "asset": "action--noir"
+        },
+        {
+          "x": 140.5,
+          "y": 104,
+          "asset": "character--noir"
+        },
+        {
+          "x": 6.5,
+          "y": 196,
+          "asset": "equipment--noir"
+        },
+        {
+          "x": 73.5,
+          "y": 196,
+          "asset": "resource--noir"
+        },
+        {
+          "x": 140.5,
+          "y": 196,
+          "asset": "action--noir"
+        }
+      ]
+    },
+    {
+      "id": "a4-cards--scifi",
+      "category": "print",
+      "type": "a4-cards",
+      "title": "A4 Card Sheet · Sci-Fi Neon",
+      "theme": {
+        "id": "scifi",
+        "name": "Sci-Fi Neon"
+      },
+      "size": "A4",
+      "dims": "210 x 297 mm",
+      "file": "print/a4-cards--scifi.svg",
+      "bytes": 45201,
+      "optimized": false,
+      "cells": [
+        {
+          "x": 6.5,
+          "y": 12,
+          "asset": "action--scifi"
+        },
+        {
+          "x": 73.5,
+          "y": 12,
+          "asset": "character--scifi"
+        },
+        {
+          "x": 140.5,
+          "y": 12,
+          "asset": "equipment--scifi"
+        },
+        {
+          "x": 6.5,
+          "y": 104,
+          "asset": "resource--scifi"
+        },
+        {
+          "x": 73.5,
+          "y": 104,
+          "asset": "action--scifi"
+        },
+        {
+          "x": 140.5,
+          "y": 104,
+          "asset": "character--scifi"
+        },
+        {
+          "x": 6.5,
+          "y": 196,
+          "asset": "equipment--scifi"
+        },
+        {
+          "x": 73.5,
+          "y": 196,
+          "asset": "resource--scifi"
+        },
+        {
+          "x": 140.5,
+          "y": 196,
+          "asset": "action--scifi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "units": "1 user unit = 1 mm in all templates",
+  "cardSizes": {
+    "poker":        { "w": 63, "h": 88,  "radius": 3 },
+    "bridge":       { "w": 57, "h": 80,  "radius": 3 },
+    "tarot":        { "w": 70, "h": 120, "radius": 4 },
+    "mini":         { "w": 44, "h": 67,  "radius": 2.5 },
+    "token_square": { "w": 50, "h": 50,  "radius": 4 }
+  },
+  "tokenSizes": {
+    "chip":   { "d": 25, "radius": 12.5 },
+    "large":  { "d": 50, "radius": 25 },
+    "meeple": { "base": 30 }
+  },
+  "print": {
+    "bleed": 3,
+    "safe": 3,
+    "dpi": 300,
+    "notes": "Digital output uses the exact trim box (viewBox = finished size). For print, add bleed via page setup (see README)."
+  }
+}

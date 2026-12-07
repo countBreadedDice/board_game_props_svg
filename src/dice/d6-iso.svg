@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  bgg · TEMPLATE · six-sided die, isometric projection (25x25, 1 unit = 1 mm)
+  Pips use a shared <circle id="pip"> via <use> — edit once, every pip moves.
+  Visible faces show 1 (top), 2 (left), 3 (right) — the standard corner
+  where opposite faces sum to 7. To show other faces, swap the pip groups
+  (layouts documented in d6-net.svg).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
+     class="bgg-die bgg-die--d6-iso" data-category="dice" data-type="d6-iso"
+     data-title="d6 (Isometric)" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .pip-dark   { fill: var(--ink); }
+    .pip-light  { fill: var(--on-primary); }
+    .shadow     { fill: var(--ink); opacity: .15; }
+    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
+    .bgg-die[data-debug="on"] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <circle id="pip" r="2"/>
+  </defs>
+
+  <g id="shadow">
+    <ellipse class="shadow" cx="25" cy="46.5" rx="17" ry="2.8"/>
+  </g>
+
+  <g id="faces">
+    <path id="face-top"   class="face-top"   d="M25 6 43 16 25 26 7 16Z"/>
+    <path id="face-left"  class="face-left"  d="M7 16 25 26 25 44 7 34Z"/>
+    <path id="face-right" class="face-right" d="M25 26 43 16 43 34 25 44Z"/>
+  </g>
+
+  <g id="pips-face1" class="pip-dark">
+    <use href="#pip" x="25" y="16"/>
+  </g>
+  <g id="pips-face2" class="pip-light">
+    <use href="#pip" x="11.5" y="23"/>
+    <use href="#pip" x="20.5" y="37"/>
+  </g>
+  <g id="pips-face3" class="pip-light">
+    <use href="#pip" x="38.5" y="23"/>
+    <use href="#pip" x="34" y="25"/>
+    <use href="#pip" x="29.5" y="27"/>
+  </g>
+
+  <g id="edges">
+    <line x1="25" y1="26" x2="25" y2="44" stroke="var(--ink)" stroke-width=".9"/>
+  </g>
+</svg>

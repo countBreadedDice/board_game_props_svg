@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <style>
+    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .pip-dark   { fill: var(--ink); }
+    .pip-light  { fill: var(--on-primary); }
+    .shadow     { fill: var(--ink); opacity: .15; }
+    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
+    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <circle id="pip--d6-iso--kids" r="2"/>
+  </defs>
+  <ellipse id="shadow--d6-iso--kids" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
+  <g id="faces--d6-iso--kids">
+    <path id="face-top--d6-iso--kids" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
+    <path id="face-left--d6-iso--kids" d="m7 16 18 10v18L7 34Z" class="face-left"/>
+    <path id="face-right--d6-iso--kids" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  </g>
+  <use id="pips-face1--d6-iso--kids" x="25" y="16" class="pip-dark" href="#pip--d6-iso--kids"/>
+  <g id="pips-face2--d6-iso--kids" class="pip-light">
+    <use x="11.5" y="23" href="#pip--d6-iso--kids"/>
+    <use x="20.5" y="37" href="#pip--d6-iso--kids"/>
+  </g>
+  <g id="pips-face3--d6-iso--kids" class="pip-light">
+    <use x="38.5" y="23" href="#pip--d6-iso--kids"/>
+    <use x="34" y="25" href="#pip--d6-iso--kids"/>
+    <use x="29.5" y="27" href="#pip--d6-iso--kids"/>
+  </g>
+  <path id="edges--d6-iso--kids" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+</svg>

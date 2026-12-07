@@ -1,0 +1,126 @@
+# Board Game Props — SVG Library
+
+Highly customizable, easy-editable SVG props for board games: **cards, dice, pawns, tokens, boards, print sheets**.
+Digital-first (web apps, Tabletop Simulator, streams) while staying print-capable by construction.
+
+```
+npm install        # optional: pulls in svgo for output optimization
+npm run build      # generate dist/svg + gallery
+npm run impose     # generate dist/print A4 sheets + refresh gallery
+npm run sheets     # both in one go
+```
+
+Open `dist/gallery/index.html` — every generated asset, filterable by category and theme,
+with a backdrop toggle and one-click SVG downloads. No server needed; `dist/` is committed,
+so the gallery works straight from this repo.
+
+## What's in the library
+
+| Category | Props | Themes |
+|---|---|---|
+| Cards | resource, action, character, equipment, card back | 6 |
+| Dice | d6 isometric + d6 net + **d4/d8/d12/d20 nets** (true polyhedron unfoldings) | 6 |
+| Pawns | meeple | 6 |
+| Tokens | currency chip | 6 |
+| Boards | generated 8×6 hex-grid | 6 |
+| Print | **A4 9-up imposition sheets** with trim outlines + crop marks | 6 |
+
+Themes: Minimal Light, Dark Fantasy, B/W Print & Play, Kids Bright, Sci-Fi Neon, Noir Crimson.
+
+## How customization works
+
+Three ideas carry the whole system:
+
+1. **1 user unit = 1 mm.** Every template declares `width="63mm" height="88mm" viewBox="0 0 63 88"`.
+   The same file is pixel-perfect on screen *and* true-size on paper. No conversion math.
+2. **CSS custom properties carry the theme.** Colors and fonts are `var(--primary)`, `var(--ink)` …
+   defined in the root `<svg style="…">` attribute. Because they live on the element, each file is
+   self-contained — inlining 100 of them in one page leaks nothing between them.
+3. **Templates × Themes = Library.** `src/` holds one template per prop.
+   `scripts/build.mjs` injects every theme from `tokens/themes/` into every template and writes
+   `dist/svg/<category>/<prop>--<theme>.svg`. Add 1 theme file = all props re-themed.
+
+## Structure
+
+```
+tokens/
+  base.json             # mm presets: card sizes (poker/bridge/tarot/mini), print spec
+  themes/*.json         # 6 palettes + fonts → CSS custom properties
+src/                    # EDITABLE TEMPLATES (one per prop)
+  cards/                #   resource, action, character, equipment, card-back (poker 63×88)
+  dice/                 #   d6 isometric + d6 flat net
+  pawns/                #   meeple (primitive-composed — head/arms/base all editable)
+  tokens/               #   currency chip
+scripts/
+  build.mjs             # pipeline: templates → themed assets → nets → boards → manifest → gallery
+  impose.mjs            # A4 9-up print sheets (style-scoped nested svg instances)
+  lib/theme.mjs         # theme loading → CSS var strings
+  lib/svg.mjs           # placeholder injection, id namespacing, svgo (optional)
+  lib/boards.mjs        # hex board generator
+  lib/polyhedra.mjs     # Platonic solids + hinge unfolding + SAT overlap-checked net search
+  lib/gallery.mjs       # self-contained gallery page
+  dev/                  # net debugging tools (debug-net, check-d12, zoom-test)
+dist/                   # COMMITTED — the published library
+  svg/...  print/...  manifest.json  gallery/index.html
+```
+
+## Editing recipes
+
+**Recolor without code** — open any file in `dist/svg/`, edit the variables in the root `style`
+attribute. Every layer references them. Inkscape (Edit XML), any text editor, or the browser DevTools.
+
+**Add a theme** — copy `tokens/themes/minimal.json`, tweak values, `npm run sheets`. Done — cards,
+dice, nets, meeple, chip, boards, print sheets all re-theme automatically.
+
+**Add a card type** — duplicate `src/cards/resource.svg`, keep the `<style>` variable usage,
+reshape groups. The build picks it up automatically (name → file, `data-type`, `data-title`).
+
+**Swap artwork** — card content lives in named groups: `card-face`, `title-band`, `cost`,
+`art-slot` (`data-slot="art"` / `"portrait"` / `"icon"`), `type-strip`, `text-box`, `footer`.
+Drop your art inside the slot group and clip it to the slot rect — the chrome stays editable.
+
+**Debug print guides** — set `data-debug="on"` on any card root: safe-zone outlines appear.
+
+**Query dice nets programmatically** — every net face has `id="face-<value>"`; the d20 net exposes
+all 20 faces by value for scripting (e.g. highlighting results in a webapp).
+
+**Use a prop in your app** — `<img src>`/CSS background for fixed props; inline the markup when
+you want to re-theme at runtime (set the CSS vars from your own JS — one attribute).
+
+## Dice nets — how they're made
+
+`scripts/lib/polyhedra.mjs` defines the four Platonic solids by exact vertex coordinates
+(tetrahedron, octahedron, icosahedron, dodecahedron in dual-consistent chirality), derives
+faces from plane normals, then **unfolds a spanning tree across real hinge edges**. Tree search
+(roots × BFS/DFS orderings) keeps going until the separating-axis test proves no two faces
+overlap, so every emitted net is guaranteed assembleable. Face numbering honors the convention
+"opposite faces sum to N+1" (d8: 9, d12: 13, d20: 21). Printed at 100%, edges: d4 20 mm,
+d8 18 mm, d12 12 mm, d20 16 mm. Glue-free fold tabs are left to the assembler (they're a
+personal preference; nets include fold-dashes for every hinge).
+
+## Print notes
+
+- Digital output is the exact trim size. Sheets in `dist/print/` impose 9 cards on A4 with
+  crop marks — print at **100%** (never "fit to page"), cut on the dashed trim.
+- Standalone files: add 3 mm bleed when imposing your own sheets (see `tokens/base.json` → `print`),
+  keep text 3 mm inside trim (`data-debug="on"` shows the guide), 300 DPI.
+- PDF/PNG export: `inkscape file.svg --export-pdf=out.pdf` or `resvg --dpi 300 file.svg out.png`.
+- The `bw-pnp` theme + d6/d8/d12/d20/d4 nets + A4 sheets form a complete print-and-play starter kit.
+
+## Conventions (please keep them)
+
+- `data-category` / `data-type` / `data-title` on the root — the build + gallery read them.
+- `{{THEME_VARS}}` appears **once**, in the root `style` attribute. Never write it inside comments
+  (the substituted `--var:` pairs would create illegal `--` sequences in XML comments).
+- Layers get semantic ids (`text-box`), slots get `data-slot="…"`. Build-generated files get ids
+  namespaced (`id="gem--resource-minimal"`) purely to allow collision-free inlining; the semantic
+  part stays readable.
+- Colors: always via `var(...)`; no hard-coded fills outside structural helpers (`#e91e63` guides).
+
+## Roadmap ideas
+
+- More card sizes (bridge, tarot, mini) — needs one layout pass per template, then it themes free
+- d10/d10% (trapezohedron) nets; more pawn silhouettes (knight, token standees)
+- Board generators: square grid, race track, modular tile edges with connector system
+- A tiny `makeCard({theme, type, data})` JS API + React components generated via SVGR
+- CI that rebuilds gallery on every theme/template change (GitHub Pages = free hosting)
