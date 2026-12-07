@@ -62,6 +62,8 @@ scripts/
   dev/                  # net debugging tools (debug-net, check-d12, zoom-test)
 dist/                   # COMMITTED — the published library
   svg/...  print/...  manifest.json  gallery/index.html
+.opencode/skills/
+  svg-art-production/   # the reusable skill encoding this pipeline (validator + screenshot scripts)
 ```
 
 ## Editing recipes
@@ -108,6 +110,11 @@ personal preference; nets include fold-dashes for every hinge).
 - The `bw-pnp` theme + d6/d8/d12/d20/d4 nets + A4 sheets form a complete print-and-play starter kit.
 
 ## Conventions (please keep them)
+
+> This repo ships its own working set: `.opencode/skills/svg-art-production/` (an OpenCode skill
+> documenting the whole doctrine + geometry, with `scripts/check-svg.mjs` for mechanical validation
+> and `scripts/screenshot.mjs` for visual review). Before considering any asset change done:
+> `node .opencode/skills/svg-art-production/scripts/check-svg.mjs dist` → 0 errors.
 
 - `data-category` / `data-type` / `data-title` on the root — the build + gallery read them.
 - `{{THEME_VARS}}` appears **once**, in the root `style` attribute. Never write it inside comments
