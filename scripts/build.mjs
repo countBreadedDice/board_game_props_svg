@@ -18,6 +18,7 @@ import { injectVars, namespaceIds, readMeta, optimize, svgoActive } from './lib/
 import { hexBoardSvg } from './lib/boards.mjs'
 import { generateRegistry } from './registry.mjs'
 import { polyNetSvg } from './lib/polyhedra.mjs'
+import { solidRenderSvg, RENDER_POSES } from './lib/project3d.mjs'
 import { buildGallery } from './lib/gallery.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -76,6 +77,28 @@ for (const key of ['d4', 'd8', 'd12', 'd20']) {
       theme: { id: theme.id, name: theme.name },
       size: '',
       dims,
+      file: rel,
+      bytes: markup.length,
+      optimized: false,
+    })
+  }
+}
+
+// 3D perspective renders (baked): same solids, camera pose per solid
+for (const key of Object.keys(RENDER_POSES)) {
+  for (const theme of themes) {
+    const id = `${key}-solid--${theme.id}`
+    const markup = solidRenderSvg(key, themeVars(theme), RENDER_POSES[key])
+    const rel = `svg/dice/${id}.svg`
+    writeFileSync(join(DIST, rel), namespaceIds(markup, id))
+    manifest.push({
+      id,
+      category: 'dice',
+      type: `${key}-solid`,
+      title: `${key.toUpperCase()} (3D render)`,
+      theme: { id: theme.id, name: theme.name },
+      size: '',
+      dims: '34 x 39 mm',
       file: rel,
       bytes: markup.length,
       optimized: false,

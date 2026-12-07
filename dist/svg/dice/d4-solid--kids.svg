@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--kids)"/>
+  <g id="solid--d4-solid--kids" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>

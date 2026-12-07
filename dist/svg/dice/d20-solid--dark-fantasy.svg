@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--dark-fantasy)"/>
+  <g id="solid--d20-solid--dark-fantasy" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>

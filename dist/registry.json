@@ -197,6 +197,54 @@
       ]
     },
     {
+      "name": "d4-solid",
+      "type": "registry:component",
+      "title": "D4 (3D render)",
+      "description": "Board-game prop “D4 (3D render)” (dice, 34 x 39 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d4-solid.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d8-solid",
+      "type": "registry:component",
+      "title": "D8 (3D render)",
+      "description": "Board-game prop “D8 (3D render)” (dice, 34 x 39 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d8-solid.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d12-solid",
+      "type": "registry:component",
+      "title": "D12 (3D render)",
+      "description": "Board-game prop “D12 (3D render)” (dice, 34 x 39 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d12-solid.jsx"
+        }
+      ]
+    },
+    {
+      "name": "d20-solid",
+      "type": "registry:component",
+      "title": "D20 (3D render)",
+      "description": "Board-game prop “D20 (3D render)” (dice, 34 x 39 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+      "files": [
+        {
+          "type": "registry:file",
+          "path": "components/bgp/d20-solid.jsx"
+        }
+      ]
+    },
+    {
       "name": "hex-grid-8x6",
       "type": "registry:component",
       "title": "Hex Board 8x6",

@@ -43,7 +43,7 @@ import { BgpChipBob } from "@/components/bgp/chip-bob"
 | Category | Props | Themes |
 |---|---|---|
 | Cards | resource, action, character, equipment, card back | 6 |
-| Dice | d6 isometric + d6 net + **d4/d8/d12/d20 nets** (true polyhedron unfoldings) | 6 |
+| Dice | isometric d6 + **baked 3D perspective renders (d4/d8/d12/d20)** + true-scale paper nets d4–d20 | 6 |
 | Pawns | meeple | 6 |
 | Tokens | currency chip | 6 |
 | Animated | chip bob, d6 tumble spinner, cost-gem pulse — CSS-animated, reduced-motion + print gated | 6 |

@@ -375,9 +375,9 @@
     <section class="doc" id="overview">
       <h2>Overview</h2>
       <div class="statrow">
-        <div class="stat"><b>108</b><span>generated assets</span></div>
+        <div class="stat"><b>132</b><span>generated assets</span></div>
         <div class="stat"><b>6</b><span>themes</span></div>
-        <div class="stat"><b>17</b><span>registry components</span></div>
+        <div class="stat"><b>21</b><span>registry components</span></div>
         <div class="stat"><b>1&nbsp;u = 1&nbsp;mm</b><span>every viewBox</span></div>
       </div>
       <p class="lead">Files in <code>dist/svg/</code> are standalone: open one in a browser, edit a color
@@ -402,7 +402,7 @@
     </section>
 
       <section class="group" id="registry-doc">
-        <h2>Registry<span class="count">17</span></h2>
+        <h2>Registry<span class="count">21</span></h2>
         <p class="lead">Every prop is a shadcn-registry component: a self-contained JSX file whose
           theme flows through the <code>themeVars</code> prop. Add the index once, then cherry-pick:</p>
         <pre class="code"><code>npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/registry.json   # browse & pick
@@ -422,7 +422,7 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
             <option value="noir">Noir Crimson</option>
             <option value="scifi">Sci-Fi Neon</option></select>
       <button class="btn sm" id="motion">Motion: on</button>
-      <span class="hint">108 assets · inline previews re-theme live</span>
+      <span class="hint">132 assets · inline previews re-theme live</span>
     </div>
       <section class="group" id="cards" data-cat="cards">
         <h2>Cards<span class="count">30</span></h2>
@@ -2519,7 +2519,7 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         </div>
       </section>
       <section class="group" id="dice" data-cat="dice">
-        <h2>Dice<span class="count">36</span></h2>
+        <h2>Dice<span class="count">60</span></h2>
         <p class="lead">Isometric d6 plus true-scale paper nets for d4–d20, unfolded by exact hinge geometry and overlap-proven at build time.</p>
         <div class="grid">
         <figure class="tile" data-cat="dice" data-theme="bw-pnp" data-search="d6 (isometric) b/w print &amp; play d6-iso">
@@ -4871,6 +4871,1134 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
               <button class="btn" data-act="copy">Copy SVG</button>
               <a class="btn" href="../svg/dice/d20-net--scifi.svg" download>File</a>
               <button class="btn ghost" data-act="install" data-item="d20-net">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="bw-pnp" data-search="d4 (3d render) b/w print &amp; play d4-solid">
+          <div class="preview"><!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--bw-pnp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--bw-pnp)"/>
+  <g id="solid--d4-solid--bw-pnp" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D4 (3D render)</span><span class="badge" data-orig="B/W Print &amp; Play">B/W Print &amp; Play</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d4-solid--bw-pnp.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d4-solid--bw-pnp">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="dark-fantasy" data-search="d4 (3d render) dark fantasy d4-solid">
+          <div class="preview"><!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--dark-fantasy)"/>
+  <g id="solid--d4-solid--dark-fantasy" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D4 (3D render)</span><span class="badge" data-orig="Dark Fantasy">Dark Fantasy</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d4-solid--dark-fantasy.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d4-solid--dark-fantasy">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="kids" data-search="d4 (3d render) kids bright d4-solid">
+          <div class="preview"><!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--kids)"/>
+  <g id="solid--d4-solid--kids" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D4 (3D render)</span><span class="badge" data-orig="Kids Bright">Kids Bright</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d4-solid--kids.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d4-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="minimal" data-search="d4 (3d render) minimal light d4-solid">
+          <div class="preview"><!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--minimal)"/>
+  <g id="solid--d4-solid--minimal" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D4 (3D render)</span><span class="badge" data-orig="Minimal Light">Minimal Light</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d4-solid--minimal.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d4-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="noir" data-search="d4 (3d render) noir crimson d4-solid">
+          <div class="preview"><!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--noir" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--noir)"/>
+  <g id="solid--d4-solid--noir" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D4 (3D render)</span><span class="badge" data-orig="Noir Crimson">Noir Crimson</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d4-solid--noir.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d4-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="scifi" data-search="d4 (3d render) sci-fi neon d4-solid">
+          <div class="preview"><!-- bgg · GENERATED · D4 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d4-solid--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d4-solid--scifi)"/>
+  <g id="solid--d4-solid--scifi" transform="translate(2 2)">
+      <polygon class="face" points="3.75,9.27 27.67,28.00 2.33,21.04"/>
+      <polygon class="shade" points="3.75,9.27 27.67,28.00 2.33,21.04" opacity="0.032"/>
+      <polygon class="face" points="19.09,2.00 27.67,28.00 3.75,9.27"/>
+      <polygon class="shade" points="19.09,2.00 27.67,28.00 3.75,9.27" opacity="0.490"/>
+      <text class="val" x="11.35" y="20.74" font-size="3.07">2</text>
+      <text class="val" x="18.52" y="12.78" font-size="3.12">3</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D4 (3D render)</span><span class="badge" data-orig="Sci-Fi Neon">Sci-Fi Neon</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d4-solid--scifi.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d4-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="bw-pnp" data-search="d8 (3d render) b/w print &amp; play d8-solid">
+          <div class="preview"><!-- bgg · GENERATED · D8 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d8-solid--bw-pnp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d8-solid--bw-pnp)"/>
+  <g id="solid--d8-solid--bw-pnp" transform="translate(2 2)">
+      <polygon class="face" points="16.16,2.00 25.88,13.29 26.11,20.25"/>
+      <polygon class="shade" points="16.16,2.00 25.88,13.29 26.11,20.25" opacity="0.490"/>
+      <polygon class="face" points="16.16,28.00 3.89,19.17 26.11,20.25"/>
+      <polygon class="shade" points="16.16,28.00 3.89,19.17 26.11,20.25" opacity="0.043"/>
+      <polygon class="face" points="26.11,20.25 3.89,19.17 16.16,2.00"/>
+      <polygon class="shade" points="26.11,20.25 3.89,19.17 16.16,2.00" opacity="0.345"/>
+      <text class="val" x="15.31" y="22.86" font-size="3.10">5</text>
+      <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D8 (3D render)</span><span class="badge" data-orig="B/W Print &amp; Play">B/W Print &amp; Play</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d8-solid--bw-pnp.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d8-solid--bw-pnp">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="dark-fantasy" data-search="d8 (3d render) dark fantasy d8-solid">
+          <div class="preview"><!-- bgg · GENERATED · D8 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d8-solid--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d8-solid--dark-fantasy)"/>
+  <g id="solid--d8-solid--dark-fantasy" transform="translate(2 2)">
+      <polygon class="face" points="16.16,2.00 25.88,13.29 26.11,20.25"/>
+      <polygon class="shade" points="16.16,2.00 25.88,13.29 26.11,20.25" opacity="0.490"/>
+      <polygon class="face" points="16.16,28.00 3.89,19.17 26.11,20.25"/>
+      <polygon class="shade" points="16.16,28.00 3.89,19.17 26.11,20.25" opacity="0.043"/>
+      <polygon class="face" points="26.11,20.25 3.89,19.17 16.16,2.00"/>
+      <polygon class="shade" points="26.11,20.25 3.89,19.17 16.16,2.00" opacity="0.345"/>
+      <text class="val" x="15.31" y="22.86" font-size="3.10">5</text>
+      <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D8 (3D render)</span><span class="badge" data-orig="Dark Fantasy">Dark Fantasy</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d8-solid--dark-fantasy.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d8-solid--dark-fantasy">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="kids" data-search="d8 (3d render) kids bright d8-solid">
+          <div class="preview"><!-- bgg · GENERATED · D8 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d8-solid--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d8-solid--kids)"/>
+  <g id="solid--d8-solid--kids" transform="translate(2 2)">
+      <polygon class="face" points="16.16,2.00 25.88,13.29 26.11,20.25"/>
+      <polygon class="shade" points="16.16,2.00 25.88,13.29 26.11,20.25" opacity="0.490"/>
+      <polygon class="face" points="16.16,28.00 3.89,19.17 26.11,20.25"/>
+      <polygon class="shade" points="16.16,28.00 3.89,19.17 26.11,20.25" opacity="0.043"/>
+      <polygon class="face" points="26.11,20.25 3.89,19.17 16.16,2.00"/>
+      <polygon class="shade" points="26.11,20.25 3.89,19.17 16.16,2.00" opacity="0.345"/>
+      <text class="val" x="15.31" y="22.86" font-size="3.10">5</text>
+      <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D8 (3D render)</span><span class="badge" data-orig="Kids Bright">Kids Bright</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d8-solid--kids.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d8-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="minimal" data-search="d8 (3d render) minimal light d8-solid">
+          <div class="preview"><!-- bgg · GENERATED · D8 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d8-solid--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d8-solid--minimal)"/>
+  <g id="solid--d8-solid--minimal" transform="translate(2 2)">
+      <polygon class="face" points="16.16,2.00 25.88,13.29 26.11,20.25"/>
+      <polygon class="shade" points="16.16,2.00 25.88,13.29 26.11,20.25" opacity="0.490"/>
+      <polygon class="face" points="16.16,28.00 3.89,19.17 26.11,20.25"/>
+      <polygon class="shade" points="16.16,28.00 3.89,19.17 26.11,20.25" opacity="0.043"/>
+      <polygon class="face" points="26.11,20.25 3.89,19.17 16.16,2.00"/>
+      <polygon class="shade" points="26.11,20.25 3.89,19.17 16.16,2.00" opacity="0.345"/>
+      <text class="val" x="15.31" y="22.86" font-size="3.10">5</text>
+      <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D8 (3D render)</span><span class="badge" data-orig="Minimal Light">Minimal Light</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d8-solid--minimal.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d8-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="noir" data-search="d8 (3d render) noir crimson d8-solid">
+          <div class="preview"><!-- bgg · GENERATED · D8 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d8-solid--noir" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d8-solid--noir)"/>
+  <g id="solid--d8-solid--noir" transform="translate(2 2)">
+      <polygon class="face" points="16.16,2.00 25.88,13.29 26.11,20.25"/>
+      <polygon class="shade" points="16.16,2.00 25.88,13.29 26.11,20.25" opacity="0.490"/>
+      <polygon class="face" points="16.16,28.00 3.89,19.17 26.11,20.25"/>
+      <polygon class="shade" points="16.16,28.00 3.89,19.17 26.11,20.25" opacity="0.043"/>
+      <polygon class="face" points="26.11,20.25 3.89,19.17 16.16,2.00"/>
+      <polygon class="shade" points="26.11,20.25 3.89,19.17 16.16,2.00" opacity="0.345"/>
+      <text class="val" x="15.31" y="22.86" font-size="3.10">5</text>
+      <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D8 (3D render)</span><span class="badge" data-orig="Noir Crimson">Noir Crimson</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d8-solid--noir.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d8-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="scifi" data-search="d8 (3d render) sci-fi neon d8-solid">
+          <div class="preview"><!-- bgg · GENERATED · D8 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d8-solid--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d8-solid--scifi)"/>
+  <g id="solid--d8-solid--scifi" transform="translate(2 2)">
+      <polygon class="face" points="16.16,2.00 25.88,13.29 26.11,20.25"/>
+      <polygon class="shade" points="16.16,2.00 25.88,13.29 26.11,20.25" opacity="0.490"/>
+      <polygon class="face" points="16.16,28.00 3.89,19.17 26.11,20.25"/>
+      <polygon class="shade" points="16.16,28.00 3.89,19.17 26.11,20.25" opacity="0.043"/>
+      <polygon class="face" points="26.11,20.25 3.89,19.17 16.16,2.00"/>
+      <polygon class="shade" points="26.11,20.25 3.89,19.17 16.16,2.00" opacity="0.345"/>
+      <text class="val" x="15.31" y="22.86" font-size="3.10">5</text>
+      <text class="val" x="15.27" y="13.52" font-size="3.26">7</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D8 (3D render)</span><span class="badge" data-orig="Sci-Fi Neon">Sci-Fi Neon</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d8-solid--scifi.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d8-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="bw-pnp" data-search="d12 (3d render) b/w print &amp; play d12-solid">
+          <div class="preview"><!-- bgg · GENERATED · D12 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d12-solid--bw-pnp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d12-solid--bw-pnp)"/>
+  <g id="solid--d12-solid--bw-pnp" transform="translate(2 2)">
+      <polygon class="face" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19"/>
+      <polygon class="shade" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19" opacity="0.490"/>
+      <polygon class="face" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20"/>
+      <polygon class="shade" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20" opacity="0.173"/>
+      <polygon class="face" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38"/>
+      <polygon class="shade" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38" opacity="0.485"/>
+      <polygon class="face" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38"/>
+      <polygon class="shade" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38" opacity="0.139"/>
+      <text class="val" x="9.68" y="6.07" font-size="3.29">10</text>
+      <text class="val" x="20.36" y="23.24" font-size="3.39">1</text>
+      <text class="val" x="20.79" y="10.59" font-size="3.66">9</text>
+      <text class="val" x="9.06" y="17.84" font-size="3.71">8</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D12 (3D render)</span><span class="badge" data-orig="B/W Print &amp; Play">B/W Print &amp; Play</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d12-solid--bw-pnp.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d12-solid--bw-pnp">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="dark-fantasy" data-search="d12 (3d render) dark fantasy d12-solid">
+          <div class="preview"><!-- bgg · GENERATED · D12 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d12-solid--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d12-solid--dark-fantasy)"/>
+  <g id="solid--d12-solid--dark-fantasy" transform="translate(2 2)">
+      <polygon class="face" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19"/>
+      <polygon class="shade" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19" opacity="0.490"/>
+      <polygon class="face" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20"/>
+      <polygon class="shade" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20" opacity="0.173"/>
+      <polygon class="face" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38"/>
+      <polygon class="shade" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38" opacity="0.485"/>
+      <polygon class="face" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38"/>
+      <polygon class="shade" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38" opacity="0.139"/>
+      <text class="val" x="9.68" y="6.07" font-size="3.29">10</text>
+      <text class="val" x="20.36" y="23.24" font-size="3.39">1</text>
+      <text class="val" x="20.79" y="10.59" font-size="3.66">9</text>
+      <text class="val" x="9.06" y="17.84" font-size="3.71">8</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D12 (3D render)</span><span class="badge" data-orig="Dark Fantasy">Dark Fantasy</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d12-solid--dark-fantasy.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d12-solid--dark-fantasy">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="kids" data-search="d12 (3d render) kids bright d12-solid">
+          <div class="preview"><!-- bgg · GENERATED · D12 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d12-solid--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d12-solid--kids)"/>
+  <g id="solid--d12-solid--kids" transform="translate(2 2)">
+      <polygon class="face" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19"/>
+      <polygon class="shade" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19" opacity="0.490"/>
+      <polygon class="face" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20"/>
+      <polygon class="shade" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20" opacity="0.173"/>
+      <polygon class="face" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38"/>
+      <polygon class="shade" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38" opacity="0.485"/>
+      <polygon class="face" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38"/>
+      <polygon class="shade" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38" opacity="0.139"/>
+      <text class="val" x="9.68" y="6.07" font-size="3.29">10</text>
+      <text class="val" x="20.36" y="23.24" font-size="3.39">1</text>
+      <text class="val" x="20.79" y="10.59" font-size="3.66">9</text>
+      <text class="val" x="9.06" y="17.84" font-size="3.71">8</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D12 (3D render)</span><span class="badge" data-orig="Kids Bright">Kids Bright</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d12-solid--kids.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d12-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="minimal" data-search="d12 (3d render) minimal light d12-solid">
+          <div class="preview"><!-- bgg · GENERATED · D12 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d12-solid--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d12-solid--minimal)"/>
+  <g id="solid--d12-solid--minimal" transform="translate(2 2)">
+      <polygon class="face" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19"/>
+      <polygon class="shade" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19" opacity="0.490"/>
+      <polygon class="face" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20"/>
+      <polygon class="shade" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20" opacity="0.173"/>
+      <polygon class="face" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38"/>
+      <polygon class="shade" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38" opacity="0.485"/>
+      <polygon class="face" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38"/>
+      <polygon class="shade" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38" opacity="0.139"/>
+      <text class="val" x="9.68" y="6.07" font-size="3.29">10</text>
+      <text class="val" x="20.36" y="23.24" font-size="3.39">1</text>
+      <text class="val" x="20.79" y="10.59" font-size="3.66">9</text>
+      <text class="val" x="9.06" y="17.84" font-size="3.71">8</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D12 (3D render)</span><span class="badge" data-orig="Minimal Light">Minimal Light</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d12-solid--minimal.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d12-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="noir" data-search="d12 (3d render) noir crimson d12-solid">
+          <div class="preview"><!-- bgg · GENERATED · D12 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d12-solid--noir" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d12-solid--noir)"/>
+  <g id="solid--d12-solid--noir" transform="translate(2 2)">
+      <polygon class="face" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19"/>
+      <polygon class="shade" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19" opacity="0.490"/>
+      <polygon class="face" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20"/>
+      <polygon class="shade" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20" opacity="0.173"/>
+      <polygon class="face" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38"/>
+      <polygon class="shade" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38" opacity="0.485"/>
+      <polygon class="face" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38"/>
+      <polygon class="shade" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38" opacity="0.139"/>
+      <text class="val" x="9.68" y="6.07" font-size="3.29">10</text>
+      <text class="val" x="20.36" y="23.24" font-size="3.39">1</text>
+      <text class="val" x="20.79" y="10.59" font-size="3.66">9</text>
+      <text class="val" x="9.06" y="17.84" font-size="3.71">8</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D12 (3D render)</span><span class="badge" data-orig="Noir Crimson">Noir Crimson</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d12-solid--noir.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d12-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="scifi" data-search="d12 (3d render) sci-fi neon d12-solid">
+          <div class="preview"><!-- bgg · GENERATED · D12 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d12-solid--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d12-solid--scifi)"/>
+  <g id="solid--d12-solid--scifi" transform="translate(2 2)">
+      <polygon class="face" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19"/>
+      <polygon class="shade" points="12.50,2.48 17.86,2.00 11.56,8.25 2.36,11.38 4.68,7.19" opacity="0.490"/>
+      <polygon class="face" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20"/>
+      <polygon class="shade" points="18.49,19.38 27.64,17.30 25.40,22.94 17.43,28.00 11.93,27.20" opacity="0.173"/>
+      <polygon class="face" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38"/>
+      <polygon class="shade" points="11.56,8.25 17.86,2.00 26.42,7.51 27.64,17.30 18.49,19.38" opacity="0.485"/>
+      <polygon class="face" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38"/>
+      <polygon class="shade" points="11.56,8.25 18.49,19.38 11.93,27.20 3.14,21.90 2.36,11.38" opacity="0.139"/>
+      <text class="val" x="9.68" y="6.07" font-size="3.29">10</text>
+      <text class="val" x="20.36" y="23.24" font-size="3.39">1</text>
+      <text class="val" x="20.79" y="10.59" font-size="3.66">9</text>
+      <text class="val" x="9.06" y="17.84" font-size="3.71">8</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D12 (3D render)</span><span class="badge" data-orig="Sci-Fi Neon">Sci-Fi Neon</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d12-solid--scifi.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d12-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="bw-pnp" data-search="d20 (3d render) b/w print &amp; play d20-solid">
+          <div class="preview"><!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--bw-pnp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--bw-pnp)"/>
+  <g id="solid--d20-solid--bw-pnp" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D20 (3D render)</span><span class="badge" data-orig="B/W Print &amp; Play">B/W Print &amp; Play</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d20-solid--bw-pnp.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d20-solid--bw-pnp">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="dark-fantasy" data-search="d20 (3d render) dark fantasy d20-solid">
+          <div class="preview"><!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--dark-fantasy)"/>
+  <g id="solid--d20-solid--dark-fantasy" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D20 (3D render)</span><span class="badge" data-orig="Dark Fantasy">Dark Fantasy</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d20-solid--dark-fantasy.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d20-solid--dark-fantasy">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="kids" data-search="d20 (3d render) kids bright d20-solid">
+          <div class="preview"><!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--kids)"/>
+  <g id="solid--d20-solid--kids" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D20 (3D render)</span><span class="badge" data-orig="Kids Bright">Kids Bright</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d20-solid--kids.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d20-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="minimal" data-search="d20 (3d render) minimal light d20-solid">
+          <div class="preview"><!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--minimal)"/>
+  <g id="solid--d20-solid--minimal" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D20 (3D render)</span><span class="badge" data-orig="Minimal Light">Minimal Light</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d20-solid--minimal.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d20-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="noir" data-search="d20 (3d render) noir crimson d20-solid">
+          <div class="preview"><!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--noir" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--noir)"/>
+  <g id="solid--d20-solid--noir" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D20 (3D render)</span><span class="badge" data-orig="Noir Crimson">Noir Crimson</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d20-solid--noir.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d20-solid">Install</button>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-cat="dice" data-theme="scifi" data-search="d20 (3d render) sci-fi neon d20-solid">
+          <div class="preview"><!-- bgg · GENERATED · D20 perspective render — baked at build time by
+     scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
+     light-dot flat shading via structural-black overlays). Theme-flips automatically:
+     faces read the paper variable, values the ink variable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <style>
+    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <radialGradient id="die-shadow--d20-solid--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".26"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="17.00" cy="35.60" rx="15.60" ry="2.6" fill="url(#die-shadow--d20-solid--scifi)"/>
+  <g id="solid--d20-solid--scifi" transform="translate(2 2)">
+      <polygon class="face" points="2.00,14.60 5.15,19.90 8.72,26.26"/>
+      <polygon class="shade" points="2.00,14.60 5.15,19.90 8.72,26.26" opacity="0.120"/>
+      <polygon class="face" points="20.80,3.20 28.00,15.12 22.50,9.62"/>
+      <polygon class="shade" points="20.80,3.20 28.00,15.12 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="7.24,3.08 5.15,19.90 2.00,14.60"/>
+      <polygon class="shade" points="7.24,3.08 5.15,19.90 2.00,14.60" opacity="0.316"/>
+      <polygon class="face" points="5.15,19.90 21.28,26.92 8.72,26.26"/>
+      <polygon class="shade" points="5.15,19.90 21.28,26.92 8.72,26.26" opacity="0.032"/>
+      <polygon class="face" points="7.24,3.08 20.80,3.20 22.50,9.62"/>
+      <polygon class="shade" points="7.24,3.08 20.80,3.20 22.50,9.62" opacity="0.490"/>
+      <polygon class="face" points="28.00,15.12 21.28,26.92 22.50,9.62"/>
+      <polygon class="shade" points="28.00,15.12 21.28,26.92 22.50,9.62" opacity="0.381"/>
+      <polygon class="face" points="7.24,3.08 22.50,9.62 5.15,19.90"/>
+      <polygon class="shade" points="7.24,3.08 22.50,9.62 5.15,19.90" opacity="0.349"/>
+      <polygon class="face" points="22.50,9.62 21.28,26.92 5.15,19.90"/>
+      <polygon class="shade" points="22.50,9.62 21.28,26.92 5.15,19.90" opacity="0.174"/>
+      <text class="val" x="4.54" y="12.34" font-size="3.45">15</text>
+      <text class="val" x="11.72" y="24.71" font-size="3.50">17</text>
+      <text class="val" x="16.80" y="4.90" font-size="3.53">13</text>
+      <text class="val" x="24.31" y="17.44" font-size="3.58">7</text>
+      <text class="val" x="11.27" y="10.44" font-size="4.02">19</text>
+      <text class="val" x="16.48" y="19.29" font-size="4.06">11</text>
+  </g>
+</svg>
+</div>
+          <figcaption>
+            <div class="trow"><span class="ttl">D20 (3D render)</span><span class="badge" data-orig="Sci-Fi Neon">Sci-Fi Neon</span></div>
+            <div class="meta">34 x 39 mm</div>
+            <div class="acts">
+              <button class="btn" data-act="copy">Copy SVG</button>
+              <a class="btn" href="../svg/dice/d20-solid--scifi.svg" download>File</a>
+              <button class="btn ghost" data-act="install" data-item="d20-solid">Install</button>
             </div>
           </figcaption>
         </figure>

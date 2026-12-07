@@ -57,6 +57,24 @@ first overlap-free net — nets are not unique, quality varies wildly by tree.
 (k = 1..): d8 → 9, d12 → 13, d20 → 21. d4 has no opposite faces — numbers read per-corner; a
 centered face value is acceptable for paper dice but say so in the caption.
 
+## 3D renders baked at build time (`project3d.mjs`)
+
+The repo `TomasHubelbauer/svg-3d` (research toy: SMIL wireframe animation, culling/materials
+still TODO) prompted this — but its *techniques* are deterministic and better baked into
+generated SVG than run in a browser. Our pipeline renders solids as filled, themed,
+print-static art instead:
+
+1. reuse the exact Platonic vertex data from the net generator
+2. rotate to a camera pose (`RENDER_POSES`, tuned visually per solid)
+3. perspective-project: `s = d / (d − z)` — closer vertices scale up
+4. backface cull: face visible ⇔ `n · (centroid − camera) < 0` (convex solids make this exact)
+5. painter sort by centroid depth; flat shading from `n · L` via **structural-black overlays**
+   (a light ink overlay would invert the lighting on dark themes — the dice lesson)
+6. values stamped from the real face-numbering convention, skipped on near-edge-on faces
+   (projected area < ~22% of the largest) so silhouettes stay clean
+
+Add a new die = add its solid definition to `SOLIDS`; nets and renders both pick it up.
+
 ## Pipelined pattern generators worth keeping in mind
 
 - **Seeded randomness** (mulberry32 etc.) for terrain/variation so builds are deterministic.
