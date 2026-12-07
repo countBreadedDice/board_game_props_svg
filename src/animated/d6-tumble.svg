@@ -1,20 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   bgg · TEMPLATE · animated d6 — tumble spinner (digital category)
-  Rotation on the whole die group; faces+pips are one subtree, so the tumble
-  carries the pips with it. Same scoping/keyframe/print-gate discipline as
-  the other animated templates. Good "roll pending" indicator in web apps.
+  Same casino-die construction as d6-iso (paper body, opacity shading,
+  engraved pips); the whole die group tumbles, shadow reacts anti-phase.
+  Scoped keyframes + reduced-motion/print gates per references/animation.md.
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
      class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-type="d6-tumble"
      data-title="d6 (tumble spinner)" data-size="25mm" style="{{THEME_VARS}}">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -47,30 +49,43 @@
     }
   </style>
   <defs>
-    <circle id="pip" r="2"/>
+    <circle id="pip" r="2.05"/>
+    <radialGradient id="die-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <g id="shadow" transform="translate(25 46.5)">
-    <ellipse class="shadow shadow-flatten" cx="0" cy="0" rx="17" ry="2.8"/>
+  <g id="shadow" transform="translate(25 46.6)">
+    <ellipse class="shadow-flatten" cx="0" cy="0" rx="18.5" ry="3.4" fill="url(#die-shadow)"/>
   </g>
 
-  <g class="tumble">
-    <path class="face-top"   d="M25 6 43 16 25 26 7 16Z"/>
-    <path class="face-left"  d="M7 16 25 26 25 44 7 34Z"/>
-    <path class="face-right" d="M25 26 43 16 43 34 25 44Z"/>
+  <g id="die" class="tumble">
+    <path class="body" d="M25 6 43 16 43 34 25 44 7 34 7 16Z"/>
+    <path class="shade-left"  d="M7 16 25 26 25 44 7 34Z"/>
+    <path class="shade-right" d="M25 26 43 16 43 34 25 44Z"/>
+    <path class="edge" d="M7 16 25 26 43 16 M25 26 25 44"/>
 
-    <g class="pip-dark">
-      <use href="#pip" x="25" y="16"/>
+    <g id="pips-face1">
+      <use class="pip-lip" href="#pip" x="25" y="16.6"/>
+      <use class="pip" href="#pip" x="25" y="16"/>
     </g>
-    <g class="pip-light">
-      <use href="#pip" x="11.5" y="23"/>
-      <use href="#pip" x="20.5" y="37"/>
+    <g id="pips-face2">
+      <use class="pip-lip" href="#pip" x="11.5" y="23.6"/>
+      <use class="pip-lip" href="#pip" x="20.5" y="37.6"/>
+      <use class="pip" href="#pip" x="11.5" y="23"/>
+      <use class="pip" href="#pip" x="20.5" y="37"/>
     </g>
-    <g class="pip-light">
-      <use href="#pip" x="38.5" y="23"/>
-      <use href="#pip" x="34" y="25"/>
-      <use href="#pip" x="29.5" y="27"/>
+    <g id="pips-face3">
+      <use class="pip-lip" href="#pip" x="29.5" y="27.6"/>
+      <use class="pip-lip" href="#pip" x="34" y="25.6"/>
+      <use class="pip-lip" href="#pip" x="38.5" y="23.6"/>
+      <use class="pip" href="#pip" x="29.5" y="27"/>
+      <use class="pip" href="#pip" x="34" y="25"/>
+      <use class="pip" href="#pip" x="38.5" y="23"/>
     </g>
-    <line x1="25" y1="26" x2="25" y2="44" stroke="var(--ink)" stroke-width=".9"/>
+
+    <path class="rim" d="M25 6 43 16 43 34 25 44 7 34 7 16Z"/>
   </g>
 </svg>

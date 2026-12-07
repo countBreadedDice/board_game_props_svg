@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T11:38:57.870Z",
+  "generated": "2026-12-07T11:55:40.848Z",
   "count": 108,
   "assets": [
     {
@@ -464,7 +464,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--bw-pnp.svg",
-      "bytes": 2143,
+      "bytes": 2993,
       "optimized": true
     },
     {
@@ -479,7 +479,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--dark-fantasy.svg",
-      "bytes": 2248,
+      "bytes": 3122,
       "optimized": true
     },
     {
@@ -494,7 +494,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--kids.svg",
-      "bytes": 2145,
+      "bytes": 2987,
       "optimized": true
     },
     {
@@ -509,7 +509,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--minimal.svg",
-      "bytes": 2186,
+      "bytes": 3040,
       "optimized": true
     },
     {
@@ -524,7 +524,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--noir.svg",
-      "bytes": 2128,
+      "bytes": 2970,
       "optimized": true
     },
     {
@@ -539,7 +539,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--scifi.svg",
-      "bytes": 2144,
+      "bytes": 2990,
       "optimized": true
     },
     {
@@ -914,7 +914,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--bw-pnp.svg",
-      "bytes": 3150,
+      "bytes": 4365,
       "optimized": true
     },
     {
@@ -929,7 +929,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--dark-fantasy.svg",
-      "bytes": 3207,
+      "bytes": 4494,
       "optimized": true
     },
     {
@@ -944,7 +944,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--kids.svg",
-      "bytes": 3168,
+      "bytes": 4359,
       "optimized": true
     },
     {
@@ -959,7 +959,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--minimal.svg",
-      "bytes": 3185,
+      "bytes": 4412,
       "optimized": true
     },
     {
@@ -974,7 +974,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--noir.svg",
-      "bytes": 3151,
+      "bytes": 4342,
       "optimized": true
     },
     {
@@ -989,7 +989,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--scifi.svg",
-      "bytes": 3159,
+      "bytes": 4362,
       "optimized": true
     },
     {

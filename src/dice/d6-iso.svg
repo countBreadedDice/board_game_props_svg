@@ -1,52 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   bgg · TEMPLATE · six-sided die, isometric projection (25x25, 1 unit = 1 mm)
-  Pips use a shared <circle id="pip"> via <use> — edit once, every pip moves.
-  Visible faces show 1 (top), 2 (left), 3 (right) — the standard corner
-  where opposite faces sum to 7. To show other faces, swap the pip groups
-  (layouts documented in d6-net.svg).
+  Casino-die construction: one rounded silhouette (paper), soft face shading via
+  low-opacity ink overlays (top none, left .14, right .27), thin inner edges and
+  engraved-look pips. Because faces read the paper variable and pips the ink
+  variable, every theme flips it correctly: white die with dark pips, parchment
+  die with cream pips, dark neon die with bright pips — no per-theme tuning.
+  Pips use a shared circle through <use> — edit once, every pip moves.
+  Visible faces: 1 (top), 2 (left), 3 (right) — the standard 1-2-3 corner
+  (opposite faces sum to 7). Swap pip groups to show other faces; layouts are
+  documented in d6-net.svg.
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
      class="bgg-die bgg-die--d6-iso" data-category="dice" data-type="d6-iso"
      data-title="d6 (Isometric)" data-debug="off" style="{{THEME_VARS}}">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug="on"] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip" r="2"/>
+    <circle id="pip" r="2.05"/>
+    <radialGradient id="die-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
   <g id="shadow">
-    <ellipse class="shadow" cx="25" cy="46.5" rx="17" ry="2.8"/>
+    <ellipse cx="25" cy="46.6" rx="18.5" ry="3.4" fill="url(#die-shadow)"/>
   </g>
 
-  <g id="faces">
-    <path id="face-top"   class="face-top"   d="M25 6 43 16 25 26 7 16Z"/>
-    <path id="face-left"  class="face-left"  d="M7 16 25 26 25 44 7 34Z"/>
-    <path id="face-right" class="face-right" d="M25 26 43 16 43 34 25 44Z"/>
-  </g>
+  <g id="die">
+    <!-- rounded silhouette: paper body with thick round-joined paper stroke -->
+    <path class="body" d="M25 6 43 16 43 34 25 44 7 34 7 16Z"/>
 
-  <g id="pips-face1" class="pip-dark">
-    <use href="#pip" x="25" y="16"/>
-  </g>
-  <g id="pips-face2" class="pip-light">
-    <use href="#pip" x="11.5" y="23"/>
-    <use href="#pip" x="20.5" y="37"/>
-  </g>
-  <g id="pips-face3" class="pip-light">
-    <use href="#pip" x="38.5" y="23"/>
-    <use href="#pip" x="34" y="25"/>
-    <use href="#pip" x="29.5" y="27"/>
-  </g>
+    <!-- soft face shading (overlays keep the paper tone, only darken it) -->
+    <path class="shade-left"  d="M7 16 25 26 25 44 7 34Z"/>
+    <path class="shade-right" d="M25 26 43 16 43 34 25 44Z"/>
 
-  <g id="edges">
-    <line x1="25" y1="26" x2="25" y2="44" stroke="var(--ink)" stroke-width=".9"/>
+    <!-- inner edges: two upper face seams and the vertical corner -->
+    <path class="edge" d="M7 16 25 26 43 16 M25 26 25 44"/>
+
+    <!-- engraved-look pips: paper lip offset below, ink core on top -->
+    <g id="pips-face1">
+      <use class="pip-lip" href="#pip" x="25" y="16.6"/>
+      <use class="pip" href="#pip" x="25" y="16"/>
+    </g>
+    <g id="pips-face2">
+      <use class="pip-lip" href="#pip" x="11.5" y="23.6"/>
+      <use class="pip-lip" href="#pip" x="20.5" y="37.6"/>
+      <use class="pip" href="#pip" x="11.5" y="23"/>
+      <use class="pip" href="#pip" x="20.5" y="37"/>
+    </g>
+    <g id="pips-face3">
+      <use class="pip-lip" href="#pip" x="29.5" y="27.6"/>
+      <use class="pip-lip" href="#pip" x="34" y="25.6"/>
+      <use class="pip-lip" href="#pip" x="38.5" y="23.6"/>
+      <use class="pip" href="#pip" x="29.5" y="27"/>
+      <use class="pip" href="#pip" x="34" y="25"/>
+      <use class="pip" href="#pip" x="38.5" y="23"/>
+    </g>
+
+    <!-- crisp outer rim over the soft body edge -->
+    <path class="rim" d="M25 6 43 16 43 34 25 44 7 34 7 16Z"/>
   </g>
 </svg>

@@ -216,12 +216,14 @@
 </div>
     <div class="hf hf3"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -254,24 +256,38 @@
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--minimal" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--minimal" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--minimal" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--minimal"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--minimal"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--minimal"/>
+  <ellipse id="shadow--d6-tumble--minimal" fill="url(#die-shadow--d6-tumble--minimal)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--minimal" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--minimal">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--minimal"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--minimal"/>
-      <use x="34" y="25" href="#pip--d6-tumble--minimal"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--minimal"/>
+    <g id="pips-face2--d6-tumble--minimal">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--minimal"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--minimal">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--minimal"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>
@@ -2509,35 +2525,50 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="dice" data-theme="bw-pnp" data-search="d6 (isometric) b/w print &amp; play d6-iso">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip--d6-iso--bw-pnp" r="2"/>
+    <radialGradient id="die-shadow--d6-iso--bw-pnp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--bw-pnp" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-iso--bw-pnp" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
-  <g id="faces--d6-iso--bw-pnp">
-    <path id="face-top--d6-iso--bw-pnp" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path id="face-left--d6-iso--bw-pnp" d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path id="face-right--d6-iso--bw-pnp" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  <ellipse id="shadow--d6-iso--bw-pnp" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--bw-pnp)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--bw-pnp">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--bw-pnp">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--bw-pnp"/>
+    </g>
+    <g id="pips-face2--d6-iso--bw-pnp">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--bw-pnp"/>
+    </g>
+    <g id="pips-face3--d6-iso--bw-pnp">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--bw-pnp"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--bw-pnp"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
-  <use id="pips-face1--d6-iso--bw-pnp" x="25" y="16" class="pip-dark" href="#pip--d6-iso--bw-pnp"/>
-  <g id="pips-face2--d6-iso--bw-pnp" class="pip-light">
-    <use x="11.5" y="23" href="#pip--d6-iso--bw-pnp"/>
-    <use x="20.5" y="37" href="#pip--d6-iso--bw-pnp"/>
-  </g>
-  <g id="pips-face3--d6-iso--bw-pnp" class="pip-light">
-    <use x="38.5" y="23" href="#pip--d6-iso--bw-pnp"/>
-    <use x="34" y="25" href="#pip--d6-iso--bw-pnp"/>
-    <use x="29.5" y="27" href="#pip--d6-iso--bw-pnp"/>
-  </g>
-  <path id="edges--d6-iso--bw-pnp" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
 </svg>
 </div>
           <figcaption>
@@ -2553,35 +2584,50 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="dice" data-theme="dark-fantasy" data-search="d6 (isometric) dark fantasy d6-iso">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 50 50">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip--d6-iso--dark-fantasy" r="2"/>
+    <radialGradient id="die-shadow--d6-iso--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--dark-fantasy" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-iso--dark-fantasy" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
-  <g id="faces--d6-iso--dark-fantasy">
-    <path id="face-top--d6-iso--dark-fantasy" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path id="face-left--d6-iso--dark-fantasy" d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path id="face-right--d6-iso--dark-fantasy" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  <ellipse id="shadow--d6-iso--dark-fantasy" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--dark-fantasy)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--dark-fantasy">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--dark-fantasy">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--dark-fantasy"/>
+    </g>
+    <g id="pips-face2--d6-iso--dark-fantasy">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--dark-fantasy"/>
+    </g>
+    <g id="pips-face3--d6-iso--dark-fantasy">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--dark-fantasy"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--dark-fantasy"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
-  <use id="pips-face1--d6-iso--dark-fantasy" x="25" y="16" class="pip-dark" href="#pip--d6-iso--dark-fantasy"/>
-  <g id="pips-face2--d6-iso--dark-fantasy" class="pip-light">
-    <use x="11.5" y="23" href="#pip--d6-iso--dark-fantasy"/>
-    <use x="20.5" y="37" href="#pip--d6-iso--dark-fantasy"/>
-  </g>
-  <g id="pips-face3--d6-iso--dark-fantasy" class="pip-light">
-    <use x="38.5" y="23" href="#pip--d6-iso--dark-fantasy"/>
-    <use x="34" y="25" href="#pip--d6-iso--dark-fantasy"/>
-    <use x="29.5" y="27" href="#pip--d6-iso--dark-fantasy"/>
-  </g>
-  <path id="edges--d6-iso--dark-fantasy" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
 </svg>
 </div>
           <figcaption>
@@ -2597,35 +2643,50 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="dice" data-theme="kids" data-search="d6 (isometric) kids bright d6-iso">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip--d6-iso--kids" r="2"/>
+    <radialGradient id="die-shadow--d6-iso--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--kids" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-iso--kids" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
-  <g id="faces--d6-iso--kids">
-    <path id="face-top--d6-iso--kids" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path id="face-left--d6-iso--kids" d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path id="face-right--d6-iso--kids" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  <ellipse id="shadow--d6-iso--kids" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--kids)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--kids">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--kids">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--kids"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--kids"/>
+    </g>
+    <g id="pips-face2--d6-iso--kids">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--kids"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--kids"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--kids"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--kids"/>
+    </g>
+    <g id="pips-face3--d6-iso--kids">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--kids"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--kids"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--kids"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--kids"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--kids"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--kids"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
-  <use id="pips-face1--d6-iso--kids" x="25" y="16" class="pip-dark" href="#pip--d6-iso--kids"/>
-  <g id="pips-face2--d6-iso--kids" class="pip-light">
-    <use x="11.5" y="23" href="#pip--d6-iso--kids"/>
-    <use x="20.5" y="37" href="#pip--d6-iso--kids"/>
-  </g>
-  <g id="pips-face3--d6-iso--kids" class="pip-light">
-    <use x="38.5" y="23" href="#pip--d6-iso--kids"/>
-    <use x="34" y="25" href="#pip--d6-iso--kids"/>
-    <use x="29.5" y="27" href="#pip--d6-iso--kids"/>
-  </g>
-  <path id="edges--d6-iso--kids" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
 </svg>
 </div>
           <figcaption>
@@ -2641,35 +2702,50 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="dice" data-theme="minimal" data-search="d6 (isometric) minimal light d6-iso">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip--d6-iso--minimal" r="2"/>
+    <radialGradient id="die-shadow--d6-iso--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--minimal" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-iso--minimal" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
-  <g id="faces--d6-iso--minimal">
-    <path id="face-top--d6-iso--minimal" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path id="face-left--d6-iso--minimal" d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path id="face-right--d6-iso--minimal" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  <ellipse id="shadow--d6-iso--minimal" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--minimal)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--minimal">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--minimal">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--minimal"/>
+    </g>
+    <g id="pips-face2--d6-iso--minimal">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--minimal"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--minimal"/>
+    </g>
+    <g id="pips-face3--d6-iso--minimal">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--minimal"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--minimal"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--minimal"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
-  <use id="pips-face1--d6-iso--minimal" x="25" y="16" class="pip-dark" href="#pip--d6-iso--minimal"/>
-  <g id="pips-face2--d6-iso--minimal" class="pip-light">
-    <use x="11.5" y="23" href="#pip--d6-iso--minimal"/>
-    <use x="20.5" y="37" href="#pip--d6-iso--minimal"/>
-  </g>
-  <g id="pips-face3--d6-iso--minimal" class="pip-light">
-    <use x="38.5" y="23" href="#pip--d6-iso--minimal"/>
-    <use x="34" y="25" href="#pip--d6-iso--minimal"/>
-    <use x="29.5" y="27" href="#pip--d6-iso--minimal"/>
-  </g>
-  <path id="edges--d6-iso--minimal" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
 </svg>
 </div>
           <figcaption>
@@ -2685,35 +2761,50 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="dice" data-theme="noir" data-search="d6 (isometric) noir crimson d6-iso">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip--d6-iso--noir" r="2"/>
+    <radialGradient id="die-shadow--d6-iso--noir" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--noir" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-iso--noir" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
-  <g id="faces--d6-iso--noir">
-    <path id="face-top--d6-iso--noir" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path id="face-left--d6-iso--noir" d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path id="face-right--d6-iso--noir" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  <ellipse id="shadow--d6-iso--noir" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--noir)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--noir">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--noir">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--noir"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--noir"/>
+    </g>
+    <g id="pips-face2--d6-iso--noir">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--noir"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--noir"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--noir"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--noir"/>
+    </g>
+    <g id="pips-face3--d6-iso--noir">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--noir"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--noir"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--noir"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--noir"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--noir"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--noir"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
-  <use id="pips-face1--d6-iso--noir" x="25" y="16" class="pip-dark" href="#pip--d6-iso--noir"/>
-  <g id="pips-face2--d6-iso--noir" class="pip-light">
-    <use x="11.5" y="23" href="#pip--d6-iso--noir"/>
-    <use x="20.5" y="37" href="#pip--d6-iso--noir"/>
-  </g>
-  <g id="pips-face3--d6-iso--noir" class="pip-light">
-    <use x="38.5" y="23" href="#pip--d6-iso--noir"/>
-    <use x="34" y="25" href="#pip--d6-iso--noir"/>
-    <use x="29.5" y="27" href="#pip--d6-iso--noir"/>
-  </g>
-  <path id="edges--d6-iso--noir" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
 </svg>
 </div>
           <figcaption>
@@ -2729,35 +2820,50 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="dice" data-theme="scifi" data-search="d6 (isometric) sci-fi neon d6-iso">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .pip-dark   { fill: var(--ink); }
-    .pip-light  { fill: var(--on-primary); }
-    .shadow     { fill: var(--ink); opacity: .15; }
-    .debug      { fill: none; stroke: #e91e63; stroke-width: .2; stroke-dasharray: 1 .8; opacity: 0; }
-    .bgg-die[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* shading overlays: structural black (theme-independent darkening, like debug guides).
+       Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
+    .shade-left  { fill: #000000; opacity: .10; }
+    .shade-right { fill: #000000; opacity: .20; }
+    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .pip   { fill: var(--ink); }
+    .pip-lip { fill: var(--paper); }
   </style>
   <defs>
-    <circle id="pip--d6-iso--scifi" r="2"/>
+    <radialGradient id="die-shadow--d6-iso--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-iso--scifi" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-iso--scifi" cx="25" cy="46.5" class="shadow" rx="17" ry="2.8"/>
-  <g id="faces--d6-iso--scifi">
-    <path id="face-top--d6-iso--scifi" d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path id="face-left--d6-iso--scifi" d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path id="face-right--d6-iso--scifi" d="m25 26 18-10v18L25 44Z" class="face-right"/>
+  <ellipse id="shadow--d6-iso--scifi" cx="25" cy="46.6" fill="url(#die-shadow--d6-iso--scifi)" rx="18.5" ry="3.4"/>
+  <g id="die--d6-iso--scifi">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-iso--scifi">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-iso--scifi"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-iso--scifi"/>
+    </g>
+    <g id="pips-face2--d6-iso--scifi">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-iso--scifi"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-iso--scifi"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-iso--scifi"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-iso--scifi"/>
+    </g>
+    <g id="pips-face3--d6-iso--scifi">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--scifi"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--scifi"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--scifi"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--scifi"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-iso--scifi"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--scifi"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
-  <use id="pips-face1--d6-iso--scifi" x="25" y="16" class="pip-dark" href="#pip--d6-iso--scifi"/>
-  <g id="pips-face2--d6-iso--scifi" class="pip-light">
-    <use x="11.5" y="23" href="#pip--d6-iso--scifi"/>
-    <use x="20.5" y="37" href="#pip--d6-iso--scifi"/>
-  </g>
-  <g id="pips-face3--d6-iso--scifi" class="pip-light">
-    <use x="38.5" y="23" href="#pip--d6-iso--scifi"/>
-    <use x="34" y="25" href="#pip--d6-iso--scifi"/>
-    <use x="29.5" y="27" href="#pip--d6-iso--scifi"/>
-  </g>
-  <path id="edges--d6-iso--scifi" stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
 </svg>
 </div>
           <figcaption>
@@ -5431,12 +5537,14 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="animated" data-theme="bw-pnp" data-search="d6 (tumble spinner) b/w print &amp; play d6-tumble">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -5469,24 +5577,38 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--bw-pnp" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--bw-pnp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--bw-pnp" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--bw-pnp" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--bw-pnp"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--bw-pnp"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--bw-pnp"/>
+  <ellipse id="shadow--d6-tumble--bw-pnp" fill="url(#die-shadow--d6-tumble--bw-pnp)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--bw-pnp" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--bw-pnp">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--bw-pnp"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--bw-pnp"/>
-      <use x="34" y="25" href="#pip--d6-tumble--bw-pnp"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--bw-pnp"/>
+    <g id="pips-face2--d6-tumble--bw-pnp">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--bw-pnp"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--bw-pnp">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--bw-pnp"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--bw-pnp"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>
@@ -5503,12 +5625,14 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="animated" data-theme="dark-fantasy" data-search="d6 (tumble spinner) dark fantasy d6-tumble">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -5541,24 +5665,38 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--dark-fantasy" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--dark-fantasy" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--dark-fantasy" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--dark-fantasy" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--dark-fantasy"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--dark-fantasy"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--dark-fantasy"/>
+  <ellipse id="shadow--d6-tumble--dark-fantasy" fill="url(#die-shadow--d6-tumble--dark-fantasy)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--dark-fantasy" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--dark-fantasy">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--dark-fantasy"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--dark-fantasy"/>
-      <use x="34" y="25" href="#pip--d6-tumble--dark-fantasy"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--dark-fantasy"/>
+    <g id="pips-face2--d6-tumble--dark-fantasy">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--dark-fantasy"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--dark-fantasy">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--dark-fantasy"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--dark-fantasy"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>
@@ -5575,12 +5713,14 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="animated" data-theme="kids" data-search="d6 (tumble spinner) kids bright d6-tumble">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -5613,24 +5753,38 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--kids" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--kids" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--kids" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--kids" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--kids"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--kids"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--kids"/>
+  <ellipse id="shadow--d6-tumble--kids" fill="url(#die-shadow--d6-tumble--kids)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--kids" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--kids">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--kids"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--kids"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--kids"/>
-      <use x="34" y="25" href="#pip--d6-tumble--kids"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--kids"/>
+    <g id="pips-face2--d6-tumble--kids">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--kids"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--kids"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--kids"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--kids"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--kids">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--kids"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--kids"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--kids"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--kids"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--kids"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--kids"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>
@@ -5647,12 +5801,14 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="animated" data-theme="minimal" data-search="d6 (tumble spinner) minimal light d6-tumble">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -5685,24 +5841,38 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--minimal" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--minimal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--minimal" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--minimal" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--minimal"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--minimal"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--minimal"/>
+  <ellipse id="shadow--d6-tumble--minimal" fill="url(#die-shadow--d6-tumble--minimal)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--minimal" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--minimal">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--minimal"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--minimal"/>
-      <use x="34" y="25" href="#pip--d6-tumble--minimal"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--minimal"/>
+    <g id="pips-face2--d6-tumble--minimal">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--minimal"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--minimal">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--minimal"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>
@@ -5719,12 +5889,14 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="animated" data-theme="noir" data-search="d6 (tumble spinner) noir crimson d6-tumble">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -5757,24 +5929,38 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--noir" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--noir" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--noir" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--noir" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--noir"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--noir"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--noir"/>
+  <ellipse id="shadow--d6-tumble--noir" fill="url(#die-shadow--d6-tumble--noir)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--noir" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--noir">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--noir"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--noir"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--noir"/>
-      <use x="34" y="25" href="#pip--d6-tumble--noir"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--noir"/>
+    <g id="pips-face2--d6-tumble--noir">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--noir"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--noir"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--noir"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--noir"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--noir">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--noir"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--noir"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--noir"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--noir"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--noir"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--noir"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>
@@ -5791,12 +5977,14 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
         <figure class="tile" data-cat="animated" data-theme="scifi" data-search="d6 (tumble spinner) sci-fi neon d6-tumble">
           <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .face-top   { fill: var(--paper);     stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-left  { fill: var(--primary);   stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .face-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip-dark   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-light  { fill: var(--on-primary); }
-    .bgg-anim--d6-tumble .shadow     { fill: var(--ink); opacity: .15; }
+    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
+    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
+    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
+    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
     .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
@@ -5829,24 +6017,38 @@ npx shadcn@latest add https://countBreadedDice.github.io/board_game_props_svg/r/
     }
   </style>
   <defs>
-    <circle id="pip--d6-tumble--scifi" r="2"/>
+    <radialGradient id="die-shadow--d6-tumble--scifi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--ink)" stop-opacity=".28"/>
+      <stop offset="70%" stop-color="var(--ink)" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="pip--d6-tumble--scifi" r="2.05"/>
   </defs>
-  <ellipse id="shadow--d6-tumble--scifi" class="shadow shadow-flatten" rx="17" ry="2.8" transform="translate(25 46.5)"/>
-  <g class="tumble">
-    <path d="m25 6 18 10-18 10L7 16Z" class="face-top"/>
-    <path d="m7 16 18 10v18L7 34Z" class="face-left"/>
-    <path d="m25 26 18-10v18L25 44Z" class="face-right"/>
-    <use x="25" y="16" class="pip-dark" href="#pip--d6-tumble--scifi"/>
-    <g class="pip-light">
-      <use x="11.5" y="23" href="#pip--d6-tumble--scifi"/>
-      <use x="20.5" y="37" href="#pip--d6-tumble--scifi"/>
+  <ellipse id="shadow--d6-tumble--scifi" fill="url(#die-shadow--d6-tumble--scifi)" class="shadow-flatten" rx="18.5" ry="3.4" transform="translate(25 46.6)"/>
+  <g id="die--d6-tumble--scifi" class="tumble">
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="body"/>
+    <path d="m7 16 18 10v18L7 34Z" class="shade-left"/>
+    <path d="m25 26 18-10v18L25 44Z" class="shade-right"/>
+    <path d="m7 16 18 10 18-10M25 26v18" class="edge"/>
+    <g id="pips-face1--d6-tumble--scifi">
+      <use x="25" y="16.6" class="pip-lip" href="#pip--d6-tumble--scifi"/>
+      <use x="25" y="16" class="pip" href="#pip--d6-tumble--scifi"/>
     </g>
-    <g class="pip-light">
-      <use x="38.5" y="23" href="#pip--d6-tumble--scifi"/>
-      <use x="34" y="25" href="#pip--d6-tumble--scifi"/>
-      <use x="29.5" y="27" href="#pip--d6-tumble--scifi"/>
+    <g id="pips-face2--d6-tumble--scifi">
+      <use x="11.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--scifi"/>
+      <use x="20.5" y="37.6" class="pip-lip" href="#pip--d6-tumble--scifi"/>
+      <use x="11.5" y="23" class="pip" href="#pip--d6-tumble--scifi"/>
+      <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--scifi"/>
     </g>
-    <path stroke="var(--ink)" stroke-width=".9" d="M25 26v18"/>
+    <g id="pips-face3--d6-tumble--scifi">
+      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--scifi"/>
+      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--scifi"/>
+      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--scifi"/>
+      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--scifi"/>
+      <use x="34" y="25" class="pip" href="#pip--d6-tumble--scifi"/>
+      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--scifi"/>
+    </g>
+    <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>
 </div>

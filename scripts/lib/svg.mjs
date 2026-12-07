@@ -11,22 +11,25 @@ export function injectVars(markup, vars) {
  *  SVGs can be inlined into one HTML document without collisions. */
 export function namespaceIds(markup, ns) {
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-  const rename = (seg) => {
+  // Collect ids across ALL code segments (a definition and its references can
+  // sit in different segments once comments split the file), then rename in
+  // each segment; comments themselves stay untouched.
+  const isComment = (seg) => seg.startsWith('<!--')
+  const parts = markup.split(/(<!--[\s\S]*?-->)/)
+  const ids = [...new Set(
+    parts.filter((p) => !isComment(p))
+      .flatMap((p) => [...p.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1])),
+  )]
+  return parts.map((seg) => {
+    if (isComment(seg)) return seg
     let out = seg
-    const ids = [...new Set([...seg.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]))]
     for (const id of ids) {
       const fresh = `${id}--${ns}`
       out = out.replace(new RegExp(`\\bid="${esc(id)}"`, 'g'), `id="${fresh}"`)
       out = out.replace(new RegExp(`#${esc(id)}(?![-\\w])`, 'g'), `#${fresh}`)
     }
     return out
-  }
-  // Rename inside markup segments only; leave <!-- comments --> untouched so
-  // documentation stays readable (and no illegal "--" can appear in them).
-  return markup
-    .split(/(<!--[\s\S]*?-->)/)
-    .map((seg) => (seg.startsWith('<!--') ? seg : rename(seg)))
-    .join('')
+  }).join('')
 }
 
 /** Extract template metadata from root element data-* attributes. */

@@ -28,7 +28,7 @@ If the target repo already has a props pipeline (e.g. `scripts/build.mjs` + `tok
 
 ## Hard-won pitfalls (verify each after changes)
 
-- `--` inside XML comments is illegal — if you substitute text into templates, keep placeholders out of comments (substituted `--var:` pairs would corrupt them, and strict parsers like SVGO's reject the file).
+- XML comments must never contain a `--` sequence — not the `{{THEME_VARS}}` token (substitution would inject illegal `--var:` pairs), and not hand-written CSS variable syntax like `var(--paper)` either (illegal before any substitution). Paraphrase in comments: "the paper variable". This rule bites even the person who wrote it.
 - Escape `&` (and `<`) in all *generated* text/attributes: `&amp;` — theme/user names contain them constantly.
 - CSS variables belong on the root `style` **attribute**, not a `:root` rule — scoping vs leakage depends on exactly this.
 - `url(#id)` and `href="#id"` must match namespaced ids; a stray reference silently renders as unstyled/missing.
