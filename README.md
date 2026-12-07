@@ -66,6 +66,33 @@ full mini-game proving every layer together: **Race to the Edge** (two colored p
 rolled movement points along hazard-costed paths; first to the right column wins; same seed
 replays the same race).
 
+## Session kernel — the specialization layer for board & card games
+
+`kit/session.js` is what a generic game engine never gives you: **rules as data, an
+action journal, and deterministic replay** — the exact properties real board/card games
+need for AI opponents, "watch the replay", dispute resolution, and eventual netplay
+(same seed + same journal ⇒ provably identical final state; enforced by tests, and
+refused for unseeded games — you cannot cheat a fair die into a save file).
+
+```js
+const session = new BGP.Session({ rules: EmberDuel, seed: 'ember-42', players: ['Red','Blue'] });
+session.act({ type: 'play', card: 8 });   // validated; illegal actions throw BEFORE journaling
+session.botTick();                         // rules.bot(state, seat, ctx) -> action
+const record = session.serialize();        // { seed, journal } — a complete match
+BGP.Session.replay(record, EmberDuel);     // identical final state, provably
+```
+
+A shipped example game lives beside the kernel: **`kit/ember-duel.js`** (~60 lines of pure
+data — `initial` / `apply` / `bot` / `winner`, zero DOM knowledge). Play it at
+**`dist/duel/index.html`** — human vs bot or bot vs bot autoplay, hidden hands on the
+tabletop, live action journal, animated replay, export/load of match records.
+
+This is also the honest answer to "use engine X": general-purpose engines (Kaiju, Phaser,
+Unity, godot) provide scenes/physics/rendering — none provide zones, hidden information,
+seeded journals, or replay semantics, because *that* is the board-game specialization.
+We own it in ~100 lines, and it stays portable: the same rules object could drive a native
+renderer someday while the journal remains the source of truth.
+
 ```
 npm test        # 15 unit tests for rng/hex/engine (node --test, zero deps)
 npm run kit     # regenerate dist/kit/bgp.js (classic) + bgp.mjs (ESM) + playroom

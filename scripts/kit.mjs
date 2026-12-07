@@ -17,7 +17,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
 
 const BUNDLE_ORDER = [
-  'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/deck.js', 'kit/bag.js', 'kit/art.js',
+  'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/deck.js', 'kit/bag.js',
+  'kit/session.js', 'kit/ember-duel.js', 'kit/art.js',
   'kit/styles.js', 'kit/die.js', 'kit/board.js', 'kit/pawn.js', 'kit/deck-ui.js',
   'kit/table.js', 'kit/index.js',
 ]
@@ -28,7 +29,7 @@ const PUBLIC_NAMES = [
   'hexRange', 'hexToPixel', 'pixelToHex', 'hexRound', 'hexPath', 'MOVEMENTS', 'resolveMovement',
   'ART', 'THEMES', 'varsOf', 'applyTheme',
   'KIT_CSS', 'injectKitStyles',
-  'Deck', 'Bag',
+  'Deck', 'Bag', 'Session', 'EmberDuel',
   'BgDie', 'BgBoard', 'BgPawn', 'BgDeck', 'BgTable',
   'registerDie', 'registerBoard', 'registerPawn', 'registerDeck', 'registerTable',
   'registerAll', 'setThemeAll', 'version',
@@ -114,6 +115,8 @@ export function applyTheme(host, overrides) {
   writeFileSync(join(DIST, 'play', 'index.html'), readFileSync(join(ROOT, 'kit', 'play.html'), 'utf8'))
   mkdirSync(join(DIST, 'table'), { recursive: true })
   writeFileSync(join(DIST, 'table', 'index.html'), readFileSync(join(ROOT, 'kit', 'table.html'), 'utf8'))
+  mkdirSync(join(DIST, 'duel'), { recursive: true })
+  writeFileSync(join(DIST, 'duel', 'index.html'), readFileSync(join(ROOT, 'kit', 'duel.html'), 'utf8'))
 
   console.log(`  kit           : ${Object.keys(art).length} art entries → bgp.js + bgp.mjs → play/ + table/ demos`)
 }

@@ -216,6 +216,7 @@ export class BgTable extends HTMLElement {
   _badgeFor(obj) {
     const st = obj.state;
     if (obj.type === 'die' && st.value != null) return String(st.value);
+    if (obj.type === 'card' && st.faceUp && st.value != null) return String(st.value);
     if (obj.type === 'deck' && st.count != null) return String(st.count);
     if (obj.type === 'bag' && st.count != null) return String(st.count);
     if (obj.type === 'token' && st.label) return String(st.label);

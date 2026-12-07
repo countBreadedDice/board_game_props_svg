@@ -349,6 +349,172 @@ class Bag {
 }
 
 
+/* ── kit/session.js ── */
+/**
+ * session.js — the board/card game session kernel: rules as data, action
+ * journal, deterministic replay, bot interface. Pure logic, no DOM.
+ *
+ * Rules contract (an object):
+ *   initial(ctx) -> state                      (may consume ctx.game randomness)
+ *   apply(action, state, ctx) -> state | throws Error (validates + advances)
+ *   bot?(state, seat, ctx) -> action | null    (deterministic given ctx)
+ *   winner?(state) -> seatIndex | null
+ *
+ * ctx = { game, session } — `game` is the seeded engine (random/turns/log).
+ * A session's serialize() is a complete, replayable match record:
+ * Session.replay({ ...record, rules }) must reach an identical final state.
+ * That property is what makes netplay, AI evaluation and "watch the replay"
+ * possible — the same reason chess uses move notation.
+ */
+
+
+class Session {
+  constructor({ name, rules, players, seed, game }) {
+    if (!rules || typeof rules.apply !== 'function') {
+      throw new Error('Session: rules.apply is required');
+    }
+    this.name = name || 'session';
+    this.rules = rules;
+    this.game = game || new Game({ seed, players: players || ['Red', 'Blue'] });
+    this.players = this.game.players;
+    this.journal = [];
+    this.over = false;
+    this.listeners = new Set();
+    this.state = rules.initial({ game: this.game, session: this });
+  }
+
+  /** Current seat (the game engine's turn pointer) acts. */
+  act(rawAction) {
+    if (this.over) throw new Error('session is over');
+    const seat = this.game.state.current;
+    const action = Object.freeze({ ...rawAction });
+    const ctx = { game: this.game, session: this };
+    // validate BEFORE journaling: illegal actions leave no trace
+    const next = this.rules.apply({ ...action, seat }, this.state, ctx);
+    this.state = next;
+    this.journal.push({ seq: this.journal.length, seat, action });
+    if (this.rules.winner && this.rules.winner(this.state) != null) this.over = true;
+    for (const f of this.listeners) { try { f(this.state, action); } catch { /* isolated */ } }
+    return this.state;
+  }
+
+  botTick() {
+    if (this.over || !this.rules.bot) return false;
+    const ctx = { game: this.game, session: this };
+    const action = this.rules.bot(this.state, this.game.state.current, ctx);
+    if (!action) return false;
+    this.act(action);
+    return true;
+  }
+
+  runBots(maxSteps = 200) {
+    let steps = maxSteps;
+    while (!this.over && steps-- > 0 && this.botTick()) { /* drive */ }
+    return this;
+  }
+
+  subscribe(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); }
+
+  serialize() {
+    return {
+      name: this.name,
+      players: this.players,
+      seed: this.game.seed,
+      journal: structuredClone(this.journal),
+    };
+  }
+
+  /** Determinism contract: same rules + seed + journal ⇒ identical final state. */
+  static replay(record, rules) {
+    const s = new Session({
+      name: record.name, rules, seed: record.seed, players: record.players,
+    });
+    for (const entry of record.journal) s.act(entry.action);
+    return s;
+  }
+
+  snapshot() { return structuredClone(this.state); }
+}
+
+
+/* ── kit/ember-duel.js ── */
+/**
+ * ember-duel.js — a shipped example game, written purely as rules data for
+ * Session. Eight ember cards (1–8); two players each hold four; each trick
+ * both secretly choose one, higher wins the trick (equal: burn), first to
+ * win two tricks takes the match.
+ *
+ * The engine knows nothing about ember; the game knows nothing about DOM.
+ * That seam is the point: this exact object could drive a browser table,
+ * a console app, or a native renderer (even, someday, a Kaiju front-end).
+ */
+
+const CARDS = [1, 2, 3, 4, 5, 6, 7, 8];
+
+function shuffleInPlace(rng, arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+const EmberDuel = {
+  seats: 2,
+  bestOf: 2, // first to 2 tricks
+
+  initial(ctx) {
+    const deck = shuffleInPlace(() => ctx.game.random(), CARDS.slice());
+    return {
+      hands: [deck.slice(0, 4), deck.slice(4, 8)],
+      table: [null, null],          // played cards for the current trick
+      tricks: [0, 0],
+      lastTrickWinner: null,
+      matchWinner: null,
+      taunts: 0,
+    };
+  },
+
+  apply(action, state, ctx) {
+    const s = structuredClone(state);
+    if (s.matchWinner != null) throw new Error('match already won');
+
+    if (action.type === 'taunt') { s.taunts++; return s; }
+    if (action.type !== 'play') throw new Error('unknown action: ' + action.type);
+
+    const seat = action.seat;
+    if (s.table[seat] != null) throw new Error('seat already played this trick');
+    const hand = s.hands[seat];
+    if (!hand.includes(action.card)) throw new Error('card not in hand');
+
+    hand.splice(hand.indexOf(action.card), 1);
+    s.table[seat] = action.card;
+
+    if (s.table[0] != null && s.table[1] != null) {
+      const [a, b] = s.table;
+      const w = a === b ? -1 : (a > b ? 0 : 1);
+      s.lastTrickWinner = w;
+      if (w >= 0) {
+        s.tricks[w]++;
+        if (s.tricks[w] >= EmberDuel.bestOf) s.matchWinner = w;
+      }
+      s.table = [null, null];
+    }
+    if (s.matchWinner == null) ctx.game.endTurn();
+    return s;
+  },
+
+  winner(state) { return state.matchWinner; },
+
+  /** Play the highest card (deterministic). */
+  bot(state, seat) {
+    const hand = state.hands[seat];
+    if (!hand.length) return null;
+    return { type: 'play', card: Math.max(...hand) };
+  },
+};
+
+
 /* ── kit/art.js ── */
 /**
  * art.js — GENERATED by scripts/kit.mjs — do not edit by hand.
@@ -3301,6 +3467,7 @@ class BgTable extends HTMLElement {
   _badgeFor(obj) {
     const st = obj.state;
     if (obj.type === 'die' && st.value != null) return String(st.value);
+    if (obj.type === 'card' && st.faceUp && st.value != null) return String(st.value);
     if (obj.type === 'deck' && st.count != null) return String(st.count);
     if (obj.type === 'bag' && st.count != null) return String(st.count);
     if (obj.type === 'token' && st.label) return String(st.label);
@@ -3399,5 +3566,5 @@ if (typeof customElements !== 'undefined' && typeof window !== 'undefined') {
 }
 
 
-window.BGP = { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, varsOf, applyTheme, KIT_CSS, injectKitStyles, Deck, Bag, BgDie, BgBoard, BgPawn, BgDeck, BgTable, registerDie, registerBoard, registerPawn, registerDeck, registerTable, registerAll, setThemeAll, version };
+window.BGP = { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, varsOf, applyTheme, KIT_CSS, injectKitStyles, Deck, Bag, Session, EmberDuel, BgDie, BgBoard, BgPawn, BgDeck, BgTable, registerDie, registerBoard, registerPawn, registerDeck, registerTable, registerAll, setThemeAll, version };
 })();
