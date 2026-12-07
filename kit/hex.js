@@ -52,6 +52,48 @@ export function hexRound(h) {
   return { q: rq, r: rr };
 }
 
+/**
+ * Dijkstra over hex neighbors with terrain costs and occupancy.
+ * ctx: { isBlocked(cell), costOf(cell) → >=1, maxCost } — goal cell is exempt
+ * from isBlocked (caller decides destination legality separately).
+ * Returns { cost, steps, path } or null.
+ */
+export function hexPath(from, to, ctx) {
+  const { isBlocked = () => false, costOf = () => 1, maxCost = Infinity } = ctx || {};
+  if (hexEq(from, to)) return { cost: 0, steps: 0, path: [from] };
+  const goal = hexKey(to);
+  const best = new Map([[hexKey(from), 0]]);
+  const prev = new Map();
+  const visited = new Set();
+  const frontier = [{ cell: from, cost: 0 }];
+  while (frontier.length) {
+    frontier.sort((a, b) => a.cost - b.cost);
+    const cur = frontier.shift();
+    const ck = hexKey(cur.cell);
+    if (visited.has(ck)) continue;
+    visited.add(ck);
+    if (ck === goal) {
+      const path = [cur.cell];
+      let k = ck;
+      while (prev.has(k)) { const pc = prev.get(k); path.unshift(pc); k = hexKey(pc); }
+      return { cost: cur.cost, steps: path.length - 1, path };
+    }
+    for (const d of HEX_DIRECTIONS) {
+      const n = hexAdd(cur.cell, d);
+      const nk = hexKey(n);
+      if (visited.has(nk)) continue;
+      if (nk !== goal && isBlocked(n)) continue;
+      const nc = cur.cost + Math.max(1, Math.round(costOf(n)));
+      if (nc > maxCost) continue;
+      if (!best.has(nk) || nc < best.get(nk)) {
+        best.set(nk, nc); prev.set(nk, cur.cell);
+        frontier.push({ cell: n, cost: nc });
+      }
+    }
+  }
+  return null;
+}
+
 /** Movement policies by name; custom policies are plain functions (from,to,ctx)=>bool. */
 export const MOVEMENTS = {
   step1: (from, to) => hexDistance(from, to) === 1,
@@ -63,7 +105,16 @@ export function resolveMovement(spec) {
   if (typeof spec === 'function') return spec;
   const known = MOVEMENTS[spec];
   if (known) return known;
-  const m = /^range(\d+)$/.exec(spec || '');
+  let m = /^range(\d+)$/.exec(spec || '');
   if (m) { const n = Number(m[1]); return (from, to) => hexDistance(from, to) <= n && !hexEq(from, to); }
+  m = /^walk(\d+)$/.exec(spec || '');
+  if (m) {
+    const n = Number(m[1]);
+    return (from, to, ctx) => {
+      if (hexEq(from, to)) return false;
+      const r = hexPath(from, to, { ...(ctx || {}), maxCost: n });
+      return !!r && r.cost <= n;
+    };
+  }
   return MOVEMENTS.step1;
 }

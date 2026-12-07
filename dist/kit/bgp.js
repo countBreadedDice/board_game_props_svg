@@ -118,6 +118,48 @@ function hexRound(h) {
   return { q: rq, r: rr };
 }
 
+/**
+ * Dijkstra over hex neighbors with terrain costs and occupancy.
+ * ctx: { isBlocked(cell), costOf(cell) → >=1, maxCost } — goal cell is exempt
+ * from isBlocked (caller decides destination legality separately).
+ * Returns { cost, steps, path } or null.
+ */
+function hexPath(from, to, ctx) {
+  const { isBlocked = () => false, costOf = () => 1, maxCost = Infinity } = ctx || {};
+  if (hexEq(from, to)) return { cost: 0, steps: 0, path: [from] };
+  const goal = hexKey(to);
+  const best = new Map([[hexKey(from), 0]]);
+  const prev = new Map();
+  const visited = new Set();
+  const frontier = [{ cell: from, cost: 0 }];
+  while (frontier.length) {
+    frontier.sort((a, b) => a.cost - b.cost);
+    const cur = frontier.shift();
+    const ck = hexKey(cur.cell);
+    if (visited.has(ck)) continue;
+    visited.add(ck);
+    if (ck === goal) {
+      const path = [cur.cell];
+      let k = ck;
+      while (prev.has(k)) { const pc = prev.get(k); path.unshift(pc); k = hexKey(pc); }
+      return { cost: cur.cost, steps: path.length - 1, path };
+    }
+    for (const d of HEX_DIRECTIONS) {
+      const n = hexAdd(cur.cell, d);
+      const nk = hexKey(n);
+      if (visited.has(nk)) continue;
+      if (nk !== goal && isBlocked(n)) continue;
+      const nc = cur.cost + Math.max(1, Math.round(costOf(n)));
+      if (nc > maxCost) continue;
+      if (!best.has(nk) || nc < best.get(nk)) {
+        best.set(nk, nc); prev.set(nk, cur.cell);
+        frontier.push({ cell: n, cost: nc });
+      }
+    }
+  }
+  return null;
+}
+
 /** Movement policies by name; custom policies are plain functions (from,to,ctx)=>bool. */
 const MOVEMENTS = {
   step1: (from, to) => hexDistance(from, to) === 1,
@@ -129,8 +171,17 @@ function resolveMovement(spec) {
   if (typeof spec === 'function') return spec;
   const known = MOVEMENTS[spec];
   if (known) return known;
-  const m = /^range(\d+)$/.exec(spec || '');
+  let m = /^range(\d+)$/.exec(spec || '');
   if (m) { const n = Number(m[1]); return (from, to) => hexDistance(from, to) <= n && !hexEq(from, to); }
+  m = /^walk(\d+)$/.exec(spec || '');
+  if (m) {
+    const n = Number(m[1]);
+    return (from, to, ctx) => {
+      if (hexEq(from, to)) return false;
+      const r = hexPath(from, to, { ...(ctx || {}), maxCost: n });
+      return !!r && r.cost <= n;
+    };
+  }
   return MOVEMENTS.step1;
 }
 
@@ -1166,18 +1217,20 @@ const ART = {
 </svg>`,
 };
 
-function varsOf(themeId) {
-  const t = THEMES[themeId] || THEMES.minimal;
-  return Object.entries(t.style).map(([k, v]) => k + ':' + v).join(';');
+function varsOf(themeId, overrides) {
+  const base = Object.assign({}, (THEMES[themeId] || THEMES.minimal).style, overrides || {});
+  return Object.entries(base).map(([k, v]) => k + ':' + v).join(';');
 }
 
-/** Put the theme variables on the host element AND every svg inside it. */
-function applyTheme(host) {
+/** Put the theme variables on the host element AND every svg inside it.
+ *  overrides: partial var map (e.g. { "--primary": "#d64550" } for player colors). */
+function applyTheme(host, overrides) {
   const id = (host.getAttribute && host.getAttribute('theme')) || 'minimal';
-  const v = varsOf(id);
+  const style = Object.assign({}, (THEMES[id] || THEMES.minimal).style, overrides || {});
+  const v = varsOf(id, overrides);
   if (host.style) {
     for (const k in THEMES.minimal.style) host.style.removeProperty(k);
-    for (const [k, val] of Object.entries((THEMES[id] || THEMES.minimal).style)) host.style.setProperty(k, val);
+    for (const [k, val] of Object.entries(style)) host.style.setProperty(k, val);
   }
   for (const svg of host.querySelectorAll('svg')) svg.setAttribute('style', v);
 }
@@ -1215,7 +1268,7 @@ bg-board { display:inline-block; position:relative; touch-action:none; }
 bg-board > svg { display:block; width:100%; height:auto; }
 bg-board .cell { fill: var(--paper); stroke: var(--ink); stroke-opacity:.32; stroke-width:.5; }
 bg-board .cell.hazard { fill: var(--secondary); }
-bg-board .cell.legal { fill: var(--gold); fill-opacity:.35; cursor:pointer; }
+bg-board .cell.legal { fill: var(--gold); fill-opacity:.55; stroke-opacity:.75; cursor:pointer; }
 bg-board .cell.invalid { fill: var(--ink); fill-opacity:.10; }
 
 bg-pawn { position:absolute; width:44px; height:44px; z-index:3; cursor:grab;
@@ -1223,6 +1276,8 @@ bg-pawn { position:absolute; width:44px; height:44px; z-index:3; cursor:grab;
 bg-pawn > svg { width:100%; height:auto; display:block; filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
 bg-pawn.dragging { transition:none; cursor:grabbing; z-index:9; }
 bg-pawn.illegal-return { transition: left .25s cubic-bezier(0.5, -0.3, 0.6, 1.3), top .25s cubic-bezier(0.5, -0.3, 0.6, 1.3); }
+bg-pawn.locked { cursor:default; opacity:.92; }
+bg-pawn.locked > svg { filter:none; opacity:.7; }
 
 bg-deck { display:inline-flex; gap:12px; align-items:flex-start; }
 bg-deck .bgp-stack { position:relative; width:96px; height:134px; flex:none; }
@@ -1357,8 +1412,8 @@ class BgBoard extends HTMLElement {
         const x = m + R + 1.5 * R * q;
         const y = m + (s3 * R) / 2 + s3 * R * row + (q % 2 ? (s3 * R) / 2 : 0);
         const r = row - ((q - (q & 1)) >> 1); // odd-q offset → axial
-        this._cells.set(`${q},${r}`, { q, r, x, y });
         const hazard = (q * 5 + row * 3 + q * row) % 13 === 0;
+        this._cells.set(`${q},${r}`, { q, r, x, y, hazard });
         cells.push(`<polygon class="cell${hazard ? ' hazard' : ''}" data-q="${q}" data-r="${r}" points="${poly(x, y)}"/>`);
       }
     }
@@ -1400,6 +1455,10 @@ class BgBoard extends HTMLElement {
 
   has(cell) { return this._cells.has(`${cell.q},${cell.r}`); }
   ownerAt(cell) { return this._occ.get(`${cell.q},${cell.r}`); }
+  costOf(cell) {
+    const c = this._cells.get(`${cell.q},${cell.r}`);
+    return c && c.hazard ? 2 : 1;
+  }
   occupy(cell, pawn) { this._occ.set(`${cell.q},${cell.r}`, pawn); }
   release(cell) { this._occ.delete(`${cell.q},${cell.r}`); }
 
@@ -1425,37 +1484,45 @@ function registerBoard() {
 
 /* ── kit/pawn.js ── */
 /**
- * pawn.js — <bg-pawn movement="step1|range2|rangeN|any" color?>: draggable
- * piece bound to the enclosing <bg-board>. During a drag the board highlights
- * every legal target (movement policy × occupancy); illegal drops animate
- * back. Movement policies live in kit/hex.js and can be plain functions.
+ * pawn.js — <bg-pawn movement="step1|range2|rangeN|walkN|any" color="red|#3f87f6">
+ * draggable piece bound to the enclosing <bg-board>. During a drag the board
+ * highlights legal targets (policy evaluated with ctx = terrain cost × occupancy);
+ * illegal drops animate back. setMovement(fn) swaps the policy at runtime
+ * (race games: "walk exactly the rolled budget"); lock() freezes the piece.
  */
 
 
 
+const PALETTE = {
+  red: '#d64550', blue: '#3f87f6', green: '#34b364',
+  amber: '#e5a02c', violet: '#8f5ce8', teal: '#22b8a6',
+};
+
 class BgPawn extends HTMLElement {
-  static get observedAttributes() { return ['theme', 'movement']; }
+  static get observedAttributes() { return ['theme', 'movement', 'color']; }
 
   connectedCallback() {
     if (!this.innerHTML.trim()) this.innerHTML = ART['meeple'] || '';
-    applyTheme(this);
     this.classList.add('bgp-pawn');
     if (!this.cell) this.cell = { q: 0, r: 0 };
+    this.paint();
     this._bindDrag();
-    this._schedulePlace();
+    requestAnimationFrame(() => this.place());
   }
 
   attributeChangedCallback(name, oldV, newV) {
-    if (name === 'theme' && oldV !== null && oldV !== newV) applyTheme(this);
+    if (oldV === null || oldV === newV) return;
+    if (name === 'color' || name === 'theme') this.paint();
+  }
+
+  paint() {
+    const c = (this.getAttribute('color') || '').trim();
+    const hue = PALETTE[c.toLowerCase()] || (/^#[0-9a-fA-F]{3,8}$/.test(c) ? c : null);
+    applyTheme(this, hue ? { '--primary': hue } : null);
   }
 
   get movement() { return this.getAttribute('movement') || 'step1'; }
   get board() { return this.closest('bg-board'); }
-
-  _schedulePlace() {
-    // wait one frame so the board has measured its rendered size
-    requestAnimationFrame(() => this.place());
-  }
 
   place() {
     const b = this.board;
@@ -1475,11 +1542,34 @@ class BgPawn extends HTMLElement {
     this.place();
   }
 
+  dispose() {
+    const b = this.board;
+    if (b && this._key) b.release(this._key);
+    this.remove();
+  }
+
+  /** runtime policy swap (fn(from,to,ctx) => bool); null restores the attribute */
+  setMovement(fn) { this._mvFn = fn || null; }
+
+  lock() { this._locked = true; this.classList.add('locked'); }
+  unlock() { this._locked = false; this.classList.remove('locked'); }
+
+  _ctx() {
+    const b = this.board;
+    return {
+      pawn: this,
+      board: b,
+      costOf: (c) => (b.costOf ? b.costOf(c) : 1),
+      isBlocked: (c) => !!b.ownerAt(c),
+    };
+  }
+
   legalTargets() {
     const b = this.board;
     if (!b) return [];
-    const mv = resolveMovement(this.movement);
-    return b.cellList().filter((c) => !hexEq(c, this.cell) && mv(this.cell, c) && !b.ownerAt(c));
+    const mv = this._mvFn || resolveMovement(this.movement);
+    const ctx = this._ctx();
+    return b.cellList().filter((c) => !hexEq(c, this.cell) && mv(this.cell, c, ctx) && !b.ownerAt(c));
   }
 
   _bindDrag() {
@@ -1487,7 +1577,7 @@ class BgPawn extends HTMLElement {
     this._bound = true;
     this.addEventListener('pointerdown', (e) => {
       const b = this.board;
-      if (!b) return;
+      if (!b || this._locked) return;
       e.preventDefault();
       this.setPointerCapture(e.pointerId);
       this.classList.add('dragging');
@@ -1642,5 +1732,5 @@ if (typeof customElements !== 'undefined' && typeof window !== 'undefined') {
 }
 
 
-window.BGP = { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, MOVEMENTS, resolveMovement, ART, THEMES, varsOf, applyTheme, KIT_CSS, injectKitStyles, BgDie, BgBoard, BgPawn, BgDeck, registerDie, registerBoard, registerPawn, registerDeck, registerAll, setThemeAll, version };
+window.BGP = { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, varsOf, applyTheme, KIT_CSS, injectKitStyles, BgDie, BgBoard, BgPawn, BgDeck, registerDie, registerBoard, registerPawn, registerDeck, registerAll, setThemeAll, version };
 })();

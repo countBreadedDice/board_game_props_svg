@@ -50,14 +50,21 @@ Layer 1  presentation   everything above — themed SVG art (static, printable, 
 
 - **Dice randomness**: `die.roll({ game })` — the value is decided synchronously from the
   (seeded!) engine, the tumble animation is cosmetic → replays/AI/network can trust numbers.
-- **Pawn movement**: `movement="step1|range2|rangeN|any"` or a plain
-  `(from, to, ctx) => bool` policy; dragging highlights legal cells, illegal drops spring back.
-- **Board**: runtime hex grid in axial coords (odd-q offset), occupancy, `bg-move` events.
+- **Pawn movement**: `movement="step1|range2|rangeN|walkN|any"` or a plain
+  `(from, to, ctx) => bool` policy. `walkN` is **terrain-aware pathfinding** (Dijkstra over
+  hexes: hazards cost 2, enemy pawns block, budget = N). Dragging highlights legal cells,
+  illegal drops spring back; `pawn.setMovement(fn)` swaps policy at runtime;
+  `color="red|blue|green|amber|violet|teal|#hex"` tints the meeple via a variable override.
+- **Board**: runtime hex grid in axial coords (odd-q offset), occupancy tracking, terrain
+  costs (`costOf`), `bg-move` events.
 - **Deck**: seeded shuffle/draw over the card art, `bg-draw` / `bg-shuffle` events.
 
 Playground: **`dist/play/index.html`** — opens straight from disk. Dice table, draggable
 pawns, draw cards, type a seed and watch identical replay in the event log, switch all six
-themes live (the same variable-swap trick, applied to components instead of files).
+themes live (the same variable-swap trick, applied to components instead of files) — and a
+full mini-game proving every layer together: **Race to the Edge** (two colored pawns spend
+rolled movement points along hazard-costed paths; first to the right column wins; same seed
+replays the same race).
 
 ```
 npm test        # 15 unit tests for rng/hex/engine (node --test, zero deps)

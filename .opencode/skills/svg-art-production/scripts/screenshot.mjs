@@ -25,7 +25,7 @@ const [w, h] = String(flag('window', '1280,800')).split(',');
 const scale = flag('scale', '1');
 const timeout = Number(flag('timeout', '45000'));
 const virtualTime = flag('virtual-time', null); // ms of virtual clock to fast-forward — captures animation frames at deterministic phases
-const transparent = argv.includes('--transparent') || target.endsWith('.svg');
+const transparent = argv.includes('--transparent') || target.split(/[?#]/)[0].endsWith('.svg');
 
 const env = process.env;
 const candidatesByPlatform = {
@@ -60,9 +60,11 @@ if (!bin) {
   process.exit(1);
 }
 
+const base = target.replace(/[?#].*$/, '');
+const query = target.slice(base.length);
 const url = /^[a-z]+:\/\//i.test(target)
   ? target
-  : 'file:///' + resolve(target).replace(/\\/g, '/').replace(/^([A-Za-z]:)/, '$1').replace(/^\/*([A-Za-z]:)/, '$1');
+  : 'file:///' + resolve(base).replace(/\\/g, '/') + query;
 
 const args = [
   '--headless',

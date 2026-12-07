@@ -24,7 +24,7 @@ const BUNDLE_ORDER = [
 const PUBLIC_NAMES = [
   'Game', 'makeRng', 'randInt', 'shuffle', 'sfc32', 'hashSeed',
   'HEX_DIRECTIONS', 'hexKey', 'hexEq', 'hexAdd', 'hexDistance', 'hexNeighbor', 'hexNeighbors',
-  'hexRange', 'hexToPixel', 'pixelToHex', 'hexRound', 'MOVEMENTS', 'resolveMovement',
+  'hexRange', 'hexToPixel', 'pixelToHex', 'hexRound', 'hexPath', 'MOVEMENTS', 'resolveMovement',
   'ART', 'THEMES', 'varsOf', 'applyTheme',
   'KIT_CSS', 'injectKitStyles',
   'BgDie', 'BgBoard', 'BgPawn', 'BgDeck',
@@ -64,18 +64,20 @@ export const ART = {
 ${Object.entries(art).map(([k, v]) => `  ${JSON.stringify(k)}: \`${v.replace(/`/g, '\\`').replace(/\$\{/g, '\\${')}\`,`).join('\n')}
 };
 
-export function varsOf(themeId) {
-  const t = THEMES[themeId] || THEMES.minimal;
-  return Object.entries(t.style).map(([k, v]) => k + ':' + v).join(';');
+export function varsOf(themeId, overrides) {
+  const base = Object.assign({}, (THEMES[themeId] || THEMES.minimal).style, overrides || {});
+  return Object.entries(base).map(([k, v]) => k + ':' + v).join(';');
 }
 
-/** Put the theme variables on the host element AND every svg inside it. */
-export function applyTheme(host) {
+/** Put the theme variables on the host element AND every svg inside it.
+ *  overrides: partial var map (e.g. { "--primary": "#d64550" } for player colors). */
+export function applyTheme(host, overrides) {
   const id = (host.getAttribute && host.getAttribute('theme')) || 'minimal';
-  const v = varsOf(id);
+  const style = Object.assign({}, (THEMES[id] || THEMES.minimal).style, overrides || {});
+  const v = varsOf(id, overrides);
   if (host.style) {
     for (const k in THEMES.minimal.style) host.style.removeProperty(k);
-    for (const [k, val] of Object.entries((THEMES[id] || THEMES.minimal).style)) host.style.setProperty(k, val);
+    for (const [k, val] of Object.entries(style)) host.style.setProperty(k, val);
   }
   for (const svg of host.querySelectorAll('svg')) svg.setAttribute('style', v);
 }

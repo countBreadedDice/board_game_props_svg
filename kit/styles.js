@@ -29,7 +29,7 @@ bg-board { display:inline-block; position:relative; touch-action:none; }
 bg-board > svg { display:block; width:100%; height:auto; }
 bg-board .cell { fill: var(--paper); stroke: var(--ink); stroke-opacity:.32; stroke-width:.5; }
 bg-board .cell.hazard { fill: var(--secondary); }
-bg-board .cell.legal { fill: var(--gold); fill-opacity:.35; cursor:pointer; }
+bg-board .cell.legal { fill: var(--gold); fill-opacity:.55; stroke-opacity:.75; cursor:pointer; }
 bg-board .cell.invalid { fill: var(--ink); fill-opacity:.10; }
 
 bg-pawn { position:absolute; width:44px; height:44px; z-index:3; cursor:grab;
@@ -37,6 +37,8 @@ bg-pawn { position:absolute; width:44px; height:44px; z-index:3; cursor:grab;
 bg-pawn > svg { width:100%; height:auto; display:block; filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
 bg-pawn.dragging { transition:none; cursor:grabbing; z-index:9; }
 bg-pawn.illegal-return { transition: left .25s cubic-bezier(0.5, -0.3, 0.6, 1.3), top .25s cubic-bezier(0.5, -0.3, 0.6, 1.3); }
+bg-pawn.locked { cursor:default; opacity:.92; }
+bg-pawn.locked > svg { filter:none; opacity:.7; }
 
 bg-deck { display:inline-flex; gap:12px; align-items:flex-start; }
 bg-deck .bgp-stack { position:relative; width:96px; height:134px; flex:none; }

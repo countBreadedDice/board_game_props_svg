@@ -45,8 +45,8 @@ export class BgBoard extends HTMLElement {
         const x = m + R + 1.5 * R * q;
         const y = m + (s3 * R) / 2 + s3 * R * row + (q % 2 ? (s3 * R) / 2 : 0);
         const r = row - ((q - (q & 1)) >> 1); // odd-q offset → axial
-        this._cells.set(`${q},${r}`, { q, r, x, y });
         const hazard = (q * 5 + row * 3 + q * row) % 13 === 0;
+        this._cells.set(`${q},${r}`, { q, r, x, y, hazard });
         cells.push(`<polygon class="cell${hazard ? ' hazard' : ''}" data-q="${q}" data-r="${r}" points="${poly(x, y)}"/>`);
       }
     }
@@ -88,6 +88,10 @@ export class BgBoard extends HTMLElement {
 
   has(cell) { return this._cells.has(`${cell.q},${cell.r}`); }
   ownerAt(cell) { return this._occ.get(`${cell.q},${cell.r}`); }
+  costOf(cell) {
+    const c = this._cells.get(`${cell.q},${cell.r}`);
+    return c && c.hazard ? 2 : 1;
+  }
   occupy(cell, pawn) { this._occ.set(`${cell.q},${cell.r}`, pawn); }
   release(cell) { this._occ.delete(`${cell.q},${cell.r}`); }
 

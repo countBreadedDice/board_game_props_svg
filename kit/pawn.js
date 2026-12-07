@@ -1,35 +1,43 @@
 /**
- * pawn.js — <bg-pawn movement="step1|range2|rangeN|any" color?>: draggable
- * piece bound to the enclosing <bg-board>. During a drag the board highlights
- * every legal target (movement policy × occupancy); illegal drops animate
- * back. Movement policies live in kit/hex.js and can be plain functions.
+ * pawn.js — <bg-pawn movement="step1|range2|rangeN|walkN|any" color="red|#3f87f6">
+ * draggable piece bound to the enclosing <bg-board>. During a drag the board
+ * highlights legal targets (policy evaluated with ctx = terrain cost × occupancy);
+ * illegal drops animate back. setMovement(fn) swaps the policy at runtime
+ * (race games: "walk exactly the rolled budget"); lock() freezes the piece.
  */
 import { ART, applyTheme } from './art.js';
 import { resolveMovement, hexEq } from './hex.js';
 
+const PALETTE = {
+  red: '#d64550', blue: '#3f87f6', green: '#34b364',
+  amber: '#e5a02c', violet: '#8f5ce8', teal: '#22b8a6',
+};
+
 export class BgPawn extends HTMLElement {
-  static get observedAttributes() { return ['theme', 'movement']; }
+  static get observedAttributes() { return ['theme', 'movement', 'color']; }
 
   connectedCallback() {
     if (!this.innerHTML.trim()) this.innerHTML = ART['meeple'] || '';
-    applyTheme(this);
     this.classList.add('bgp-pawn');
     if (!this.cell) this.cell = { q: 0, r: 0 };
+    this.paint();
     this._bindDrag();
-    this._schedulePlace();
+    requestAnimationFrame(() => this.place());
   }
 
   attributeChangedCallback(name, oldV, newV) {
-    if (name === 'theme' && oldV !== null && oldV !== newV) applyTheme(this);
+    if (oldV === null || oldV === newV) return;
+    if (name === 'color' || name === 'theme') this.paint();
+  }
+
+  paint() {
+    const c = (this.getAttribute('color') || '').trim();
+    const hue = PALETTE[c.toLowerCase()] || (/^#[0-9a-fA-F]{3,8}$/.test(c) ? c : null);
+    applyTheme(this, hue ? { '--primary': hue } : null);
   }
 
   get movement() { return this.getAttribute('movement') || 'step1'; }
   get board() { return this.closest('bg-board'); }
-
-  _schedulePlace() {
-    // wait one frame so the board has measured its rendered size
-    requestAnimationFrame(() => this.place());
-  }
 
   place() {
     const b = this.board;
@@ -49,11 +57,34 @@ export class BgPawn extends HTMLElement {
     this.place();
   }
 
+  dispose() {
+    const b = this.board;
+    if (b && this._key) b.release(this._key);
+    this.remove();
+  }
+
+  /** runtime policy swap (fn(from,to,ctx) => bool); null restores the attribute */
+  setMovement(fn) { this._mvFn = fn || null; }
+
+  lock() { this._locked = true; this.classList.add('locked'); }
+  unlock() { this._locked = false; this.classList.remove('locked'); }
+
+  _ctx() {
+    const b = this.board;
+    return {
+      pawn: this,
+      board: b,
+      costOf: (c) => (b.costOf ? b.costOf(c) : 1),
+      isBlocked: (c) => !!b.ownerAt(c),
+    };
+  }
+
   legalTargets() {
     const b = this.board;
     if (!b) return [];
-    const mv = resolveMovement(this.movement);
-    return b.cellList().filter((c) => !hexEq(c, this.cell) && mv(this.cell, c) && !b.ownerAt(c));
+    const mv = this._mvFn || resolveMovement(this.movement);
+    const ctx = this._ctx();
+    return b.cellList().filter((c) => !hexEq(c, this.cell) && mv(this.cell, c, ctx) && !b.ownerAt(c));
   }
 
   _bindDrag() {
@@ -61,7 +92,7 @@ export class BgPawn extends HTMLElement {
     this._bound = true;
     this.addEventListener('pointerdown', (e) => {
       const b = this.board;
-      if (!b) return;
+      if (!b || this._locked) return;
       e.preventDefault();
       this.setPointerCapture(e.pointerId);
       this.classList.add('dragging');

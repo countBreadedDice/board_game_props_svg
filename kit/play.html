@@ -64,6 +64,18 @@
   </section>
 
   <section>
+    <h2>Race to the edge</h2>
+    <p class="sub">Full kit integration: click the d6 to spend a turn, path-walk exactly that cost (hazard cells cost 2, pawns block the way), first pawn to the right edge wins. Same seed replays the same rolls.</p>
+    <div class="row">
+      <bg-die id="racedie" faces="6" style="width:74px; cursor:pointer"></bg-die>
+      <span class="pill" id="racestatus">…</span>
+      <span class="pill" id="racewin" hidden></span>
+      <button id="racenew">Restart race</button>
+    </div>
+    <div style="margin-top:12px"><bg-board id="race" cols="9" rows="5" radius="28"></bg-board></div>
+  </section>
+
+  <section>
     <h2>Event log <span class="pill" id="logcount"></span></h2>
     <div class="log" id="log"></div>
     <p class="sub" style="margin-top:10px">bg-roll · bg-move · bg-move-rejected · bg-draw · bg-shuffle — plain DOM events; the engine keeps the authoritative, replayable record.</p>
@@ -127,6 +139,7 @@
       if (e.type === 'rejected') return 'rejected  drop \u26d4';
       if (e.type === 'draw') return 'draw    ' + e.card.prop + ' #' + e.card.id + '  (' + e.player + ')';
       if (e.type === 'shuffle') return 'shuffle  (' + e.size + ' cards)';
+      if (e.type === 'win') return '★ WIN   ' + e.player + ' (turn ' + e.in + ')';
       if (e.type === 'end') return '\u2014\u2014 end turn \u2014 ' + e.player;
       if (e.type === 'note') return 'note    ' + e.t;
       if (e.type === 'init') return 'init    ' + (e.seed || 'random');
@@ -174,12 +187,89 @@
   themeSel.value = 'minimal';
   themeSel.addEventListener('change', function () { BGP.setThemeAll(themeSel.value); });
 
-  document.getElementById('newgame').addEventListener('click', newGame);
+  document.getElementById('newgame').addEventListener('click', function () { newGame(); });
   document.getElementById('rollall').addEventListener('click', function () {
     diceWrap.querySelectorAll('bg-die').forEach(function (d) { rollOne(d); });
     render();
   });
   newGame();
+
+  // ── race to the edge — engine + board terrain + pathfinding + player colors ──
+  var raceBoard = document.getElementById('race');
+  var racedie = document.getElementById('racedie');
+  var raceStatus = document.getElementById('racestatus');
+  var raceWin = document.getElementById('racewin');
+  var race = { over: true, pawns: {} };
+
+  function walkPolicy(budget) {
+    return function (from, to, ctx) {
+      if (from.q === to.q && from.r === to.r) return false;
+      var r = BGP.hexPath(from, to, { maxCost: budget, costOf: ctx.costOf, isBlocked: ctx.isBlocked });
+      return !!r && r.cost <= budget;
+    };
+  }
+
+  function raceSpawn() {
+    race.over = false;
+    raceWin.hidden = true;
+    var mk = function (label, cell) {
+      var p = document.createElement('bg-pawn');
+      p.setAttribute('movement', 'step1');
+      p.setAttribute('color', label);
+      raceBoard.appendChild(p);
+      requestAnimationFrame(function () { p.setCell(cell.q, cell.r); });
+      return p;
+    };
+    race.pawns = { Red: mk('Red', { q: 0, r: 0 }), Blue: mk('Blue', { q: 0, r: 2 }) };
+    raceStatus.textContent = game.currentPlayer + "'s turn — click the d6";
+  }
+
+  function raceResetAll() {
+    for (var k in race.pawns) { if (race.pawns[k] && race.pawns[k].dispose) race.pawns[k].dispose(); }
+    raceBoard.render();
+    raceSpawn();
+  }
+  var _origNew = newGame;
+  newGame = function () { _origNew(); if (raceBoard) raceResetAll(); };
+
+  function raceTurn() {
+    if (race.over || !game) return;
+    var v = game.roll(6);
+    racedie.roll({ value: v });
+    var p = race.pawns[game.currentPlayer];
+    if (!p) { render(); return; }
+    p.setMovement(walkPolicy(v));
+    requestAnimationFrame(function () { raceBoard.highlight(p.legalTargets(), 'legal'); });
+    raceStatus.textContent = game.currentPlayer + ' rolled ' + v + ' — drag your pawn (hazards cost 2)';
+    render();
+  }
+
+  racedie.addEventListener('click', raceTurn);
+
+  document.addEventListener('bg-move', function (e) {
+    if (race.over || !e.target.closest || !e.target.closest('#race')) return;
+    var to = e.detail.to;
+    var isRed = e.target === race.pawns.Red;
+    if (to.q === raceBoard.cfg.cols - 1) {
+      race.over = true;
+      game.push('win', { player: isRed ? 'Red' : 'Blue', in: game.state.turn + 1 });
+      race.pawns.Red.lock(); race.pawns.Blue.lock();
+      raceWin.textContent = (isRed ? 'Red' : 'Blue') + ' reached the edge — wins!';
+      raceWin.hidden = false;
+      raceStatus.textContent = 'race over — restart or new game';
+      render();
+      return;
+    }
+    e.target.setMovement(null);
+    raceBoard.clearHighlights();
+    game.endTurn();
+    raceStatus.textContent = game.currentPlayer + "'s turn — click the d6";
+    render();
+  });
+
+  document.getElementById('racenew').addEventListener('click', function () { raceResetAll(); });
+  raceResetAll();
+  if (location.search.indexOf('auto') >= 0) setTimeout(raceTurn, 800);
 })();
 </script>
 </body>
