@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="event--jumbo--minimal bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 122">
+  <g class="bgp-scale" transform="scale(1.39683 1.38636)">
+    <style>
+      .event--jumbo--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .event--jumbo--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .event--jumbo--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .event--jumbo--minimal .body { font-size: 3.6px; }
+    .event--jumbo--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .event--jumbo--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .event--jumbo--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .event--jumbo--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .event--jumbo--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .event--jumbo--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .event--jumbo--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .event--jumbo--minimal .medallion { fill: var(--secondary); stroke: var(--gold); stroke-width: .8; }
+    .event--jumbo--minimal .icon { fill: var(--primary); }
+    </style>
+    <defs>
+      <symbol id="icon-hourglass--event--jumbo--minimal" viewBox="0 0 24 24">
+        <path fill="var(--icon, var(--primary))" stroke="var(--gold)" stroke-width=".8" d="M6 2h12v4l-5 6 5 6v4H6v-4l5-6-5-6Z"/>
+      </symbol>
+    </defs>
+    <g id="card-face--event--jumbo--minimal">
+      <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+      <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+    </g>
+    <g id="title-band--event--jumbo--minimal">
+      <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+      <text x="31.5" y="10.2" class="title">CARAVAN ARRIVES</text>
+    </g>
+    <g id="icon-slot--event--jumbo--minimal" data-slot="icon">
+      <circle cx="31.5" cy="28.5" r="12" class="medallion"/>
+      <use width="14" height="14" x="24.5" y="21.5" href="#icon-hourglass--event--jumbo--minimal"/>
+    </g>
+    <g id="type-strip--event--jumbo--minimal">
+      <rect width="23" height="5.4" x="20" y="42.5" class="strip" rx="2.7"/>
+      <text x="31.5" y="46.1" class="type-label">EVENT</text>
+    </g>
+    <g id="text-box--event--jumbo--minimal">
+      <rect width="53" height="27.5" x="5" y="50" class="panel" rx="1.4"/>
+      <text x="7.5" y="55.4" class="body">All players gain 1 trade good.</text>
+      <text x="7.5" y="60.2" class="body">Then, the active player draws</text>
+      <text x="7.5" y="65" class="body">and discards one card.</text>
+      <text x="7.5" y="73" class="flavor">&quot;Dust, spices, and rumors.&quot;</text>
+    </g>
+    <text id="footer--event--jumbo--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 061</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d4-iso--kids bgg-die bgg-die--d4-iso" data-category="dice" data-size="25mm" data-title="d4 (Isometric)" data-type="d4-iso" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <style>
+    .d4-iso--kids .f-left { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--kids .f-right { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--kids .f-front { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--kids .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--ink); text-anchor: middle; }
+    .d4-iso--kids .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--on-primary); text-anchor: middle; }
+    .d4-iso--kids .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse id="shadow--d4-iso--kids" cx="25" cy="43" class="shadow" rx="16" ry="2.6"/>
+  <g id="faces--d4-iso--kids">
+    <path d="M25 7 7 38l18-6Z" class="f-left"/>
+    <path d="m25 7 18 31-18-6Z" class="f-right"/>
+    <path d="M7 38h36l-18-6Z" class="f-front"/>
+    <text x="25" y="37.6" class="num-light">4</text>
+    <text x="18" y="27" class="num-dark">4</text>
+    <text x="32" y="27" class="num-dark">4</text>
+  </g>
+</svg>

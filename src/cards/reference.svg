@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · reference card — dense two-section cheat sheet (player aid) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
+     class="bgg-card bgg-card--reference" data-category="cards" data-type="reference"
+     data-title="Reference Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .sec { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: .55px; fill: var(--on-primary); text-anchor: middle; }
+    .row { font-size: 3.1px; }
+    .row-hd { font-size: 3.1px; font-weight: 700; }
+    .val { font-size: 3.1px; text-anchor: end; }
+    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .sechead { fill: var(--primary-2); }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .zebra { fill: var(--secondary); opacity: .35; }
+    .rule { stroke: var(--ink-soft); stroke-width: .25; stroke-dasharray: 1 .6; }
+  </style>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="61" height="86" rx="3"/>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="4" width="54" height="9.5" rx="1.8"/>
+    <text class="title" x="31.5" y="10.2">TURN PHASES</text>
+  </g>
+
+  <g id="section-1">
+    <rect class="sechead" x="5" y="16.5" width="53" height="5" rx="1.2"/>
+    <text class="sec" x="31.5" y="20">DRAW · TRADE · BUILD</text>
+    <rect class="panel" x="5" y="22.6" width="53" height="24" rx="1.2"/>
+    <rect class="zebra" x="5.6" y="27" width="51.8" height="4.4"/>
+    <rect class="zebra" x="5.6" y="36.2" width="51.8" height="4.4"/>
+    <text class="row-hd" x="7.5" y="25.8">1. Draw</text>
+    <text class="row" x="20" y="25.8">hand to 5; reveal event</text>
+    <text class="row-hd" x="7.5" y="30.4">2. Trade</text>
+    <text class="row" x="20" y="30.4">1 good per hall built</text>
+    <text class="row-hd" x="7.5" y="35">3. Build</text>
+    <text class="row" x="20" y="35">pay costs left to right</text>
+    <text class="row-hd" x="7.5" y="39.6">4. Workers</text>
+    <text class="row" x="20" y="39.6">place or advance one</text>
+    <text class="row-hd" x="7.5" y="44.2">5. Upkeep</text>
+    <text class="row" x="20" y="44.2">discard above limit 7</text>
+  </g>
+
+  <g id="section-2">
+    <rect class="sechead" x="5" y="49" width="53" height="5" rx="1.2"/>
+    <text class="sec" x="31.5" y="52.5">COST SHORTHAND</text>
+    <rect class="panel" x="5" y="55.1" width="53" height="19.5" rx="1.2"/>
+    <text class="row-hd" x="7.5" y="59.3">W wood</text>      <text class="val" x="56" y="59.3">brown cube</text>
+    <text class="row-hd" x="7.5" y="63.7">S stone</text>    <text class="val" x="56" y="63.7">grey cube</text>
+    <text class="row-hd" x="7.5" y="68.1">G gold</text>     <text class="val" x="56" y="68.1">coin token</text>
+    <line class="rule" x1="6" y1="70.8" x2="57" y2="70.8"/>
+    <text class="row" x="7.5" y="73.6">X = any good   /2 = twice</text>
+  </g>
+
+  <g id="footer">
+    <text class="footer" x="31.5" y="79.4">KEEP FACE-UP · ALL PLAYERS</text>
+  </g>
+</svg>

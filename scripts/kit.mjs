@@ -51,6 +51,8 @@ export function generateKit() {
   for (const a of manifest) {
     if (a.theme.id !== 'minimal' || a.category === 'print') continue
     if (/[{}$`]/.test(a.type)) continue
+    const isBase = a.id === `${a.type}--minimal`
+    if (art[a.type] && !isBase) continue // prefer the base-size art for a type
     art[a.type] = cleanSvg(readFileSync(join(DIST, a.file), 'utf8'))
   }
   const themeMap = Object.fromEntries(themes.map((t) => [t.id, { name: t.name, style: t.style }]))

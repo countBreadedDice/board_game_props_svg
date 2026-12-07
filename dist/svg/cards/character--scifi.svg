@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--scifi bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--scifi bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
   <style>
     .character--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .character--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
@@ -17,7 +17,7 @@
     .character--scifi .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
     .character--scifi .art { fill: url(#art-bg--character--scifi); stroke: var(--ink); stroke-width: .55; }
     .character--scifi .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .character--scifi .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .character--scifi.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--character--scifi" x1="0" x2="0" y1="0" y2="1">

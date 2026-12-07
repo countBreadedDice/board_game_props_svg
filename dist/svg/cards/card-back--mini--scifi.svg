@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="card-back--mini--scifi bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="mini" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 44 67">
+  <g class="bgp-scale" transform="scale(.69841 .76136)">
+    <style>
+      .card-back--mini--scifi .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .card-back--mini--scifi .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .card-back--mini--scifi .field { fill: url(#lattice--card-back--mini--scifi); stroke: var(--gold); stroke-width: .6; }
+    .card-back--mini--scifi .medallion { fill: var(--primary); stroke: var(--gold); stroke-width: 1; }
+    .card-back--mini--scifi .ring { fill: none; stroke: var(--on-primary); stroke-width: .5; stroke-dasharray: 1.6 1.1; opacity: .85; }
+    .card-back--mini--scifi .star { fill: var(--gold); stroke: var(--on-primary); stroke-width: .4; }
+    .card-back--mini--scifi .corner { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .card-back--mini--scifi .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .card-back--mini--scifi.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    </style>
+    <defs>
+      <pattern id="lattice--card-back--mini--scifi" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <path fill="var(--paper)" d="M0 0h7v7H0z"/>
+        <path fill="none" stroke="var(--primary-2)" stroke-width=".55" d="m3.5.8 2.7 2.7-2.7 2.7L.8 3.5Z"/>
+        <circle cx="3.5" cy="3.5" r=".7" fill="var(--gold)" opacity=".65"/>
+      </pattern>
+    </defs>
+    <g id="card-face--card-back--mini--scifi">
+      <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+      <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+    </g>
+    <rect id="field--card-back--mini--scifi" width="50" height="75" x="6.5" y="6.5" class="field" rx="1.8"/>
+    <g id="corner-ornaments--card-back--mini--scifi">
+      <path d="M10 7.454 12.546 10 10 12.546 7.454 10z" class="corner"/>
+      <path d="M53 7.454 55.546 10 53 12.546 50.454 10z" class="corner"/>
+      <path d="M10 75.454 12.546 78 10 80.546 7.454 78z" class="corner"/>
+      <path d="M53 75.454 55.546 78 53 80.546 50.454 78z" class="corner"/>
+    </g>
+    <g id="medallion--card-back--mini--scifi">
+      <circle cx="31.5" cy="44" r="14.5" class="medallion"/>
+      <circle cx="31.5" cy="44" r="11" class="ring"/>
+      <path d="m31.5 35 7 9-7 9-7-9Z" class="star"/>
+      <circle cx="31.5" cy="44" r="1.7" fill="var(--on-primary)"/>
+    </g>
+  </g>
+</svg>

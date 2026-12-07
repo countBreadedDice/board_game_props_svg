@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="monster--bridge--kids bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 57 80">
+  <g class="bgp-scale" transform="scale(.90476 .90909)">
+    <style>
+      .monster--bridge--kids text { font-family: var(--font-body); fill: var(--ink); }
+    .monster--bridge--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .monster--bridge--kids .body { font-size: 3.6px; }
+    .monster--bridge--kids .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .monster--bridge--kids .stat-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--bridge--kids .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .monster--bridge--kids .danger-lbl { font-size: 2.2px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--bridge--kids .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--bridge--kids .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .monster--bridge--kids .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .monster--bridge--kids .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .monster--bridge--kids .arena { fill: var(--secondary); stroke: var(--gold); stroke-width: .55; }
+    .monster--bridge--kids .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .monster--bridge--kids .stat-tab { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .monster--bridge--kids .dot-on { fill: var(--gold); stroke: var(--ink); stroke-width: .3; }
+    .monster--bridge--kids .dot-off { fill: none; stroke: var(--ink-soft); stroke-width: .4; stroke-dasharray: .8 .5; }
+    </style>
+    <defs>
+      <symbol id="icon-skull--monster--bridge--kids" viewBox="0 0 24 24">
+        <path fill="var(--primary)" d="M12 2c-5 0-8 3.4-8 8 0 2.6 1.2 4.4 3 5.6V19a1 1 0 0 0 1 1h2v-2.5h2V20h2a1 1 0 0 0 1-1v-3.4c1.8-1.2 3-3 3-5.6 0-4.6-3-8-8-8Z"/>
+        <circle cx="9" cy="10.5" r="1.8" fill="var(--secondary)"/>
+        <circle cx="15" cy="10.5" r="1.8" fill="var(--secondary)"/>
+      </symbol>
+    </defs>
+    <g id="card-face--monster--bridge--kids">
+      <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+      <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+    </g>
+    <g id="title-band--monster--bridge--kids">
+      <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+      <text x="31.5" y="10.2" class="title">CRYPT HOLLOWER</text>
+    </g>
+    <g id="icon-slot--monster--bridge--kids" data-slot="icon">
+      <rect width="53" height="26" x="5" y="16.5" class="arena" rx="1.4"/>
+      <use width="15" height="15" x="24" y="19.5" href="#icon-skull--monster--bridge--kids"/>
+      <g id="danger--monster--bridge--kids">
+        <text x="31.5" y="39.6" class="danger-lbl">DANGER</text>
+        <circle cx="25" cy="41" r="1.2" class="dot-on"/>
+        <circle cx="28.5" cy="41" r="1.2" class="dot-on"/>
+        <circle cx="32" cy="41" r="1.2" class="dot-on"/>
+        <circle cx="35.5" cy="41" r="1.2" class="dot-on"/>
+        <circle cx="39" cy="41" r="1.2" class="dot-off"/>
+      </g>
+    </g>
+    <g id="stats--monster--bridge--kids">
+      <g class="stat">
+        <rect width="20" height="9" x="8" y="44" class="stat-tab" rx="1.2"/>
+        <text x="18" y="47.6" class="stat-lbl">ATTACK</text>
+        <text x="18" y="51.9" class="stat-val">7</text>
+      </g>
+      <g class="stat">
+        <rect width="20" height="9" x="35" y="44" class="stat-tab" rx="1.2"/>
+        <text x="45" y="47.6" class="stat-lbl">HEALTH</text>
+        <text x="45" y="51.9" class="stat-val">12</text>
+      </g>
+    </g>
+    <g id="text-box--monster--bridge--kids">
+      <rect width="53" height="22" x="5" y="55.5" class="panel" rx="1.4"/>
+      <text x="7.5" y="60.6" class="body">Ambush: when revealed, steal</text>
+      <text x="7.5" y="65.2" class="body">2 goods from the richest trader.</text>
+      <text x="7.5" y="73.8" class="flavor">&quot;It digs where the coin sleeps.&quot;</text>
+    </g>
+    <text id="footer--monster--bridge--kids" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 074</text>
+  </g>
+</svg>

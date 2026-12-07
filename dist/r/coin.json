@@ -1,0 +1,14 @@
+{
+  "name": "coin",
+  "type": "registry:component",
+  "title": "Gold Coin",
+  "description": "Board-game prop “Gold Coin” (tokens, 20 x 20 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+  "homepage": "https://countBreadedDice.github.io/board_game_props_svg",
+  "files": [
+    {
+      "type": "registry:file",
+      "path": "components/bgp/coin.jsx",
+      "content": "// Board Game Props · Gold Coin\n// 1 user unit = 1 mm · themed via CSS custom properties. Override per instance:\n//   <BgpCoin themeVars={{ \"--gold\": \"#ff0000\" }} className=\"size-10\" />\nconst THEME = {\n  \"--paper\": \"#fbfaf7\",\n  \"--primary\": \"#1f2430\",\n  \"--primary-2\": \"#39415a\",\n  \"--secondary\": \"#dde7f2\",\n  \"--ink\": \"#20242c\",\n  \"--ink-soft\": \"#6b7280\",\n  \"--on-primary\": \"#f7f8fa\",\n  \"--gold\": \"#8a8f9c\",\n  \"--font-display\": \"'Trebuchet MS', 'Segoe UI', sans-serif\",\n  \"--font-body\": \"'Segoe UI', Arial, sans-serif\",\n}\n\nexport function BgpCoin({ themeVars = {}, ...props }) {\n  return (\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20mm\" height=\"20mm\" className={\"coin--minimal bgg-token bgg-token--coin \" + (props.className ?? '')} data-category=\"tokens\" data-debug=\"off\" data-size=\"20mm\" data-title=\"Gold Coin\" data-type=\"coin\" viewBox=\"0 0 50 50\" {...props} style={{ ...THEME, ...themeVars }}>\r\n      <style>{`\r\n        .coin--minimal .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }\n        .coin--minimal .inner { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 1.1 .8; opacity: .55; }\n        .coin--minimal .mark { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; opacity: .8; }\n        .coin--minimal .shadow { fill: var(--ink); opacity: .12; }\r\n      `}</style>\r\n      <g id=\"coin--coin--minimal\">\r\n        <ellipse cx=\"25\" cy=\"47.5\" className=\"shadow\" rx=\"19\" ry=\"2.3\"/>\r\n        <circle cx=\"25\" cy=\"25\" r=\"23\" className=\"rim\"/>\r\n        <circle cx=\"25\" cy=\"25\" r=\"17.5\" className=\"inner\"/>\r\n        <text x=\"25\" y=\"31\" className=\"mark\">G</text>\r\n      </g>\r\n    </svg>\r\n    \n  )\n}\n"
+    }
+  ]
+}

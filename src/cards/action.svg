@@ -7,7 +7,7 @@
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
      class="bgg-card bgg-card--action" data-category="cards" data-type="action"
-     data-title="Action Card" data-size="poker" data-debug="off" style="{{THEME_VARS}}">
+     data-title="Action Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
     .title   { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }

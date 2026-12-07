@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="wizard--dark-fantasy bgg-pawn bgg-pawn--wizard" data-category="pawns" data-debug="off" data-size="20mm" data-title="Wizard Pawn" data-type="wizard" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 100 100">
+  <style>
+    .wizard--dark-fantasy .body { fill: var(--primary); }
+    .wizard--dark-fantasy .hat { fill: var(--primary-2); }
+    .wizard--dark-fantasy .accent { fill: var(--gold); }
+    .wizard--dark-fantasy .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse cx="50" cy="94" class="shade" rx="26" ry="4"/>
+  <g id="wizard--wizard--dark-fantasy">
+    <g class="body">
+      <path id="hat--wizard--dark-fantasy" d="M50 4c8 16 12 26 14 36H36c2-10 6-20 14-36" class="hat"/>
+      <path id="brim--wizard--dark-fantasy" d="M30 40q20-6 40 0-4 6-20 6t-20-6"/>
+      <circle id="head--wizard--dark-fantasy" cx="50" cy="52" r="10"/>
+      <path id="robe--wizard--dark-fantasy" d="M40 60h20l7 24q1.5 6-5 6H38q-6.5 0-5-6Z"/>
+    </g>
+    <g id="staff--wizard--dark-fantasy">
+      <rect width="4" height="48" x="73" y="42" class="hat" rx="2"/>
+      <circle cx="75" cy="38" r="6" class="accent"/>
+    </g>
+    <path d="M44 70h12l2 8H42Z" class="accent" opacity=".9"/>
+  </g>
+</svg>

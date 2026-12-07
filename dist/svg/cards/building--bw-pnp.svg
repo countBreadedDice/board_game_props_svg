@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="building--bw-pnp bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .building--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
+    .building--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .building--bw-pnp .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .building--bw-pnp .body { font-size: 3.6px; }
+    .building--bw-pnp .income { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; fill: var(--on-primary); text-anchor: middle; }
+    .building--bw-pnp .cap { font-size: 2.4px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: end; }
+    .building--bw-pnp .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .building--bw-pnp .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .building--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .building--bw-pnp .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .building--bw-pnp .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .building--bw-pnp .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .building--bw-pnp .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .building--bw-pnp .art { fill: url(#art-bg--building--bw-pnp); stroke: var(--ink); stroke-width: .55; }
+    .building--bw-pnp .pip { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .building--bw-pnp .pip-off { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--building--bw-pnp" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="icon-hall--building--bw-pnp" viewBox="0 0 24 24">
+      <path fill="var(--primary)" d="m12 2 9 6H3Z"/>
+      <path fill="var(--primary-2)" d="M5 9h14v10H5Z"/>
+      <path fill="var(--secondary)" d="M10 12h4v7h-4Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--building--bw-pnp">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--building--bw-pnp">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">MERCHANT HALL</text>
+  </g>
+  <g id="art-slot--building--bw-pnp" data-slot="art">
+    <rect width="53" height="24" x="5" y="16.5" class="art" rx="1.4"/>
+    <use width="19" height="19" x="22" y="19" href="#icon-hall--building--bw-pnp"/>
+  </g>
+  <g id="capacity--building--bw-pnp" data-slot="capacity">
+    <text x="58" y="44.6" class="cap">CAPACITY</text>
+    <circle cx="43" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="47.6" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="52.2" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="56.8" cy="47.5" r="1.7" class="pip-off"/>
+  </g>
+  <g id="type-strip--building--bw-pnp">
+    <rect width="33" height="5.4" x="15" y="50.5" class="strip" rx="2.7"/>
+    <text x="31.5" y="54.1" class="type-label">BUILDING</text>
+  </g>
+  <g id="text-box--building--bw-pnp">
+    <rect width="53" height="19.5" x="5" y="58" class="panel" rx="1.4"/>
+    <text x="7.5" y="63" class="body">Place a worker to trade:</text>
+    <text x="7.5" y="67.6" class="body">each unused capacity is</text>
+    <text x="7.5" y="72.2" class="body">one extra good at round end.</text>
+  </g>
+  <text id="footer--building--bw-pnp" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 052</text>
+</svg>

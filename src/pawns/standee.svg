@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · standee (side view, 20 wide x 40 tall base card) — the
+     cardboard miniature: silhouette on a post with a round base, tab slot visible. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 56" width="20mm" height="28mm"
+     class="bgg-pawn bgg-pawn--standee" data-category="pawns" data-type="standee"
+     data-title="Standee (cardboard miniature)" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .silhouette { fill: var(--primary); }
+    .post { fill: var(--primary-2); }
+    .base { fill: var(--secondary); stroke: var(--ink); stroke-width: 1.2; }
+    .tab { fill: var(--primary-2); stroke: var(--ink); stroke-width: .8; }
+    .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="standee">
+    <ellipse class="shade" cx="20" cy="53" rx="16" ry="2.6"/>
+    <path class="silhouette" d="M20 3 a5.5 5.5 0 0 1 5.5 5.5 a5.5 5.5 0 0 1 -5.5 5.5 a5.5 5.5 0 0 1 -5.5 -5.5 a5.5 5.5 0 0 1 5.5 -5.5Z
+      M13 17 Q20 14 27 17 L30 34 Q20 38 10 34Z"/>
+    <rect class="post" x="18" y="34" width="4" height="8"/>
+    <rect class="tab" x="16" y="39" width="8" height="5" rx="1"/>
+    <ellipse class="base" cx="20" cy="47.5" rx="14" ry="5"/>
+  </g>
+</svg>

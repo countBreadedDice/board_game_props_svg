@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · scene card (landscape 88x63) — native horizontal layout:
+     left icon column, wide art band, right text column. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 63" width="88mm" height="63mm"
+     class="bgg-card bgg-card--scene" data-category="cards" data-type="scene"
+     data-title="Scene Card (Landscape)" data-size="landscape" data-sizes="landscape bridge-landscape" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; }
+    .type-label { font-size: 2.8px; letter-spacing: 1.5px; fill: var(--on-primary); text-anchor: middle; }
+    .body { font-size: 3.4px; }
+    .flavor { font-size: 3px; font-style: italic; fill: var(--ink-soft); }
+    .footer { font-size: 2.3px; letter-spacing: .4px; fill: var(--ink-soft); }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .art { fill: url(#art-bg); stroke: var(--ink); stroke-width: .55; }
+    .icon-cell { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .hint { font-size: 3.2px; letter-spacing: 2.4px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="5" fill="var(--gold)"/>
+      <g stroke="var(--gold)" stroke-width="1.6">
+        <line x1="12" y1="1.5" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22.5"/>
+        <line x1="1.5" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22.5" y2="12"/>
+        <line x1="4.6" y1="4.6" x2="6.7" y2="6.7"/><line x1="17.3" y1="17.3" x2="19.4" y2="19.4"/>
+        <line x1="4.6" y1="19.4" x2="6.7" y2="17.3"/><line x1="17.3" y1="6.7" x2="19.4" y2="4.6"/>
+      </g>
+    </symbol>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="86" height="61" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="82.4" height="57.4" rx="2"/>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="4.5" width="56" height="9" rx="1.8"/>
+    <text class="title" x="7.5" y="10.4">MARKET SQUARE AT DAWN</text>
+  </g>
+  <g id="icon-column" data-slot="icon">
+    <rect class="icon-cell" x="4.5" y="16" width="14" height="14" rx="1.6"/>
+    <use href="#icon-sun" x="6.5" y="18" width="10" height="10"/>
+    <rect class="strip" x="4.5" y="32.5" width="14" height="5.2" rx="2.6"/>
+    <text class="type-label" x="11.5" y="36">SCENE</text>
+  </g>
+  <g id="art-slot" data-slot="art">
+    <rect class="art" x="21" y="16" width="62.5" height="27" rx="1.4"/>
+    <text class="hint" x="52.2" y="30">WIDE ARTWORK</text>
+  </g>
+  <g id="text-box">
+    <rect class="panel" x="21" y="45.5" width="62.5" height="11" rx="1.4"/>
+    <text class="body" x="23.5" y="50">First player places one extra worker here.</text>
+    <text class="flavor" x="23.5" y="54">"Every deal starts before the stalls open."</text>
+  </g>
+  <g id="footer">
+    <text class="footer" x="68" y="60.2">· 103 ·</text>
+  </g>
+</svg>

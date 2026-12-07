@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · event card (poker; sizes via data-sizes) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
+     class="bgg-card bgg-card--event" data-category="cards" data-type="event"
+     data-title="Event Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .body { font-size: 3.6px; }
+    .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .medallion { fill: var(--secondary); stroke: var(--gold); stroke-width: .8; }
+    .icon { fill: var(--primary); }
+  </style>
+  <defs>
+    <symbol id="icon-hourglass" viewBox="0 0 24 24">
+      <path d="M6 2h12v4l-5 6 5 6v4H6v-4l5-6-5-6Z" fill="var(--icon, var(--primary))" stroke="var(--gold)" stroke-width=".8"/>
+    </symbol>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="61" height="86" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="57.4" height="82.4" rx="2"/>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="4" width="54" height="9.5" rx="1.8"/>
+    <text class="title" x="31.5" y="10.2">CARAVAN ARRIVES</text>
+  </g>
+  <g id="icon-slot" data-slot="icon">
+    <circle class="medallion" cx="31.5" cy="28.5" r="12"/>
+    <use href="#icon-hourglass" x="24.5" y="21.5" width="14" height="14"/>
+  </g>
+  <g id="type-strip">
+    <rect class="strip" x="20" y="42.5" width="23" height="5.4" rx="2.7"/>
+    <text class="type-label" x="31.5" y="46.1">EVENT</text>
+  </g>
+  <g id="text-box">
+    <rect class="panel" x="5" y="50" width="53" height="27.5" rx="1.4"/>
+    <text class="body" x="7.5" y="55.4">All players gain 1 trade good.</text>
+    <text class="body" x="7.5" y="60.2">Then, the active player draws</text>
+    <text class="body" x="7.5" y="65">and discards one card.</text>
+    <text class="flavor" x="7.5" y="73">"Dust, spices, and rumors."</text>
+  </g>
+  <g id="footer">
+    <text class="footer" x="31.5" y="81.4">MATTERS OF THE REALM · 061</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="star--scifi bgg-token bgg-token--star" data-category="tokens" data-debug="off" data-size="20mm" data-title="Victory Star" data-type="star-marker" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <style>
+    .star--scifi .star { fill: var(--gold); stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; }
+    .star--scifi .glow { fill: var(--gold); opacity: .25; }
+    .star--scifi .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="star--star--scifi">
+    <ellipse cx="25" cy="46" class="shadow" rx="16" ry="2.4"/>
+    <circle cx="25" cy="25" r="21" class="glow"/>
+    <path d="m25 3 5.6 14.4 15.2.7-11.9 9.8L38.8 43 25 34.2 11.2 43l4.9-15.1-11.9-9.8 15.2-.7Z" class="star"/>
+  </g>
+</svg>

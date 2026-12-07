@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · d4 isometric (25x25). Corner-on view: three visible faces
+     meeting at an interior vertex; the top-corner number is the classic read. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
+     class="bgg-die bgg-die--d4-iso" data-category="dice" data-type="d4-iso"
+     data-title="d4 (Isometric)" data-size="25mm" style="{{THEME_VARS}}">
+  <style>
+    .f-left  { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .f-right { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .f-front { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--ink); text-anchor: middle; }
+    .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--on-primary); text-anchor: middle; }
+    .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="shadow">
+    <ellipse class="shadow" cx="25" cy="43" rx="16" ry="2.6"/>
+  </g>
+  <g id="faces">
+    <path class="f-left" d="M25 7 7 38 25 32Z"/>
+    <path class="f-right" d="M25 7 43 38 25 32Z"/>
+    <path class="f-front" d="M7 38 43 38 25 32Z"/>
+    <text class="num-light" x="25" y="37.6">4</text>
+    <text class="num-dark" x="18" y="27">4</text>
+    <text class="num-dark" x="32" y="27">4</text>
+  </g>
+</svg>

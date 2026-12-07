@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · rabbit pawn (20x20) — meeple-style: composed primitives,
+     long ears + round tail, all parts editable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="20mm" height="20mm"
+     class="bgg-pawn bgg-pawn--rabbit" data-category="pawns" data-type="rabbit"
+     data-title="Rabbit Pawn" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .body { fill: var(--primary); }
+    .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="rabbit">
+    <ellipse class="shade" cx="50" cy="94" rx="24" ry="4"/>
+    <g class="body">
+      <ellipse id="ear-left" cx="41" cy="16" rx="6.5" ry="16" transform="rotate(-8 41 16)"/>
+      <ellipse id="ear-right" cx="57" cy="15" rx="6.5" ry="17" transform="rotate(6 57 15)"/>
+      <circle id="head" cx="50" cy="38" r="12"/>
+      <ellipse id="haunch" cx="55" cy="68" rx="20" ry="16"/>
+      <ellipse id="chest" cx="42" cy="58" rx="11" ry="13"/>
+      <circle id="tail" cx="73" cy="72" r="6"/>
+      <rect id="foot" x="30" y="76" width="26" height="9" rx="4.5"/>
+    </g>
+  </g>
+</svg>

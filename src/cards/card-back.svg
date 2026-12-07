@@ -7,7 +7,7 @@
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
      class="bgg-card bgg-card--back" data-category="cards" data-type="card-back"
-     data-title="Card Back" data-size="poker" data-debug="off" style="{{THEME_VARS}}">
+     data-title="Card Back" data-size="poker" data-sizes="poker bridge jumbo mini tarot" data-debug="off" style="{{THEME_VARS}}">
   <style>
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .frame     { fill: none; stroke: var(--gold); stroke-width: .5; }

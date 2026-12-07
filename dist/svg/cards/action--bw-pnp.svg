@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--bw-pnp bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--bw-pnp bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .action--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
     .action--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -14,7 +14,7 @@
     .action--bw-pnp .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .action--bw-pnp .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
     .action--bw-pnp .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .action--bw-pnp .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .action--bw-pnp.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <symbol id="icon-bolt--action--bw-pnp" viewBox="0 0 24 24">

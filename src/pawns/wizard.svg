@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · wizard pawn (20x20) — pointy hat, robe bell, staff. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="20mm" height="20mm"
+     class="bgg-pawn bgg-pawn--wizard" data-category="pawns" data-type="wizard"
+     data-title="Wizard Pawn" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .body { fill: var(--primary); }
+    .hat { fill: var(--primary-2); }
+    .accent { fill: var(--gold); }
+    .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse class="shade" cx="50" cy="94" rx="26" ry="4"/>
+  <g id="wizard">
+    <g class="body">
+      <path id="hat" class="hat" d="M50 4 C58 20 62 30 64 40 L36 40 C38 30 42 20 50 4Z"/>
+      <path id="brim" d="M30 40 Q50 34 70 40 Q66 46 50 46 Q34 46 30 40Z"/>
+      <circle id="head" cx="50" cy="52" r="10"/>
+      <path id="robe" d="M40 60 H60 L67 84 Q68.5 90 62 90 H38 Q31.5 90 33 84 Z"/>
+    </g>
+    <g id="staff">
+      <rect x="73" y="42" width="4" height="48" rx="2" class="hat"/>
+      <circle cx="75" cy="38" r="6" class="accent"/>
+    </g>
+    <path class="accent" d="M44 70 H56 L58 78 H42Z" opacity=".9"/>
+  </g>
+</svg>

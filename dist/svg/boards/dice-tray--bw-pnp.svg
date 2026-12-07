@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" class="dice-tray--bw-pnp bgg-board bgg-board--tray" data-category="boards" data-size="100x80mm" data-title="Dice Tray" data-type="dice-tray" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 100 80">
+  <style>
+    .dice-tray--bw-pnp .rim { fill: var(--primary-2); stroke: var(--ink); stroke-width: 1.4; }
+    .dice-tray--bw-pnp .rimgrain { fill: none; stroke: var(--gold); stroke-width: .4; opacity: .35; }
+    .dice-tray--bw-pnp .well { fill: url(#felt--dice-tray--bw-pnp); stroke: var(--ink); stroke-width: .6; }
+    .dice-tray--bw-pnp .cove { fill: none; stroke: var(--ink); stroke-width: .5; opacity: .35; }
+    .dice-tray--bw-pnp .hint { font-family: var(--font-body); font-size: 3px; letter-spacing: 2.5px; fill: var(--on-primary); opacity: .35; text-anchor: middle; }
+  </style>
+  <defs>
+    <linearGradient id="felt--dice-tray--bw-pnp" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="tray--dice-tray--bw-pnp">
+    <rect width="96" height="76" x="2" y="2" class="rim" rx="9"/>
+    <rect width="91.6" height="71.6" x="4.2" y="4.2" class="rimgrain" rx="7.5"/>
+    <rect width="83" height="63" x="8.5" y="8.5" class="well" rx="6"/>
+    <path d="M8.5 14.5q6-6 0-6m83 6q-6-6 0-6m-83 57q6 6 0 6m83-6q-6 6 0 6" class="cove"/>
+    <text x="50" y="42" class="hint">DICE TRAY</text>
+  </g>
+</svg>

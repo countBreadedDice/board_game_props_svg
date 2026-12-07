@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="resource--jumbo--kids bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 122">
+  <g class="bgp-scale" transform="scale(1.39683 1.38636)">
+    <style>
+      .resource--jumbo--kids text { font-family: var(--font-body); fill: var(--ink); }
+    .resource--jumbo--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .resource--jumbo--kids .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+    .resource--jumbo--kids .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .resource--jumbo--kids .body { font-size: 3.6px; }
+    .resource--jumbo--kids .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .resource--jumbo--kids .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .resource--jumbo--kids .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .resource--jumbo--kids .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .resource--jumbo--kids .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .resource--jumbo--kids .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .resource--jumbo--kids .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .resource--jumbo--kids .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .resource--jumbo--kids .art { fill: url(#art-bg--resource--jumbo--kids); stroke: var(--ink); stroke-width: .55; }
+    .resource--jumbo--kids .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .resource--jumbo--kids.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    </style>
+    <defs>
+      <linearGradient id="art-bg--resource--jumbo--kids" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0%" stop-color="var(--secondary)"/>
+        <stop offset="100%" stop-color="var(--paper)"/>
+      </linearGradient>
+      <symbol id="cost-gem--resource--jumbo--kids" viewBox="0 0 24 24">
+        <path fill="var(--primary)" stroke="var(--gold)" stroke-width="1.4" d="M12 1.5 21.5 7v10L12 22.5 2.5 17V7Z"/>
+      </symbol>
+    </defs>
+    <g id="card-face--resource--jumbo--kids">
+      <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+      <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+    </g>
+    <g id="title-band--resource--jumbo--kids">
+      <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+      <text x="36.5" y="10.2" class="title">GOLD MINE</text>
+    </g>
+    <g id="cost--resource--jumbo--kids">
+      <use width="11.5" height="11.5" x="3.2" y="2.8" href="#cost-gem--resource--jumbo--kids"/>
+      <text x="9" y="10.3" class="cost">4</text>
+    </g>
+    <g id="art-slot--resource--jumbo--kids" data-slot="art">
+      <rect width="53" height="30" x="5" y="16.5" class="art" rx="1.4"/>
+      <text x="31.5" y="32.8" class="hint">ARTWORK</text>
+    </g>
+    <g id="type-strip--resource--jumbo--kids">
+      <rect width="31" height="5.4" x="16" y="45.6" class="strip" rx="2.7"/>
+      <text x="31.5" y="49.2" class="type-label">RESOURCE</text>
+    </g>
+    <g id="text-box--resource--jumbo--kids">
+      <rect width="53" height="24" x="5" y="53" class="panel" rx="1.4"/>
+      <text x="7.5" y="58.8" class="body">When revealed, gain 2 gold</text>
+      <text x="7.5" y="63.6" class="body">tokens and draw one card.</text>
+      <text x="7.5" y="73" class="flavor">&quot;Riches have a price.&quot;</text>
+    </g>
+    <text id="footer--resource--jumbo--kids" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 012</text>
+  </g>
+</svg>

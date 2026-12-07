@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--scifi bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <style>
+    .arrow--scifi .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+    .arrow--scifi .sheen { fill: var(--on-primary); opacity: .25; }
+    .arrow--scifi .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="marker--arrow--scifi">
+    <ellipse cx="25" cy="47" class="shadow" rx="15" ry="2.2"/>
+    <path d="m25 4 19 22-12-2 2 22H16l2-22-12 2Z" class="arrow"/>
+    <path d="m25 8 13 16.5-6.5-.9L25 13Z" class="sheen"/>
+  </g>
+</svg>

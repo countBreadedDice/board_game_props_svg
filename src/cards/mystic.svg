@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · mystic card (native tarot 70x120) — numeral crown,
+     tall art well, name at foot: proper vertical composition. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 120" width="70mm" height="120mm"
+     class="bgg-card bgg-card--mystic" data-category="cards" data-type="mystic"
+     data-title="Mystic Card (Tarot)" data-size="tarot" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .well { fill: url(#well-bg); stroke: var(--gold); stroke-width: .6; }
+    .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="68" height="118" rx="4"/>
+    <rect class="frame" x="3.4" y="3.4" width="63.2" height="113.2" rx="2.6"/>
+  </g>
+  <g id="crown">
+    <rect class="crown" x="22" y="6.5" width="26" height="11" rx="2"/>
+    <text class="numeral" x="35" y="14.4">XVIII</text>
+  </g>
+  <g id="art-slot" data-slot="art">
+    <rect class="well" x="6" y="22" width="58" height="66" rx="1.8"/>
+    <path class="arch" d="M12 82V38a23 23 0 0 1 46 0v44"/>
+    <text class="hint" x="35" y="56">ARTWORK</text>
+  </g>
+  <g id="nameplate">
+    <rect class="nameplate" x="6" y="91" width="58" height="10.5" rx="1.8"/>
+    <text class="name" x="35" y="97.9">THE LANTERN</text>
+  </g>
+  <g id="meaning">
+    <text class="meaning" x="35" y="107.4">hope kept in a dark year</text>
+    <text class="footer" x="35" y="112.8">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="marker-ping--bw-pnp bgg-anim bgg-anim--marker-ping" data-category="animated" data-size="20mm" data-title="Turn Marker (ping)" data-type="marker-ping" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .marker-ping--bw-pnp.bgg-anim--marker-ping .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+    .marker-ping--bw-pnp.bgg-anim--marker-ping .sheen { fill: var(--on-primary); opacity: .25; }
+    .marker-ping--bw-pnp.bgg-anim--marker-ping .ping { fill: none; stroke: var(--gold); stroke-width: 1.2; }
+    .marker-ping--bw-pnp.bgg-anim--marker-ping .shadow { fill: var(--ink); opacity: .12; }
+    .marker-ping--bw-pnp.bgg-anim--marker-ping .ping {
+      transform-box: fill-box; transform-origin: 50% 50%;
+      animation: markerPingRing 1.6s ease-out infinite;
+    }
+    .marker-ping--bw-pnp.bgg-anim--marker-ping .hop {
+      transform-box: fill-box; transform-origin: 50% 100%;
+      animation: markerPingHop 1.6s ease-in-out infinite;
+    }
+    @keyframes markerPingRing {
+      from { transform: scale(.55); opacity: .9; }
+      to   { transform: scale(1.15); opacity: 0; }
+    }
+    @keyframes markerPingHop {
+      0%, 100% { transform: translateY(0); }
+      45% { transform: translateY(-2px) scale(1.02); }
+      50% { transform: translateY(-2.4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marker-ping--bw-pnp.bgg-anim--marker-ping .ping, .marker-ping--bw-pnp.bgg-anim--marker-ping .hop { animation: none; }
+      .marker-ping--bw-pnp.bgg-anim--marker-ping .ping { opacity: .5; }
+    }
+    @media print {
+      .marker-ping--bw-pnp.bgg-anim--marker-ping .ping, .marker-ping--bw-pnp.bgg-anim--marker-ping .hop { animation: none; }
+      .marker-ping--bw-pnp.bgg-anim--marker-ping .ping { opacity: .5; }
+    }
+  </style>
+  <g id="placement--marker-ping--bw-pnp">
+    <circle cx="25" cy="25" r="21" class="ping"/>
+    <g class="hop">
+      <ellipse cx="25" cy="47" class="shadow" rx="13" ry="2"/>
+      <path d="m25 4 19 22-12-2 2 22H16l2-22-12 2Z" class="arrow"/>
+      <path d="m25 8 13 16.5-6.5-.9L25 13Z" class="sheen"/>
+    </g>
+  </g>
+</svg>

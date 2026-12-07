@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--dark-fantasy bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--dark-fantasy bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
   <style>
     .resource--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .resource--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -15,7 +15,7 @@
     .resource--dark-fantasy .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .resource--dark-fantasy .art { fill: url(#art-bg--resource--dark-fantasy); stroke: var(--ink); stroke-width: .55; }
     .resource--dark-fantasy .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .resource--dark-fantasy .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .resource--dark-fantasy.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--resource--dark-fantasy" x1="0" x2="0" y1="0" y2="1">

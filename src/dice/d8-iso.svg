@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · d8 isometric (25x25). Four kite-ish faces pinwheeled
+     around the front vertex, diamond silhouette. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
+     class="bgg-die bgg-die--d8-iso" data-category="dice" data-type="d8-iso"
+     data-title="d8 (Isometric)" data-size="25mm" style="{{THEME_VARS}}">
+  <style>
+    .f-nw { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .f-ne { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .f-sw { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .f-se { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--ink); text-anchor: middle; }
+    .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--on-primary); text-anchor: middle; }
+    .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="shadow">
+    <ellipse class="shadow" cx="25" cy="46" rx="15" ry="2.4"/>
+  </g>
+  <g id="faces">
+    <path class="f-nw" d="M25 5 7 25 24 27Z"/>
+    <path class="f-ne" d="M25 5 43 25 24 27Z"/>
+    <path class="f-sw" d="M7 25 25 45 24 27Z"/>
+    <path class="f-se" d="M43 25 25 45 24 27Z"/>
+    <text class="num-dark" x="18.5" y="21">3</text>
+    <text class="num-dark" x="31" y="21">6</text>
+    <text class="num-light" x="18" y="33">1</text>
+    <text class="num-light" x="31" y="33">8</text>
+  </g>
+</svg>

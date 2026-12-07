@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="objective--bridge--dark-fantasy bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 57 80">
+  <g class="bgp-scale" transform="scale(.90476 .90909)">
+    <style>
+      .objective--bridge--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
+    .objective--bridge--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .objective--bridge--dark-fantasy .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .objective--bridge--dark-fantasy .body { font-size: 3.6px; }
+    .objective--bridge--dark-fantasy .value { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .objective--bridge--dark-fantasy .value-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--bridge--dark-fantasy .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--bridge--dark-fantasy .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .objective--bridge--dark-fantasy .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .objective--bridge--dark-fantasy .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .objective--bridge--dark-fantasy .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .objective--bridge--dark-fantasy .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .objective--bridge--dark-fantasy .check { fill: var(--paper); stroke: var(--ink); stroke-width: .5; }
+    .objective--bridge--dark-fantasy .reward { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    </style>
+    <g id="card-face--objective--bridge--dark-fantasy">
+      <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+      <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+    </g>
+    <g id="title-band--objective--bridge--dark-fantasy">
+      <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+      <text x="31.5" y="10.2" class="title">UNITE THE GUILDS</text>
+    </g>
+    <g id="reward--objective--bridge--dark-fantasy">
+      <rect width="18" height="16" x="40" y="16.5" class="reward" rx="1.6"/>
+      <text x="49" y="26.4" class="value">10</text>
+      <text x="49" y="30.4" class="value-lbl">POINTS</text>
+    </g>
+    <g id="checklist--objective--bridge--dark-fantasy" data-slot="progress">
+      <rect width="32" height="40.5" x="5" y="16.5" class="panel" rx="1.4"/>
+      <circle cx="9.5" cy="22" r="2" class="check"/>
+      <text x="13.5" y="23.2" class="body">Trade 3 times</text>
+      <circle cx="9.5" cy="31.5" r="2" class="check"/>
+      <text x="13.5" y="32.7" class="body">Build 2 halls</text>
+      <circle cx="9.5" cy="41" r="2" class="check"/>
+      <text x="13.5" y="42.2" class="body">Ally 2 guilds</text>
+      <circle cx="9.5" cy="50.5" r="2" class="check"/>
+      <text x="13.5" y="51.7" class="body">End of round 6</text>
+    </g>
+    <g id="text-box--objective--bridge--dark-fantasy">
+      <rect width="53" height="18" x="5" y="59.5" class="panel" rx="1.4"/>
+      <text x="7.5" y="64.6" class="body">Score when all four conditions</text>
+      <text x="7.5" y="69.2" class="body">are met; partial progress scores 0.</text>
+    </g>
+    <text id="footer--objective--bridge--dark-fantasy" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 088</text>
+  </g>
+</svg>

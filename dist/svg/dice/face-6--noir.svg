@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-6--noir bgg-die bgg-die--face-6" data-category="dice" data-size="20mm" data-title="Die Face 6" data-type="die-face-6" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 40 40">
+  <style>
+    .face-6--noir .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-6--noir .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-6--noir" r="3"/>
+  </defs>
+  <g id="die-face--face-6--noir">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="10" class="pip" href="#pip--face-6--noir"/>
+    <use x="11" y="20" class="pip" href="#pip--face-6--noir"/>
+    <use x="11" y="30" class="pip" href="#pip--face-6--noir"/>
+    <use x="29" y="10" class="pip" href="#pip--face-6--noir"/>
+    <use x="29" y="20" class="pip" href="#pip--face-6--noir"/>
+    <use x="29" y="30" class="pip" href="#pip--face-6--noir"/>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="character--jumbo--bw-pnp bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 88 122">
+  <g class="bgp-scale" transform="scale(1.39683 1.38636)">
+    <style>
+      .character--jumbo--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
+    .character--jumbo--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
+    .character--jumbo--bw-pnp .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--jumbo--bw-pnp .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--jumbo--bw-pnp .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .character--jumbo--bw-pnp .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
+    .character--jumbo--bw-pnp .body { font-size: 3.6px; }
+    .character--jumbo--bw-pnp .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
+    .character--jumbo--bw-pnp .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--jumbo--bw-pnp .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .character--jumbo--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .character--jumbo--bw-pnp .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .character--jumbo--bw-pnp .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .character--jumbo--bw-pnp .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .character--jumbo--bw-pnp .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
+    .character--jumbo--bw-pnp .art { fill: url(#art-bg--character--jumbo--bw-pnp); stroke: var(--ink); stroke-width: .55; }
+    .character--jumbo--bw-pnp .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .character--jumbo--bw-pnp.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    </style>
+    <defs>
+      <linearGradient id="art-bg--character--jumbo--bw-pnp" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0%" stop-color="var(--secondary)"/>
+        <stop offset="100%" stop-color="var(--paper)"/>
+      </linearGradient>
+    </defs>
+    <rect id="card-face--character--jumbo--bw-pnp" width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <g id="art-slot--character--jumbo--bw-pnp" data-slot="portrait">
+      <rect width="56" height="34" x="3.5" y="3.5" class="art" rx="1.4"/>
+      <text x="31.5" y="21.5" class="hint">PORTRAIT</text>
+    </g>
+    <g id="title-band--character--jumbo--bw-pnp">
+      <rect width="54" height="9" x="4.5" y="33" class="banner" rx="1.8"/>
+      <text x="29" y="38.9" class="title">SIR ALDRIC</text>
+    </g>
+    <g id="faction--character--jumbo--bw-pnp">
+      <circle cx="53.5" cy="37.5" r="4.2" fill="var(--secondary)" stroke="var(--gold)" stroke-width=".5"/>
+      <text x="53.5" y="39" class="faction">A</text>
+    </g>
+    <g id="stats--character--jumbo--bw-pnp">
+      <g class="stat">
+        <rect width="16" height="9.5" x="5" y="44" class="stat-box" rx="1.2"/>
+        <text x="13" y="47.4" class="stat-label">ATTACK</text>
+        <text x="13" y="52.2" class="stat-value">4</text>
+      </g>
+      <g class="stat">
+        <rect width="16" height="9.5" x="23.5" y="44" class="stat-box" rx="1.2"/>
+        <text x="31.5" y="47.4" class="stat-label">DEFENSE</text>
+        <text x="31.5" y="52.2" class="stat-value">6</text>
+      </g>
+      <g class="stat">
+        <rect width="16" height="9.5" x="42" y="44" class="stat-box" rx="1.2"/>
+        <text x="50" y="47.4" class="stat-label">HEALTH</text>
+        <text x="50" y="52.2" class="stat-value">8</text>
+      </g>
+    </g>
+    <text id="type-strip--character--jumbo--bw-pnp" x="31.5" y="57" class="type-label">— KNIGHT UNIT —</text>
+    <g id="text-box--character--jumbo--bw-pnp">
+      <rect width="53" height="20.5" x="5" y="58.5" class="panel" rx="1.4"/>
+      <text x="7.5" y="63.4" class="body">Rally: give an adjacent unit</text>
+      <text x="7.5" y="68" class="body">+2 defense until end of turn.</text>
+      <text x="7.5" y="76" class="flavor">&quot;Steel and patience.&quot;</text>
+    </g>
+    <text id="footer--character--jumbo--bw-pnp" x="31.5" y="82.4" class="footer">MATTERS OF THE REALM · 003</text>
+  </g>
+</svg>

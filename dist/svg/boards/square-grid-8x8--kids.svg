@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · square grid 8x8, 7mm cells, 1 unit = 1 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 62" width="62mm" height="62mm"
+     class="square-grid-8x8--kids bgg-board" data-category="boards" data-type="square-grid"
+     data-title="Square Grid 8x8" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <style>
+    .square-grid-8x8--kids .light { fill: var(--paper); }
+    .square-grid-8x8--kids .dark { fill: var(--secondary); }
+    .square-grid-8x8--kids .edge { fill: none; stroke: var(--ink); stroke-width: .8; }
+  </style>
+  <g id="square-grid--square-grid-8x8--kids">
+    <rect class="light" x="3.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="3.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="3.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="3.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="52.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="52.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="52.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="52.00" width="7" height="7"/>
+    <rect class="edge" x="3" y="3" width="56" height="56"/>
+  </g>
+</svg>

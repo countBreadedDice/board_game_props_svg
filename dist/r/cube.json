@@ -1,0 +1,14 @@
+{
+  "name": "cube",
+  "type": "registry:component",
+  "title": "Resource Cube",
+  "description": "Board-game prop “Resource Cube” (tokens, 20 x 20 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+  "homepage": "https://countBreadedDice.github.io/board_game_props_svg",
+  "files": [
+    {
+      "type": "registry:file",
+      "path": "components/bgp/cube.jsx",
+      "content": "// Board Game Props · Resource Cube\n// 1 user unit = 1 mm · themed via CSS custom properties. Override per instance:\n//   <BgpCube themeVars={{ \"--gold\": \"#ff0000\" }} className=\"size-10\" />\nconst THEME = {\n  \"--paper\": \"#fbfaf7\",\n  \"--primary\": \"#1f2430\",\n  \"--primary-2\": \"#39415a\",\n  \"--secondary\": \"#dde7f2\",\n  \"--ink\": \"#20242c\",\n  \"--ink-soft\": \"#6b7280\",\n  \"--on-primary\": \"#f7f8fa\",\n  \"--gold\": \"#8a8f9c\",\n  \"--font-display\": \"'Trebuchet MS', 'Segoe UI', sans-serif\",\n  \"--font-body\": \"'Segoe UI', Arial, sans-serif\",\n}\n\nexport function BgpCube({ themeVars = {}, ...props }) {\n  return (\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20mm\" height=\"20mm\" className={\"cube--minimal bgg-token bgg-token--cube \" + (props.className ?? '')} data-category=\"tokens\" data-debug=\"off\" data-size=\"20mm\" data-title=\"Resource Cube\" data-type=\"cube\" viewBox=\"0 0 50 50\" {...props} style={{ ...THEME, ...themeVars }}>\r\n      <style>{`\r\n        .cube--minimal .cube-top { fill: var(--paper); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }\n        .cube--minimal .cube-left { fill: var(--secondary); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }\n        .cube--minimal .cube-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }\n        .cube--minimal .shadow { fill: var(--ink); opacity: .15; }\r\n      `}</style>\r\n      <g id=\"cube--cube--minimal\">\r\n        <ellipse cx=\"25\" cy=\"45.5\" className=\"shadow\" rx=\"15\" ry=\"2.6\"/>\r\n        <path d=\"m25 8 16 9-16 9-16-9Z\" className=\"cube-top\"/>\r\n        <path d=\"m9 17 16 9v16L9 33Z\" className=\"cube-left\"/>\r\n        <path d=\"m25 26 16-9v16l-16 9Z\" className=\"cube-right\"/>\r\n      </g>\r\n    </svg>\r\n    \n  )\n}\n"
+    }
+  ]
+}

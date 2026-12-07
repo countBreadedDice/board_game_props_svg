@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · A4 4-up tarot sheet · theme: Dark Fantasy · 1 unit = 1 mm.
+     Print at 100% (no "fit to page"), then cut along dashed trim outlines. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
+     class="bgg-sheet" data-category="print" data-type="a4-cards"
+     data-title="A4 Card Sheet" data-debug="off">
+  <style>
+    .page { fill:#ffffff; stroke:#cccccc; stroke-width:.4 }
+    .trim { fill:none; stroke:#e0504a; stroke-width:.3; stroke-dasharray:2 1.2 }
+    .mark { stroke:#333333; stroke-width:.3 }
+    .lbl  { font-family:'Segoe UI', Arial, sans-serif; font-size:3.4px; fill:#777777 }
+  </style>
+  <rect class="page" x="0" y="0" width="210" height="297"/>
+  <g id="cards">
+  <g id="cell-0" data-asset="mystic--dark-fantasy">
+<svg xmlns="http://www.w3.org/2000/svg" x="33.00" y="26.50" width="70" height="120" class="mystic--dark-fantasy bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 70 120">
+  <style>
+    .mystic--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
+    .mystic--dark-fantasy .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .mystic--dark-fantasy .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .mystic--dark-fantasy .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--dark-fantasy .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .mystic--dark-fantasy .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .well { fill: url(#well-bg--mystic--dark-fantasy--inst0); stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg--mystic--dark-fantasy--inst0" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--mystic--dark-fantasy--inst0">
+    <rect width="68" height="118" x="1" y="1" class="card-face" rx="4"/>
+    <rect width="63.2" height="113.2" x="3.4" y="3.4" class="frame" rx="2.6"/>
+  </g>
+  <g id="crown--mystic--dark-fantasy--inst0">
+    <rect width="26" height="11" x="22" y="6.5" class="crown" rx="2"/>
+    <text x="35" y="14.4" class="numeral">XVIII</text>
+  </g>
+  <g id="art-slot--mystic--dark-fantasy--inst0" data-slot="art">
+    <rect width="58" height="66" x="6" y="22" class="well" rx="1.8"/>
+    <path d="M12 82V38a23 23 0 0 1 46 0v44" class="arch"/>
+    <text x="35" y="56" class="hint">ARTWORK</text>
+  </g>
+  <g id="nameplate--mystic--dark-fantasy--inst0">
+    <rect width="58" height="10.5" x="6" y="91" class="nameplate" rx="1.8"/>
+    <text x="35" y="97.9" class="name">THE LANTERN</text>
+  </g>
+  <g id="meaning--mystic--dark-fantasy--inst0">
+    <text x="35" y="107.4" class="meaning">hope kept in a dark year</text>
+    <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>
+
+  </g>
+  <g id="cell-1" data-asset="mystic--dark-fantasy">
+<svg xmlns="http://www.w3.org/2000/svg" x="107.00" y="26.50" width="70" height="120" class="mystic--dark-fantasy bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 70 120">
+  <style>
+    .mystic--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
+    .mystic--dark-fantasy .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .mystic--dark-fantasy .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .mystic--dark-fantasy .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--dark-fantasy .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .mystic--dark-fantasy .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .well { fill: url(#well-bg--mystic--dark-fantasy--inst1); stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg--mystic--dark-fantasy--inst1" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--mystic--dark-fantasy--inst1">
+    <rect width="68" height="118" x="1" y="1" class="card-face" rx="4"/>
+    <rect width="63.2" height="113.2" x="3.4" y="3.4" class="frame" rx="2.6"/>
+  </g>
+  <g id="crown--mystic--dark-fantasy--inst1">
+    <rect width="26" height="11" x="22" y="6.5" class="crown" rx="2"/>
+    <text x="35" y="14.4" class="numeral">XVIII</text>
+  </g>
+  <g id="art-slot--mystic--dark-fantasy--inst1" data-slot="art">
+    <rect width="58" height="66" x="6" y="22" class="well" rx="1.8"/>
+    <path d="M12 82V38a23 23 0 0 1 46 0v44" class="arch"/>
+    <text x="35" y="56" class="hint">ARTWORK</text>
+  </g>
+  <g id="nameplate--mystic--dark-fantasy--inst1">
+    <rect width="58" height="10.5" x="6" y="91" class="nameplate" rx="1.8"/>
+    <text x="35" y="97.9" class="name">THE LANTERN</text>
+  </g>
+  <g id="meaning--mystic--dark-fantasy--inst1">
+    <text x="35" y="107.4" class="meaning">hope kept in a dark year</text>
+    <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>
+
+  </g>
+  <g id="cell-2" data-asset="mystic--dark-fantasy">
+<svg xmlns="http://www.w3.org/2000/svg" x="33.00" y="150.50" width="70" height="120" class="mystic--dark-fantasy bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 70 120">
+  <style>
+    .mystic--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
+    .mystic--dark-fantasy .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .mystic--dark-fantasy .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .mystic--dark-fantasy .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--dark-fantasy .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .mystic--dark-fantasy .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .well { fill: url(#well-bg--mystic--dark-fantasy--inst2); stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg--mystic--dark-fantasy--inst2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--mystic--dark-fantasy--inst2">
+    <rect width="68" height="118" x="1" y="1" class="card-face" rx="4"/>
+    <rect width="63.2" height="113.2" x="3.4" y="3.4" class="frame" rx="2.6"/>
+  </g>
+  <g id="crown--mystic--dark-fantasy--inst2">
+    <rect width="26" height="11" x="22" y="6.5" class="crown" rx="2"/>
+    <text x="35" y="14.4" class="numeral">XVIII</text>
+  </g>
+  <g id="art-slot--mystic--dark-fantasy--inst2" data-slot="art">
+    <rect width="58" height="66" x="6" y="22" class="well" rx="1.8"/>
+    <path d="M12 82V38a23 23 0 0 1 46 0v44" class="arch"/>
+    <text x="35" y="56" class="hint">ARTWORK</text>
+  </g>
+  <g id="nameplate--mystic--dark-fantasy--inst2">
+    <rect width="58" height="10.5" x="6" y="91" class="nameplate" rx="1.8"/>
+    <text x="35" y="97.9" class="name">THE LANTERN</text>
+  </g>
+  <g id="meaning--mystic--dark-fantasy--inst2">
+    <text x="35" y="107.4" class="meaning">hope kept in a dark year</text>
+    <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>
+
+  </g>
+  <g id="cell-3" data-asset="mystic--dark-fantasy">
+<svg xmlns="http://www.w3.org/2000/svg" x="107.00" y="150.50" width="70" height="120" class="mystic--dark-fantasy bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 70 120">
+  <style>
+    .mystic--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
+    .mystic--dark-fantasy .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .mystic--dark-fantasy .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .mystic--dark-fantasy .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--dark-fantasy .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--dark-fantasy .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .mystic--dark-fantasy .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .well { fill: url(#well-bg--mystic--dark-fantasy--inst3); stroke: var(--gold); stroke-width: .6; }
+    .mystic--dark-fantasy .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--dark-fantasy .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg--mystic--dark-fantasy--inst3" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--mystic--dark-fantasy--inst3">
+    <rect width="68" height="118" x="1" y="1" class="card-face" rx="4"/>
+    <rect width="63.2" height="113.2" x="3.4" y="3.4" class="frame" rx="2.6"/>
+  </g>
+  <g id="crown--mystic--dark-fantasy--inst3">
+    <rect width="26" height="11" x="22" y="6.5" class="crown" rx="2"/>
+    <text x="35" y="14.4" class="numeral">XVIII</text>
+  </g>
+  <g id="art-slot--mystic--dark-fantasy--inst3" data-slot="art">
+    <rect width="58" height="66" x="6" y="22" class="well" rx="1.8"/>
+    <path d="M12 82V38a23 23 0 0 1 46 0v44" class="arch"/>
+    <text x="35" y="56" class="hint">ARTWORK</text>
+  </g>
+  <g id="nameplate--mystic--dark-fantasy--inst3">
+    <rect width="58" height="10.5" x="6" y="91" class="nameplate" rx="1.8"/>
+    <text x="35" y="97.9" class="name">THE LANTERN</text>
+  </g>
+  <g id="meaning--mystic--dark-fantasy--inst3">
+    <text x="35" y="107.4" class="meaning">hope kept in a dark year</text>
+    <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>
+
+  </g>
+  </g>
+  <g id="trim-lines">
+    <rect class="trim" x="33.00" y="26.50" width="70" height="120" rx="4"/>
+    <rect class="trim" x="107.00" y="26.50" width="70" height="120" rx="4"/>
+    <rect class="trim" x="33.00" y="150.50" width="70" height="120" rx="4"/>
+    <rect class="trim" x="107.00" y="150.50" width="70" height="120" rx="4"/>
+  </g>
+  <g id="crop-marks">
+    <line class="mark" x1="29.30" y1="25.30" x2="31.80" y2="25.30"/>
+    <line class="mark" x1="31.80" y1="22.80" x2="31.80" y2="25.30"/>
+    <line class="mark" x1="104.20" y1="25.30" x2="106.70" y2="25.30"/>
+    <line class="mark" x1="104.20" y1="22.80" x2="104.20" y2="25.30"/>
+    <line class="mark" x1="29.30" y1="147.70" x2="31.80" y2="147.70"/>
+    <line class="mark" x1="31.80" y1="147.70" x2="31.80" y2="150.20"/>
+    <line class="mark" x1="104.20" y1="147.70" x2="106.70" y2="147.70"/>
+    <line class="mark" x1="104.20" y1="147.70" x2="104.20" y2="150.20"/>
+    <line class="mark" x1="103.30" y1="25.30" x2="105.80" y2="25.30"/>
+    <line class="mark" x1="105.80" y1="22.80" x2="105.80" y2="25.30"/>
+    <line class="mark" x1="178.20" y1="25.30" x2="180.70" y2="25.30"/>
+    <line class="mark" x1="178.20" y1="22.80" x2="178.20" y2="25.30"/>
+    <line class="mark" x1="103.30" y1="147.70" x2="105.80" y2="147.70"/>
+    <line class="mark" x1="105.80" y1="147.70" x2="105.80" y2="150.20"/>
+    <line class="mark" x1="178.20" y1="147.70" x2="180.70" y2="147.70"/>
+    <line class="mark" x1="178.20" y1="147.70" x2="178.20" y2="150.20"/>
+    <line class="mark" x1="29.30" y1="149.30" x2="31.80" y2="149.30"/>
+    <line class="mark" x1="31.80" y1="146.80" x2="31.80" y2="149.30"/>
+    <line class="mark" x1="104.20" y1="149.30" x2="106.70" y2="149.30"/>
+    <line class="mark" x1="104.20" y1="146.80" x2="104.20" y2="149.30"/>
+    <line class="mark" x1="29.30" y1="271.70" x2="31.80" y2="271.70"/>
+    <line class="mark" x1="31.80" y1="271.70" x2="31.80" y2="274.20"/>
+    <line class="mark" x1="104.20" y1="271.70" x2="106.70" y2="271.70"/>
+    <line class="mark" x1="104.20" y1="271.70" x2="104.20" y2="274.20"/>
+    <line class="mark" x1="103.30" y1="149.30" x2="105.80" y2="149.30"/>
+    <line class="mark" x1="105.80" y1="146.80" x2="105.80" y2="149.30"/>
+    <line class="mark" x1="178.20" y1="149.30" x2="180.70" y2="149.30"/>
+    <line class="mark" x1="178.20" y1="146.80" x2="178.20" y2="149.30"/>
+    <line class="mark" x1="103.30" y1="271.70" x2="105.80" y2="271.70"/>
+    <line class="mark" x1="105.80" y1="271.70" x2="105.80" y2="274.20"/>
+    <line class="mark" x1="178.20" y1="271.70" x2="180.70" y2="271.70"/>
+    <line class="mark" x1="178.20" y1="271.70" x2="178.20" y2="274.20"/>
+  </g>
+  <text class="lbl" x="33.0" y="291.5">board-game-props · Dark Fantasy · 4-up 70x120 mm · print at 100% · cut along dashed trim</text>
+</svg>

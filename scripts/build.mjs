@@ -14,8 +14,8 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'nod
 import { join, dirname, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadThemes, themeVars } from './lib/theme.mjs'
-import { injectVars, namespaceIds, readMeta, optimize, svgoActive, scopeStyles } from './lib/svg.mjs'
-import { hexBoardSvg } from './lib/boards.mjs'
+import { injectVars, namespaceIds, readMeta, optimize, svgoActive, scopeStyles, rescaleSvg } from './lib/svg.mjs'
+import { hexBoardSvg, squareBoardSvg, raceTrackSvg } from './lib/boards.mjs'
 import { generateRegistry } from './registry.mjs'
 import { generateKit } from './kit.mjs'
 import { polyNetSvg } from './lib/polyhedra.mjs'
@@ -24,11 +24,12 @@ import { buildGallery } from './lib/gallery.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
-const TEMPLATE_DIRS = ['cards', 'dice', 'pawns', 'tokens', 'animated']
+const TEMPLATE_DIRS = ['cards', 'dice', 'pawns', 'tokens', 'animated', 'boards']
 
 rmSync(DIST, { recursive: true, force: true })
 mkdirSync(DIST, { recursive: true })
 
+const cfg = JSON.parse(readFileSync(join(ROOT, 'tokens', 'base.json'), 'utf8'))
 const themes = loadThemes(ROOT)
 const manifest = []
 
@@ -40,26 +41,33 @@ for (const cat of TEMPLATE_DIRS) {
     const name = basename(file, '.svg')
     const meta = readMeta(tpl)
     for (const theme of themes) {
-      const id = `${name}--${theme.id}`
-      let out = injectVars(tpl, themeVars(theme))
-      out = scopeStyles(out, id)
-      out = namespaceIds(out, id)
-      const before = out.length
-      out = await optimize(out)
-      const rel = `svg/${cat}/${id}.svg`
-      writeFileSync(join(DIST, rel), out)
-      manifest.push({
-        id,
-        category: cat,
-        type: meta.type,
-        title: meta.title || name,
-        theme: { id: theme.id, name: theme.name },
-        size: meta.size,
-        dims: meta.dims,
-        file: rel,
-        bytes: out.length,
-        optimized: before !== out.length,
-      })
+      for (const sz of meta.sizes) {
+        const preset = cfg.cardSizes[sz]
+        const isBase = !preset || (preset.w === meta.baseW && preset.h === meta.baseH)
+        const id = isBase ? `${name}--${theme.id}` : `${name}--${sz}--${theme.id}`
+        let out = injectVars(tpl, themeVars(theme))
+        if (!isBase) out = rescaleSvg(out, preset, meta.baseW, meta.baseH, sz)
+        out = scopeStyles(out, id)
+        out = namespaceIds(out, id)
+        const before = out.length
+        out = await optimize(out)
+        const rel = `svg/${cat}/${id}.svg`
+        writeFileSync(join(DIST, rel), out)
+        const tw = isBase ? meta.baseW : preset.w
+        const th = isBase ? meta.baseH : preset.h
+        manifest.push({
+          id,
+          category: cat,
+          type: meta.type,
+          title: isBase ? meta.title || name : `${meta.title || name} · ${sz}`,
+          theme: { id: theme.id, name: theme.name },
+          size: isBase ? meta.size : sz,
+          dims: `${tw} x ${th} mm`,
+          file: rel,
+          bytes: out.length,
+          optimized: before !== out.length,
+        })
+      }
     }
   }
 }
@@ -109,23 +117,31 @@ for (const key of Object.keys(RENDER_POSES)) {
 }
 
 mkdirSync(join(DIST, 'svg', 'boards'), { recursive: true })
-for (const theme of themes) {
-  const id = `hex-grid-8x6--${theme.id}`
-  const svg = hexBoardSvg(themeVars(theme), { cols: 8, rows: 6, r: 5 })
-  const rel = `svg/boards/${id}.svg`
-  writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(svg, id), id))
-  manifest.push({
-    id,
-    category: 'boards',
-    type: 'hex-grid',
-    title: 'Hex Board 8x6',
-    theme: { id: theme.id, name: theme.name },
-    size: '',
-    dims: '70.5 x 64 mm',
-    file: rel,
-    bytes: svg.length,
-    optimized: false,
-  })
+const boardGenerators = [
+  ['hex-grid-8x6', 'Hex Board 8x6', (tv) => hexBoardSvg(tv, { cols: 8, rows: 6, r: 5 })],
+  ['square-grid-8x8', 'Square Grid 8x8', (tv) => squareBoardSvg(tv, { cols: 8, rows: 8, cell: 7 })],
+  ['race-track-28', 'Race Track 28', (tv) => raceTrackSvg(tv, { cells: 28, rx: 52, ry: 34, cell: 7 })],
+]
+for (const [slug, title, gen] of boardGenerators) {
+  for (const theme of themes) {
+    const id = `${slug}--${theme.id}`
+    const svg = gen(themeVars(theme))
+    const rel = `svg/boards/${id}.svg`
+    writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(svg, id), id))
+    const dm = svg.match(/width="([\d.]+)mm" height="([\d.]+)mm"/) || [, '?', '?']
+    manifest.push({
+      id,
+      category: 'boards',
+      type: slug.replace(/-[\dx]+$/, ''),
+      title,
+      theme: { id: theme.id, name: theme.name },
+      size: '',
+      dims: `${dm[1]} x ${dm[2]} mm`,
+      file: rel,
+      bytes: svg.length,
+      optimized: false,
+    })
+  }
 }
 
 writeFileSync(

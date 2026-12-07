@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · turn/position arrow marker (20x20) — points up; rotate via CSS. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="20mm" height="20mm"
+     class="bgg-token bgg-token--arrow" data-category="tokens" data-type="marker-arrow"
+     data-title="Turn Marker Arrow" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+    .sheen { fill: var(--on-primary); opacity: .25; }
+    .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="marker">
+    <ellipse class="shadow" cx="25" cy="47" rx="15" ry="2.2"/>
+    <path class="arrow" d="M25 4 44 26 32 24 34 46 H16 L18 24 6 26Z"/>
+    <path class="sheen" d="M25 8 38 24.5 31.5 23.6 25 13Z"/>
+  </g>
+</svg>

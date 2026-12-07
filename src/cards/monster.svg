@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · monster card — icon arena, danger dots, ATK/HP stat tabs -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
+     class="bgg-card bgg-card--monster" data-category="cards" data-type="monster"
+     data-title="Monster Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .body { font-size: 3.6px; }
+    .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .stat-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .danger-lbl { font-size: 2.2px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .arena { fill: var(--secondary); stroke: var(--gold); stroke-width: .55; }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .stat-tab { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .dot-on { fill: var(--gold); stroke: var(--ink); stroke-width: .3; }
+    .dot-off { fill: none; stroke: var(--ink-soft); stroke-width: .4; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <symbol id="icon-skull" viewBox="0 0 24 24">
+      <path d="M12 2c-5 0-8 3.4-8 8 0 2.6 1.2 4.4 3 5.6V19a1 1 0 0 0 1 1h2v-2.5h2V20h2a1 1 0 0 0 1-1v-3.4c1.8-1.2 3-3 3-5.6 0-4.6-3-8-8-8Z" fill="var(--primary)"/>
+      <circle cx="9" cy="10.5" r="1.8" fill="var(--secondary)"/>
+      <circle cx="15" cy="10.5" r="1.8" fill="var(--secondary)"/>
+    </symbol>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="61" height="86" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="57.4" height="82.4" rx="2"/>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="4" width="54" height="9.5" rx="1.8"/>
+    <text class="title" x="31.5" y="10.2">CRYPT HOLLOWER</text>
+  </g>
+  <g id="icon-slot" data-slot="icon">
+    <rect class="arena" x="5" y="16.5" width="53" height="26" rx="1.4"/>
+    <use href="#icon-skull" x="24" y="19.5" width="15" height="15"/>
+    <g id="danger">
+      <text class="danger-lbl" x="31.5" y="39.6">DANGER</text>
+      <circle class="dot-on" cx="25" cy="41" r="1.2"/>
+      <circle class="dot-on" cx="28.5" cy="41" r="1.2"/>
+      <circle class="dot-on" cx="32" cy="41" r="1.2"/>
+      <circle class="dot-on" cx="35.5" cy="41" r="1.2"/>
+      <circle class="dot-off" cx="39" cy="41" r="1.2"/>
+    </g>
+  </g>
+  <g id="stats">
+    <g class="stat">
+      <rect class="stat-tab" x="8" y="44" width="20" height="9" rx="1.2"/>
+      <text class="stat-lbl" x="18" y="47.6">ATTACK</text>
+      <text class="stat-val" x="18" y="51.9">7</text>
+    </g>
+    <g class="stat">
+      <rect class="stat-tab" x="35" y="44" width="20" height="9" rx="1.2"/>
+      <text class="stat-lbl" x="45" y="47.6">HEALTH</text>
+      <text class="stat-val" x="45" y="51.9">12</text>
+    </g>
+  </g>
+  <g id="text-box">
+    <rect class="panel" x="5" y="55.5" width="53" height="22" rx="1.4"/>
+    <text class="body" x="7.5" y="60.6">Ambush: when revealed, steal</text>
+    <text class="body" x="7.5" y="65.2">2 goods from the richest trader.</text>
+    <text class="flavor" x="7.5" y="73.8">"It digs where the coin sleeps."</text>
+  </g>
+  <g id="footer">
+    <text class="footer" x="31.5" y="81.4">MATTERS OF THE REALM · 074</text>
+  </g>
+</svg>

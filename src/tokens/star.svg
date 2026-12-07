@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · victory star marker (20x20). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="20mm" height="20mm"
+     class="bgg-token bgg-token--star" data-category="tokens" data-type="star-marker"
+     data-title="Victory Star" data-size="20mm" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    .star { fill: var(--gold); stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; }
+    .glow { fill: var(--gold); opacity: .25; }
+    .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="star">
+    <ellipse class="shadow" cx="25" cy="46" rx="16" ry="2.4"/>
+    <circle class="glow" cx="25" cy="25" r="21"/>
+    <path class="star" d="M25 3 30.6 17.4 45.8 18.1 33.9 27.9 38.8 43 25 34.2 11.2 43 16.1 27.9 4.2 18.1 19.4 17.4Z"/>
+  </g>
+</svg>

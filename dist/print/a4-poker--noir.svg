@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · GENERATED · A4 9-up poker sheet · theme: Noir Crimson · 1 unit = 1 mm.
+     Print at 100% (no "fit to page"), then cut along dashed trim outlines. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
+     class="bgg-sheet" data-category="print" data-type="a4-cards"
+     data-title="A4 Card Sheet" data-debug="off">
+  <style>
+    .page { fill:#ffffff; stroke:#cccccc; stroke-width:.4 }
+    .trim { fill:none; stroke:#e0504a; stroke-width:.3; stroke-dasharray:2 1.2 }
+    .mark { stroke:#333333; stroke-width:.3 }
+    .lbl  { font-family:'Segoe UI', Arial, sans-serif; font-size:3.4px; fill:#777777 }
+  </style>
+  <rect class="page" x="0" y="0" width="210" height="297"/>
+  <g id="cards">
+  <g id="cell-0" data-asset="action--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.50" width="63" height="88" class="action--noir bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .action--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .action--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .action--noir .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+    .action--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .action--noir .body { font-size: 3.6px; }
+    .action--noir .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .action--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .action--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .action--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .action--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .action--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .action--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .action--noir .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
+    .action--noir .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .action--noir.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <symbol id="icon-bolt--action--noir--inst0" viewBox="0 0 24 24">
+      <path fill="var(--gold)" d="M13.5 2 5 13.5h5L9 22l8.5-11.5H12Z"/>
+    </symbol>
+    <symbol id="cost-gem--action--noir--inst0" viewBox="0 0 24 24">
+      <path fill="var(--primary)" stroke="var(--gold)" stroke-width="1.4" d="M12 1.5 21.5 7v10L12 22.5 2.5 17V7Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--action--noir--inst0">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--action--noir--inst0">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="36.5" y="10.2" class="title">LIGHTNING STRIKE</text>
+  </g>
+  <g id="cost--action--noir--inst0">
+    <use width="11.5" height="11.5" x="3.2" y="2.8" href="#cost-gem--action--noir--inst0"/>
+    <text x="9" y="10.3" class="cost">2</text>
+  </g>
+  <g id="icon-slot--action--noir--inst0" data-slot="icon">
+    <circle cx="31.5" cy="30" r="11.5" class="medallion"/>
+    <use width="14" height="14" x="24.5" y="23" href="#icon-bolt--action--noir--inst0"/>
+  </g>
+  <g id="type-strip--action--noir--inst0">
+    <rect width="29" height="5.4" x="17" y="41" class="strip" rx="2.7"/>
+    <text x="31.5" y="44.6" class="type-label">ACTION</text>
+  </g>
+  <g id="text-box--action--noir--inst0">
+    <rect width="53" height="29" x="5" y="48.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="54" class="body">Deal 3 damage to any target.</text>
+    <text x="7.5" y="58.8" class="body">If it is a unit, it cannot</text>
+    <text x="7.5" y="63.6" class="body">counterattack this turn.</text>
+    <text x="7.5" y="72.6" class="flavor">&quot;Before they hear you coming.&quot;</text>
+  </g>
+  <text id="footer--action--noir--inst0" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 047</text>
+</svg>
+
+  </g>
+  <g id="cell-1" data-asset="building--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.50" width="63" height="88" class="building--noir bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .building--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .building--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .building--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .building--noir .body { font-size: 3.6px; }
+    .building--noir .income { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; fill: var(--on-primary); text-anchor: middle; }
+    .building--noir .cap { font-size: 2.4px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: end; }
+    .building--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .building--noir .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .building--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .building--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .building--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .building--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .building--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .building--noir .art { fill: url(#art-bg--building--noir--inst1); stroke: var(--ink); stroke-width: .55; }
+    .building--noir .pip { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .building--noir .pip-off { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--building--noir--inst1" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="icon-hall--building--noir--inst1" viewBox="0 0 24 24">
+      <path fill="var(--primary)" d="m12 2 9 6H3Z"/>
+      <path fill="var(--primary-2)" d="M5 9h14v10H5Z"/>
+      <path fill="var(--secondary)" d="M10 12h4v7h-4Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--building--noir--inst1">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--building--noir--inst1">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">MERCHANT HALL</text>
+  </g>
+  <g id="art-slot--building--noir--inst1" data-slot="art">
+    <rect width="53" height="24" x="5" y="16.5" class="art" rx="1.4"/>
+    <use width="19" height="19" x="22" y="19" href="#icon-hall--building--noir--inst1"/>
+  </g>
+  <g id="capacity--building--noir--inst1" data-slot="capacity">
+    <text x="58" y="44.6" class="cap">CAPACITY</text>
+    <circle cx="43" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="47.6" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="52.2" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="56.8" cy="47.5" r="1.7" class="pip-off"/>
+  </g>
+  <g id="type-strip--building--noir--inst1">
+    <rect width="33" height="5.4" x="15" y="50.5" class="strip" rx="2.7"/>
+    <text x="31.5" y="54.1" class="type-label">BUILDING</text>
+  </g>
+  <g id="text-box--building--noir--inst1">
+    <rect width="53" height="19.5" x="5" y="58" class="panel" rx="1.4"/>
+    <text x="7.5" y="63" class="body">Place a worker to trade:</text>
+    <text x="7.5" y="67.6" class="body">each unused capacity is</text>
+    <text x="7.5" y="72.2" class="body">one extra good at round end.</text>
+  </g>
+  <text id="footer--building--noir--inst1" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 052</text>
+</svg>
+
+  </g>
+  <g id="cell-2" data-asset="character--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.50" width="63" height="88" class="character--noir bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .character--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .character--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
+    .character--noir .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--noir .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--noir .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .character--noir .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
+    .character--noir .body { font-size: 3.6px; }
+    .character--noir .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
+    .character--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--noir .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .character--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .character--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .character--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .character--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .character--noir .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
+    .character--noir .art { fill: url(#art-bg--character--noir--inst2); stroke: var(--ink); stroke-width: .55; }
+    .character--noir .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .character--noir.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--character--noir--inst2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <rect id="card-face--character--noir--inst2" width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+  <g id="art-slot--character--noir--inst2" data-slot="portrait">
+    <rect width="56" height="34" x="3.5" y="3.5" class="art" rx="1.4"/>
+    <text x="31.5" y="21.5" class="hint">PORTRAIT</text>
+  </g>
+  <g id="title-band--character--noir--inst2">
+    <rect width="54" height="9" x="4.5" y="33" class="banner" rx="1.8"/>
+    <text x="29" y="38.9" class="title">SIR ALDRIC</text>
+  </g>
+  <g id="faction--character--noir--inst2">
+    <circle cx="53.5" cy="37.5" r="4.2" fill="var(--secondary)" stroke="var(--gold)" stroke-width=".5"/>
+    <text x="53.5" y="39" class="faction">A</text>
+  </g>
+  <g id="stats--character--noir--inst2">
+    <g class="stat">
+      <rect width="16" height="9.5" x="5" y="44" class="stat-box" rx="1.2"/>
+      <text x="13" y="47.4" class="stat-label">ATTACK</text>
+      <text x="13" y="52.2" class="stat-value">4</text>
+    </g>
+    <g class="stat">
+      <rect width="16" height="9.5" x="23.5" y="44" class="stat-box" rx="1.2"/>
+      <text x="31.5" y="47.4" class="stat-label">DEFENSE</text>
+      <text x="31.5" y="52.2" class="stat-value">6</text>
+    </g>
+    <g class="stat">
+      <rect width="16" height="9.5" x="42" y="44" class="stat-box" rx="1.2"/>
+      <text x="50" y="47.4" class="stat-label">HEALTH</text>
+      <text x="50" y="52.2" class="stat-value">8</text>
+    </g>
+  </g>
+  <text id="type-strip--character--noir--inst2" x="31.5" y="57" class="type-label">— KNIGHT UNIT —</text>
+  <g id="text-box--character--noir--inst2">
+    <rect width="53" height="20.5" x="5" y="58.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="63.4" class="body">Rally: give an adjacent unit</text>
+    <text x="7.5" y="68" class="body">+2 defense until end of turn.</text>
+    <text x="7.5" y="76" class="flavor">&quot;Steel and patience.&quot;</text>
+  </g>
+  <text id="footer--character--noir--inst2" x="31.5" y="82.4" class="footer">MATTERS OF THE REALM · 003</text>
+</svg>
+
+  </g>
+  <g id="cell-3" data-asset="equipment--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.50" width="63" height="88" class="equipment--noir bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .equipment--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .equipment--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .equipment--noir .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+    .equipment--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .equipment--noir .body { font-size: 3.6px; }
+    .equipment--noir .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .equipment--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .equipment--noir .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .equipment--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .equipment--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .equipment--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .equipment--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .equipment--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .equipment--noir .art { fill: url(#art-bg--equipment--noir--inst3); stroke: var(--ink); stroke-width: .55; }
+    .equipment--noir .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .equipment--noir .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
+    .equipment--noir .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .equipment--noir .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+    .equipment--noir .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .equipment--noir.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--equipment--noir--inst3" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="cost-gem--equipment--noir--inst3" viewBox="0 0 24 24">
+      <path fill="var(--primary)" stroke="var(--gold)" stroke-width="1.4" d="M12 1.5 21.5 7v10L12 22.5 2.5 17V7Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--equipment--noir--inst3">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--equipment--noir--inst3">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="36.5" y="10.2" class="title">OAKEN BUCKLER</text>
+  </g>
+  <g id="cost--equipment--noir--inst3">
+    <use width="11.5" height="11.5" x="3.2" y="2.8" href="#cost-gem--equipment--noir--inst3"/>
+    <text x="9" y="10.3" class="cost">3</text>
+  </g>
+  <g id="art-slot--equipment--noir--inst3" data-slot="art">
+    <rect width="53" height="24" x="5" y="16.5" class="art" rx="1.4"/>
+    <text x="31.5" y="29.6" class="hint">ARTWORK</text>
+  </g>
+  <g id="slot-row--equipment--noir--inst3" data-slot="equip-slots">
+    <rect width="6.5" height="6.5" x="5" y="43" class="slot-icon" rx="1.2"/>
+    <text x="8.25" y="47.6" class="slot-letter">H</text>
+    <rect width="6.5" height="6.5" x="13" y="43" class="slot-icon" rx="1.2"/>
+    <text x="16.25" y="47.6" class="slot-letter">O</text>
+    <rect width="6.5" height="6.5" x="21" y="43" class="slot-icon" rx="1.2"/>
+    <text x="24.25" y="47.6" class="slot-letter">F</text>
+  </g>
+  <g id="durability--equipment--noir--inst3">
+    <circle cx="44" cy="46.2" r="1.9" class="pip-full"/>
+    <circle cx="49" cy="46.2" r="1.9" class="pip-full"/>
+    <circle cx="54" cy="46.2" r="1.9" class="pip-full"/>
+    <circle cx="59" cy="46.2" r="1.9" class="pip-lost"/>
+  </g>
+  <g id="type-strip--equipment--noir--inst3">
+    <rect width="34" height="5.4" x="14.5" y="51.5" class="strip" rx="2.7"/>
+    <text x="31.5" y="55.1" class="type-label">EQUIPMENT</text>
+  </g>
+  <g id="text-box--equipment--noir--inst3">
+    <rect width="53" height="19.5" x="5" y="58.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="63.4" class="body">Equip: +2 defense while this</text>
+    <text x="7.5" y="68" class="body">item has at least 1 durability.</text>
+    <text x="7.5" y="75.6" class="flavor">&quot;Not pretty. Effective.&quot;</text>
+  </g>
+  <text id="footer--equipment--noir--inst3" x="31.5" y="82" class="footer">MATTERS OF THE REALM · 021</text>
+</svg>
+
+  </g>
+  <g id="cell-4" data-asset="event--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.50" width="63" height="88" class="event--noir bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .event--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .event--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .event--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .event--noir .body { font-size: 3.6px; }
+    .event--noir .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .event--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .event--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .event--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .event--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .event--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .event--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .event--noir .medallion { fill: var(--secondary); stroke: var(--gold); stroke-width: .8; }
+    .event--noir .icon { fill: var(--primary); }
+  </style>
+  <defs>
+    <symbol id="icon-hourglass--event--noir--inst4" viewBox="0 0 24 24">
+      <path fill="var(--icon, var(--primary))" stroke="var(--gold)" stroke-width=".8" d="M6 2h12v4l-5 6 5 6v4H6v-4l5-6-5-6Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--event--noir--inst4">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--event--noir--inst4">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">CARAVAN ARRIVES</text>
+  </g>
+  <g id="icon-slot--event--noir--inst4" data-slot="icon">
+    <circle cx="31.5" cy="28.5" r="12" class="medallion"/>
+    <use width="14" height="14" x="24.5" y="21.5" href="#icon-hourglass--event--noir--inst4"/>
+  </g>
+  <g id="type-strip--event--noir--inst4">
+    <rect width="23" height="5.4" x="20" y="42.5" class="strip" rx="2.7"/>
+    <text x="31.5" y="46.1" class="type-label">EVENT</text>
+  </g>
+  <g id="text-box--event--noir--inst4">
+    <rect width="53" height="27.5" x="5" y="50" class="panel" rx="1.4"/>
+    <text x="7.5" y="55.4" class="body">All players gain 1 trade good.</text>
+    <text x="7.5" y="60.2" class="body">Then, the active player draws</text>
+    <text x="7.5" y="65" class="body">and discards one card.</text>
+    <text x="7.5" y="73" class="flavor">&quot;Dust, spices, and rumors.&quot;</text>
+  </g>
+  <text id="footer--event--noir--inst4" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 061</text>
+</svg>
+
+  </g>
+  <g id="cell-5" data-asset="monster--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.50" width="63" height="88" class="monster--noir bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .monster--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .monster--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .monster--noir .body { font-size: 3.6px; }
+    .monster--noir .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .monster--noir .stat-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--noir .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .monster--noir .danger-lbl { font-size: 2.2px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .monster--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .monster--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .monster--noir .arena { fill: var(--secondary); stroke: var(--gold); stroke-width: .55; }
+    .monster--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .monster--noir .stat-tab { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .monster--noir .dot-on { fill: var(--gold); stroke: var(--ink); stroke-width: .3; }
+    .monster--noir .dot-off { fill: none; stroke: var(--ink-soft); stroke-width: .4; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <symbol id="icon-skull--monster--noir--inst5" viewBox="0 0 24 24">
+      <path fill="var(--primary)" d="M12 2c-5 0-8 3.4-8 8 0 2.6 1.2 4.4 3 5.6V19a1 1 0 0 0 1 1h2v-2.5h2V20h2a1 1 0 0 0 1-1v-3.4c1.8-1.2 3-3 3-5.6 0-4.6-3-8-8-8Z"/>
+      <circle cx="9" cy="10.5" r="1.8" fill="var(--secondary)"/>
+      <circle cx="15" cy="10.5" r="1.8" fill="var(--secondary)"/>
+    </symbol>
+  </defs>
+  <g id="card-face--monster--noir--inst5">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--monster--noir--inst5">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">CRYPT HOLLOWER</text>
+  </g>
+  <g id="icon-slot--monster--noir--inst5" data-slot="icon">
+    <rect width="53" height="26" x="5" y="16.5" class="arena" rx="1.4"/>
+    <use width="15" height="15" x="24" y="19.5" href="#icon-skull--monster--noir--inst5"/>
+    <g id="danger--monster--noir--inst5">
+      <text x="31.5" y="39.6" class="danger-lbl">DANGER</text>
+      <circle cx="25" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="28.5" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="32" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="35.5" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="39" cy="41" r="1.2" class="dot-off"/>
+    </g>
+  </g>
+  <g id="stats--monster--noir--inst5">
+    <g class="stat">
+      <rect width="20" height="9" x="8" y="44" class="stat-tab" rx="1.2"/>
+      <text x="18" y="47.6" class="stat-lbl">ATTACK</text>
+      <text x="18" y="51.9" class="stat-val">7</text>
+    </g>
+    <g class="stat">
+      <rect width="20" height="9" x="35" y="44" class="stat-tab" rx="1.2"/>
+      <text x="45" y="47.6" class="stat-lbl">HEALTH</text>
+      <text x="45" y="51.9" class="stat-val">12</text>
+    </g>
+  </g>
+  <g id="text-box--monster--noir--inst5">
+    <rect width="53" height="22" x="5" y="55.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="60.6" class="body">Ambush: when revealed, steal</text>
+    <text x="7.5" y="65.2" class="body">2 goods from the richest trader.</text>
+    <text x="7.5" y="73.8" class="flavor">&quot;It digs where the coin sleeps.&quot;</text>
+  </g>
+  <text id="footer--monster--noir--inst5" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 074</text>
+</svg>
+
+  </g>
+  <g id="cell-6" data-asset="objective--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.50" width="63" height="88" class="objective--noir bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .objective--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .objective--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .objective--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .objective--noir .body { font-size: 3.6px; }
+    .objective--noir .value { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .objective--noir .value-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .objective--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .objective--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .objective--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .objective--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .objective--noir .check { fill: var(--paper); stroke: var(--ink); stroke-width: .5; }
+    .objective--noir .reward { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+  </style>
+  <g id="card-face--objective--noir--inst6">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--objective--noir--inst6">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">UNITE THE GUILDS</text>
+  </g>
+  <g id="reward--objective--noir--inst6">
+    <rect width="18" height="16" x="40" y="16.5" class="reward" rx="1.6"/>
+    <text x="49" y="26.4" class="value">10</text>
+    <text x="49" y="30.4" class="value-lbl">POINTS</text>
+  </g>
+  <g id="checklist--objective--noir--inst6" data-slot="progress">
+    <rect width="32" height="40.5" x="5" y="16.5" class="panel" rx="1.4"/>
+    <circle cx="9.5" cy="22" r="2" class="check"/>
+    <text x="13.5" y="23.2" class="body">Trade 3 times</text>
+    <circle cx="9.5" cy="31.5" r="2" class="check"/>
+    <text x="13.5" y="32.7" class="body">Build 2 halls</text>
+    <circle cx="9.5" cy="41" r="2" class="check"/>
+    <text x="13.5" y="42.2" class="body">Ally 2 guilds</text>
+    <circle cx="9.5" cy="50.5" r="2" class="check"/>
+    <text x="13.5" y="51.7" class="body">End of round 6</text>
+  </g>
+  <g id="text-box--objective--noir--inst6">
+    <rect width="53" height="18" x="5" y="59.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="64.6" class="body">Score when all four conditions</text>
+    <text x="7.5" y="69.2" class="body">are met; partial progress scores 0.</text>
+  </g>
+  <text id="footer--objective--noir--inst6" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 088</text>
+</svg>
+
+  </g>
+  <g id="cell-7" data-asset="reference--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.50" width="63" height="88" class="reference--noir bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .reference--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .reference--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .reference--noir .sec { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: .55px; fill: var(--on-primary); text-anchor: middle; }
+    .reference--noir .row { font-size: 3.1px; }
+    .reference--noir .row-hd { font-size: 3.1px; font-weight: 700; }
+    .reference--noir .val { font-size: 3.1px; text-anchor: end; }
+    .reference--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .reference--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .reference--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .reference--noir .sechead { fill: var(--primary-2); }
+    .reference--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .reference--noir .zebra { fill: var(--secondary); opacity: .35; }
+    .reference--noir .rule { stroke: var(--ink-soft); stroke-width: .25; stroke-dasharray: 1 .6; }
+  </style>
+  <rect id="card-face--reference--noir--inst7" width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+  <g id="title-band--reference--noir--inst7">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">TURN PHASES</text>
+  </g>
+  <g id="section-1--reference--noir--inst7">
+    <rect width="53" height="5" x="5" y="16.5" class="sechead" rx="1.2"/>
+    <text x="31.5" y="20" class="sec">DRAW · TRADE · BUILD</text>
+    <rect width="53" height="24" x="5" y="22.6" class="panel" rx="1.2"/>
+    <path d="M5.6 27h51.8v4.4H5.6z" class="zebra"/>
+    <path d="M5.6 36.2h51.8v4.4H5.6z" class="zebra"/>
+    <text x="7.5" y="25.8" class="row-hd">1. Draw</text>
+    <text x="20" y="25.8" class="row">hand to 5; reveal event</text>
+    <text x="7.5" y="30.4" class="row-hd">2. Trade</text>
+    <text x="20" y="30.4" class="row">1 good per hall built</text>
+    <text x="7.5" y="35" class="row-hd">3. Build</text>
+    <text x="20" y="35" class="row">pay costs left to right</text>
+    <text x="7.5" y="39.6" class="row-hd">4. Workers</text>
+    <text x="20" y="39.6" class="row">place or advance one</text>
+    <text x="7.5" y="44.2" class="row-hd">5. Upkeep</text>
+    <text x="20" y="44.2" class="row">discard above limit 7</text>
+  </g>
+  <g id="section-2--reference--noir--inst7">
+    <rect width="53" height="5" x="5" y="49" class="sechead" rx="1.2"/>
+    <text x="31.5" y="52.5" class="sec">COST SHORTHAND</text>
+    <rect width="53" height="19.5" x="5" y="55.1" class="panel" rx="1.2"/>
+    <text x="7.5" y="59.3" class="row-hd">W wood</text>
+    <text x="56" y="59.3" class="val">brown cube</text>
+    <text x="7.5" y="63.7" class="row-hd">S stone</text>
+    <text x="56" y="63.7" class="val">grey cube</text>
+    <text x="7.5" y="68.1" class="row-hd">G gold</text>
+    <text x="56" y="68.1" class="val">coin token</text>
+    <path d="M6 70.8h51" class="rule"/>
+    <text x="7.5" y="73.6" class="row">X = any good   /2 = twice</text>
+  </g>
+  <text id="footer--reference--noir--inst7" x="31.5" y="79.4" class="footer">KEEP FACE-UP · ALL PLAYERS</text>
+</svg>
+
+  </g>
+  <g id="cell-8" data-asset="resource--noir">
+<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.50" width="63" height="88" class="resource--noir bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .resource--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .resource--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .resource--noir .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+    .resource--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .resource--noir .body { font-size: 3.6px; }
+    .resource--noir .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .resource--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .resource--noir .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .resource--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .resource--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .resource--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .resource--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .resource--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .resource--noir .art { fill: url(#art-bg--resource--noir--inst8); stroke: var(--ink); stroke-width: .55; }
+    .resource--noir .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .resource--noir.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--resource--noir--inst8" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="cost-gem--resource--noir--inst8" viewBox="0 0 24 24">
+      <path fill="var(--primary)" stroke="var(--gold)" stroke-width="1.4" d="M12 1.5 21.5 7v10L12 22.5 2.5 17V7Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--resource--noir--inst8">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--resource--noir--inst8">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="36.5" y="10.2" class="title">GOLD MINE</text>
+  </g>
+  <g id="cost--resource--noir--inst8">
+    <use width="11.5" height="11.5" x="3.2" y="2.8" href="#cost-gem--resource--noir--inst8"/>
+    <text x="9" y="10.3" class="cost">4</text>
+  </g>
+  <g id="art-slot--resource--noir--inst8" data-slot="art">
+    <rect width="53" height="30" x="5" y="16.5" class="art" rx="1.4"/>
+    <text x="31.5" y="32.8" class="hint">ARTWORK</text>
+  </g>
+  <g id="type-strip--resource--noir--inst8">
+    <rect width="31" height="5.4" x="16" y="45.6" class="strip" rx="2.7"/>
+    <text x="31.5" y="49.2" class="type-label">RESOURCE</text>
+  </g>
+  <g id="text-box--resource--noir--inst8">
+    <rect width="53" height="24" x="5" y="53" class="panel" rx="1.4"/>
+    <text x="7.5" y="58.8" class="body">When revealed, gain 2 gold</text>
+    <text x="7.5" y="63.6" class="body">tokens and draw one card.</text>
+    <text x="7.5" y="73" class="flavor">&quot;Riches have a price.&quot;</text>
+  </g>
+  <text id="footer--resource--noir--inst8" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 012</text>
+</svg>
+
+  </g>
+  </g>
+  <g id="trim-lines">
+    <rect class="trim" x="6.50" y="12.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="73.50" y="12.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="140.50" y="12.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="6.50" y="104.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="73.50" y="104.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="140.50" y="104.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="6.50" y="196.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="73.50" y="196.50" width="63" height="88" rx="3"/>
+    <rect class="trim" x="140.50" y="196.50" width="63" height="88" rx="3"/>
+  </g>
+  <g id="crop-marks">
+    <line class="mark" x1="2.80" y1="11.30" x2="5.30" y2="11.30"/>
+    <line class="mark" x1="5.30" y1="8.80" x2="5.30" y2="11.30"/>
+    <line class="mark" x1="70.70" y1="11.30" x2="73.20" y2="11.30"/>
+    <line class="mark" x1="70.70" y1="8.80" x2="70.70" y2="11.30"/>
+    <line class="mark" x1="2.80" y1="101.70" x2="5.30" y2="101.70"/>
+    <line class="mark" x1="5.30" y1="101.70" x2="5.30" y2="104.20"/>
+    <line class="mark" x1="70.70" y1="101.70" x2="73.20" y2="101.70"/>
+    <line class="mark" x1="70.70" y1="101.70" x2="70.70" y2="104.20"/>
+    <line class="mark" x1="69.80" y1="11.30" x2="72.30" y2="11.30"/>
+    <line class="mark" x1="72.30" y1="8.80" x2="72.30" y2="11.30"/>
+    <line class="mark" x1="137.70" y1="11.30" x2="140.20" y2="11.30"/>
+    <line class="mark" x1="137.70" y1="8.80" x2="137.70" y2="11.30"/>
+    <line class="mark" x1="69.80" y1="101.70" x2="72.30" y2="101.70"/>
+    <line class="mark" x1="72.30" y1="101.70" x2="72.30" y2="104.20"/>
+    <line class="mark" x1="137.70" y1="101.70" x2="140.20" y2="101.70"/>
+    <line class="mark" x1="137.70" y1="101.70" x2="137.70" y2="104.20"/>
+    <line class="mark" x1="136.80" y1="11.30" x2="139.30" y2="11.30"/>
+    <line class="mark" x1="139.30" y1="8.80" x2="139.30" y2="11.30"/>
+    <line class="mark" x1="204.70" y1="11.30" x2="207.20" y2="11.30"/>
+    <line class="mark" x1="204.70" y1="8.80" x2="204.70" y2="11.30"/>
+    <line class="mark" x1="136.80" y1="101.70" x2="139.30" y2="101.70"/>
+    <line class="mark" x1="139.30" y1="101.70" x2="139.30" y2="104.20"/>
+    <line class="mark" x1="204.70" y1="101.70" x2="207.20" y2="101.70"/>
+    <line class="mark" x1="204.70" y1="101.70" x2="204.70" y2="104.20"/>
+    <line class="mark" x1="2.80" y1="103.30" x2="5.30" y2="103.30"/>
+    <line class="mark" x1="5.30" y1="100.80" x2="5.30" y2="103.30"/>
+    <line class="mark" x1="70.70" y1="103.30" x2="73.20" y2="103.30"/>
+    <line class="mark" x1="70.70" y1="100.80" x2="70.70" y2="103.30"/>
+    <line class="mark" x1="2.80" y1="193.70" x2="5.30" y2="193.70"/>
+    <line class="mark" x1="5.30" y1="193.70" x2="5.30" y2="196.20"/>
+    <line class="mark" x1="70.70" y1="193.70" x2="73.20" y2="193.70"/>
+    <line class="mark" x1="70.70" y1="193.70" x2="70.70" y2="196.20"/>
+    <line class="mark" x1="69.80" y1="103.30" x2="72.30" y2="103.30"/>
+    <line class="mark" x1="72.30" y1="100.80" x2="72.30" y2="103.30"/>
+    <line class="mark" x1="137.70" y1="103.30" x2="140.20" y2="103.30"/>
+    <line class="mark" x1="137.70" y1="100.80" x2="137.70" y2="103.30"/>
+    <line class="mark" x1="69.80" y1="193.70" x2="72.30" y2="193.70"/>
+    <line class="mark" x1="72.30" y1="193.70" x2="72.30" y2="196.20"/>
+    <line class="mark" x1="137.70" y1="193.70" x2="140.20" y2="193.70"/>
+    <line class="mark" x1="137.70" y1="193.70" x2="137.70" y2="196.20"/>
+    <line class="mark" x1="136.80" y1="103.30" x2="139.30" y2="103.30"/>
+    <line class="mark" x1="139.30" y1="100.80" x2="139.30" y2="103.30"/>
+    <line class="mark" x1="204.70" y1="103.30" x2="207.20" y2="103.30"/>
+    <line class="mark" x1="204.70" y1="100.80" x2="204.70" y2="103.30"/>
+    <line class="mark" x1="136.80" y1="193.70" x2="139.30" y2="193.70"/>
+    <line class="mark" x1="139.30" y1="193.70" x2="139.30" y2="196.20"/>
+    <line class="mark" x1="204.70" y1="193.70" x2="207.20" y2="193.70"/>
+    <line class="mark" x1="204.70" y1="193.70" x2="204.70" y2="196.20"/>
+    <line class="mark" x1="2.80" y1="195.30" x2="5.30" y2="195.30"/>
+    <line class="mark" x1="5.30" y1="192.80" x2="5.30" y2="195.30"/>
+    <line class="mark" x1="70.70" y1="195.30" x2="73.20" y2="195.30"/>
+    <line class="mark" x1="70.70" y1="192.80" x2="70.70" y2="195.30"/>
+    <line class="mark" x1="2.80" y1="285.70" x2="5.30" y2="285.70"/>
+    <line class="mark" x1="5.30" y1="285.70" x2="5.30" y2="288.20"/>
+    <line class="mark" x1="70.70" y1="285.70" x2="73.20" y2="285.70"/>
+    <line class="mark" x1="70.70" y1="285.70" x2="70.70" y2="288.20"/>
+    <line class="mark" x1="69.80" y1="195.30" x2="72.30" y2="195.30"/>
+    <line class="mark" x1="72.30" y1="192.80" x2="72.30" y2="195.30"/>
+    <line class="mark" x1="137.70" y1="195.30" x2="140.20" y2="195.30"/>
+    <line class="mark" x1="137.70" y1="192.80" x2="137.70" y2="195.30"/>
+    <line class="mark" x1="69.80" y1="285.70" x2="72.30" y2="285.70"/>
+    <line class="mark" x1="72.30" y1="285.70" x2="72.30" y2="288.20"/>
+    <line class="mark" x1="137.70" y1="285.70" x2="140.20" y2="285.70"/>
+    <line class="mark" x1="137.70" y1="285.70" x2="137.70" y2="288.20"/>
+    <line class="mark" x1="136.80" y1="195.30" x2="139.30" y2="195.30"/>
+    <line class="mark" x1="139.30" y1="192.80" x2="139.30" y2="195.30"/>
+    <line class="mark" x1="204.70" y1="195.30" x2="207.20" y2="195.30"/>
+    <line class="mark" x1="204.70" y1="192.80" x2="204.70" y2="195.30"/>
+    <line class="mark" x1="136.80" y1="285.70" x2="139.30" y2="285.70"/>
+    <line class="mark" x1="139.30" y1="285.70" x2="139.30" y2="288.20"/>
+    <line class="mark" x1="204.70" y1="285.70" x2="207.20" y2="285.70"/>
+    <line class="mark" x1="204.70" y1="285.70" x2="204.70" y2="288.20"/>
+  </g>
+  <text class="lbl" x="6.5" y="291.5">board-game-props · Noir Crimson · 9-up 63x88 mm · print at 100% · cut along dashed trim</text>
+</svg>

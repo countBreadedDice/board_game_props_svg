@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .character--minimal text { font-family: var(--font-body); fill: var(--ink); }
     .character--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
@@ -17,7 +17,7 @@
     .character--minimal .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
     .character--minimal .art { fill: url(#art-bg--character--minimal); stroke: var(--ink); stroke-width: .55; }
     .character--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .character--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .character--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--character--minimal" x1="0" x2="0" y1="0" y2="1">

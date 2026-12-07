@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-2--dark-fantasy bgg-die bgg-die--face-2" data-category="dice" data-size="20mm" data-title="Die Face 2" data-type="die-face-2" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 40 40">
+  <style>
+    .face-2--dark-fantasy .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-2--dark-fantasy .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-2--dark-fantasy" r="3"/>
+  </defs>
+  <g id="die-face--face-2--dark-fantasy">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="11" class="pip" href="#pip--face-2--dark-fantasy"/>
+    <use x="29" y="29" class="pip" href="#pip--face-2--dark-fantasy"/>
+  </g>
+</svg>

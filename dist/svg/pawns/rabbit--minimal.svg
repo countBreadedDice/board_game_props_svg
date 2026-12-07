@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="rabbit--minimal bgg-pawn bgg-pawn--rabbit" data-category="pawns" data-debug="off" data-size="20mm" data-title="Rabbit Pawn" data-type="rabbit" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  <style>
+    .rabbit--minimal .body { fill: var(--primary); }
+    .rabbit--minimal .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="rabbit--rabbit--minimal">
+    <ellipse cx="50" cy="94" class="shade" rx="24" ry="4"/>
+    <g class="body">
+      <ellipse id="ear-left--rabbit--minimal" cx="41" cy="16" rx="6.5" ry="16" transform="rotate(-8 41 16)"/>
+      <ellipse id="ear-right--rabbit--minimal" cx="57" cy="15" rx="6.5" ry="17" transform="rotate(6 57 15)"/>
+      <circle id="head--rabbit--minimal" cx="50" cy="38" r="12"/>
+      <ellipse id="haunch--rabbit--minimal" cx="55" cy="68" rx="20" ry="16"/>
+      <ellipse id="chest--rabbit--minimal" cx="42" cy="58" rx="11" ry="13"/>
+      <circle id="tail--rabbit--minimal" cx="73" cy="72" r="6"/>
+      <rect id="foot--rabbit--minimal" width="26" height="9" x="30" y="76" rx="4.5"/>
+    </g>
+  </g>
+</svg>

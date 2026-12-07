@@ -117,17 +117,30 @@ dependency-free JS.
 
 ## What's in the library
 
-| Category | Props | Themes |
-|---|---|---|
-| Cards | resource, action, character, equipment, card back | 6 |
-| Dice | isometric d6 + **baked 3D perspective renders (d4/d8/d12/d20)** + true-scale paper nets d4–d20 | 6 |
-| Pawns | meeple | 6 |
-| Tokens | currency chip | 6 |
-| Animated | chip bob, d6 tumble spinner, cost-gem pulse — CSS-animated, reduced-motion + print gated | 6 |
-| Boards | generated 8×6 hex-grid | 6 |
-| Print | **A4 9-up imposition sheets** with trim outlines + crop marks | 6 |
+**~500 SVG assets · 6 themes · 83 registry components · 4 print-sheet families.**
+
+| Category | Props |
+|---|---|
+| Cards (portrait) | resource, action, character, equipment, event, objective, monster, building, reference, rules + card back — each in **poker 63×88, bridge 57×80, jumbo 88×122** (auto-scaled family; back also fits mini/tarot) |
+| Cards (landscape) | scene, duel (Top-Trumps style stat card), mission banner + landscape back — **landscape 88×63 and bridge-landscape 80×57** |
+| Cards (native) | mystic (**tarot 70×120**, arch composition) and mini resource card (**44×67**, drawn for its size, not squished) |
+| Dice | isometric d4/d6/d8, flat die faces 1–6 (UI/print), true-scale paper nets d4–d20 + d6, baked 3D perspective renders d4/d8/d12/d20 |
+| Pawns | meeple, knight, rabbit, wizard, standee (cardboard miniature with base) |
+| Tokens | currency chip, gold coin, resource cube, victory star, turn-marker arrow |
+| Animated | chip bob, d6 tumble spinner, gem pulse, coin spin, card flip, marker ping |
+| Boards | hex grid 8×6, square checker grid, race track ring (28 cells), dice tray |
+| Print | A4 sheets per size family: 9-up poker, 8-up landscape, 16-up mini, 4-up tarot — trim + crop marks |
 
 Themes: Minimal Light, Dark Fantasy, B/W Print & Play, Kids Bright, Sci-Fi Neon, Noir Crimson.
+
+### How the size system works
+
+Templates declare `data-sizes="poker bridge jumbo"`. The build generates the base size
+normally, and every additional size through a **scale-group wrapper** (`rescaleSvg`) — valid
+only for near-uniform aspects (poker→bridge→jumbo differ by <1%), which is why mini and
+tarot got native templates instead of squished copies. Landscape cards are a separate
+native family (width is composition, not a rotated crop). A new card type only needs
+`data-sizes` on its root to exist across the whole portrait family.
 
 ## How customization works
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--bw-pnp bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--bw-pnp bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .resource--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
     .resource--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -15,7 +15,7 @@
     .resource--bw-pnp .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .resource--bw-pnp .art { fill: url(#art-bg--resource--bw-pnp); stroke: var(--ink); stroke-width: .55; }
     .resource--bw-pnp .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .resource--bw-pnp .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .resource--bw-pnp.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--resource--bw-pnp" x1="0" x2="0" y1="0" y2="1">

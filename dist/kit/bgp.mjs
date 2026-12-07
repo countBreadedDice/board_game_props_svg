@@ -356,7 +356,7 @@ class Bag {
 const THEMES = {"bw-pnp":{"name":"B/W Print & Play","style":{"--paper":"#ffffff","--primary":"#000000","--primary-2":"#1a1a1a","--secondary":"#f0f0f0","--ink":"#000000","--ink-soft":"#4d4d4d","--on-primary":"#ffffff","--gold":"#000000","--font-display":"Georgia, serif","--font-body":"Verdana, Arial, sans-serif"}},"dark-fantasy":{"name":"Dark Fantasy","style":{"--paper":"#241b12","--primary":"#6b4a1f","--primary-2":"#8a5f26","--secondary":"#3a2c18","--ink":"#e8dcc0","--ink-soft":"#a89873","--on-primary":"#f3e3b8","--gold":"#c9a227","--font-display":"Georgia, 'Palatino Linotype', serif","--font-body":"Georgia, serif"}},"kids":{"name":"Kids Bright","style":{"--paper":"#fffdf2","--primary":"#ff5d8f","--primary-2":"#7b5ce6","--secondary":"#ffe066","--ink":"#2d2a32","--ink-soft":"#8a8393","--on-primary":"#ffffff","--gold":"#ff9f1c","--font-display":"'Trebuchet MS', 'Comic Sans MS', sans-serif","--font-body":"Verdana, 'Segoe UI', sans-serif"}},"minimal":{"name":"Minimal Light","style":{"--paper":"#fbfaf7","--primary":"#1f2430","--primary-2":"#39415a","--secondary":"#dde7f2","--ink":"#20242c","--ink-soft":"#6b7280","--on-primary":"#f7f8fa","--gold":"#8a8f9c","--font-display":"'Trebuchet MS', 'Segoe UI', sans-serif","--font-body":"'Segoe UI', Arial, sans-serif"}},"noir":{"name":"Noir Crimson","style":{"--paper":"#18181d","--primary":"#2a2b33","--primary-2":"#3c3d49","--secondary":"#232329","--ink":"#d8d8de","--ink-soft":"#7d7e89","--on-primary":"#eaeaf0","--gold":"#b3162b","--font-display":"Georgia, 'Times New Roman', serif","--font-body":"'Courier New', monospace"}},"scifi":{"name":"Sci-Fi Neon","style":{"--paper":"#0d1526","--primary":"#152447","--primary-2":"#20335f","--secondary":"#12203c","--ink":"#a8dcff","--ink-soft":"#5f7fa6","--on-primary":"#d9f4ff","--gold":"#00e5ff","--font-display":"Bahnschrift, 'Segoe UI', sans-serif","--font-body":"'Segoe UI', sans-serif"}}};
 
 const ART = {
-  "action": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "action": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .action--minimal text { font-family: var(--font-body); fill: var(--ink); }
     .action--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -372,7 +372,7 @@ const ART = {
     .action--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .action--minimal .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
     .action--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .action--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .action--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <symbol id="icon-bolt--action--minimal" viewBox="0 0 24 24">
@@ -411,7 +411,163 @@ const ART = {
   </g>
   <text id="footer--action--minimal" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 047</text>
 </svg>`,
-  "card-back": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="card-back--minimal bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="poker" data-title="Card Back" data-type="card-back" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "banner": `<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="banner--minimal bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  <style>
+    .banner--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .banner--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); letter-spacing: .15px; text-anchor: middle; }
+    .banner--minimal .type-label { font-size: 2.6px; letter-spacing: 2px; fill: var(--on-primary); text-anchor: middle; }
+    .banner--minimal .col-hd { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: 1px; fill: var(--primary); }
+    .banner--minimal .body { font-size: 2.9px; }
+    .banner--minimal .footer { font-size: 2.2px; letter-spacing: .4px; fill: var(--ink-soft); text-anchor: middle; }
+    .banner--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .banner--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .banner--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .banner--minimal .strip { fill: var(--primary-2); }
+    .banner--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .banner--minimal .emblem { fill: var(--secondary); stroke: var(--gold); stroke-width: .6; }
+    .banner--minimal .divline { stroke: var(--ink-soft); stroke-width: .3; stroke-dasharray: 1 .8; }
+  </style>
+  <defs>
+    <symbol id="icon-flag--banner--minimal" viewBox="0 0 24 24">
+      <path stroke="var(--primary)" stroke-width="2.4" d="M5 2v20"/>
+      <path fill="var(--gold)" d="M6.5 3 19 6l-4.5 3.5L19 13 6.5 16Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--banner--minimal">
+    <rect width="86" height="61" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="82.4" height="57.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--banner--minimal">
+    <rect width="79" height="9" x="4.5" y="4.5" class="banner" rx="1.8"/>
+    <text x="44" y="10.4" class="title">THE LONG MARCH — MISSION BRIEF</text>
+  </g>
+  <g id="emblem--banner--minimal" data-slot="icon">
+    <circle cx="13" cy="28" r="7.5" class="emblem"/>
+    <use width="11" height="11" x="8" y="21.5" href="#icon-flag--banner--minimal"/>
+    <rect width="13" height="4.6" x="6.5" y="38" class="strip" rx="2.3"/>
+    <text x="13" y="41.2" class="type-label">MISSION</text>
+  </g>
+  <g id="column-1--banner--minimal">
+    <rect width="31" height="32" x="23.5" y="16.5" class="panel" rx="1.4"/>
+    <text x="25.5" y="21" class="col-hd">MOVE</text>
+    <text x="25.5" y="25.4" class="body">Cross the mountain pass</text>
+    <text x="25.5" y="29.4" class="body">before round 8.</text>
+    <text x="25.5" y="35.4" class="col-hd">SUPPLY</text>
+    <text x="25.5" y="39.8" class="body">Keep 2+ goods per unit</text>
+    <text x="25.5" y="43.8" class="body">or lose one at upkeep.</text>
+  </g>
+  <g id="column-2--banner--minimal">
+    <rect width="27" height="32" x="56.5" y="16.5" class="panel" rx="1.4"/>
+    <text x="58.5" y="21" class="col-hd">REWARD</text>
+    <text x="58.5" y="25.4" class="body">+8 score and the pass</text>
+    <text x="58.5" y="29.4" class="body">stays open for you.</text>
+    <text x="58.5" y="35.4" class="col-hd">FAIL</text>
+    <text x="58.5" y="39.8" class="body">Rivals gain a free</text>
+    <text x="58.5" y="43.8" class="body">fort in the foothills.</text>
+  </g>
+  <path d="M55.7 18.5v28" class="divline"/>
+  <g id="footer--banner--minimal">
+    <text x="44" y="54.5" class="footer">SOLO VARIANT: REDUCE SUPPLY TO 1 GOOD PER UNIT</text>
+    <text x="44" y="59" class="footer">MATTERS OF THE REALM · 118</text>
+  </g>
+</svg>`,
+  "building": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="building--minimal bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .building--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .building--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .building--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .building--minimal .body { font-size: 3.6px; }
+    .building--minimal .income { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; fill: var(--on-primary); text-anchor: middle; }
+    .building--minimal .cap { font-size: 2.4px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: end; }
+    .building--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .building--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .building--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .building--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .building--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .building--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .building--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .building--minimal .art { fill: url(#art-bg--building--minimal); stroke: var(--ink); stroke-width: .55; }
+    .building--minimal .pip { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .building--minimal .pip-off { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--building--minimal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="icon-hall--building--minimal" viewBox="0 0 24 24">
+      <path fill="var(--primary)" d="m12 2 9 6H3Z"/>
+      <path fill="var(--primary-2)" d="M5 9h14v10H5Z"/>
+      <path fill="var(--secondary)" d="M10 12h4v7h-4Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--building--minimal">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--building--minimal">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">MERCHANT HALL</text>
+  </g>
+  <g id="art-slot--building--minimal" data-slot="art">
+    <rect width="53" height="24" x="5" y="16.5" class="art" rx="1.4"/>
+    <use width="19" height="19" x="22" y="19" href="#icon-hall--building--minimal"/>
+  </g>
+  <g id="capacity--building--minimal" data-slot="capacity">
+    <text x="58" y="44.6" class="cap">CAPACITY</text>
+    <circle cx="43" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="47.6" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="52.2" cy="47.5" r="1.7" class="pip"/>
+    <circle cx="56.8" cy="47.5" r="1.7" class="pip-off"/>
+  </g>
+  <g id="type-strip--building--minimal">
+    <rect width="33" height="5.4" x="15" y="50.5" class="strip" rx="2.7"/>
+    <text x="31.5" y="54.1" class="type-label">BUILDING</text>
+  </g>
+  <g id="text-box--building--minimal">
+    <rect width="53" height="19.5" x="5" y="58" class="panel" rx="1.4"/>
+    <text x="7.5" y="63" class="body">Place a worker to trade:</text>
+    <text x="7.5" y="67.6" class="body">each unused capacity is</text>
+    <text x="7.5" y="72.2" class="body">one extra good at round end.</text>
+  </g>
+  <text id="footer--building--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 052</text>
+</svg>`,
+  "card-back-landscape": `<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="card-back-landscape--minimal bgg-card bgg-card--back-landscape" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Card Back (Landscape)" data-type="card-back-landscape" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  <style>
+    .card-back-landscape--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .card-back-landscape--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .card-back-landscape--minimal .field { fill: url(#lattice--card-back-landscape--minimal); stroke: var(--gold); stroke-width: .6; }
+    .card-back-landscape--minimal .medallion { fill: var(--primary); stroke: var(--gold); stroke-width: 1; }
+    .card-back-landscape--minimal .ring { fill: none; stroke: var(--on-primary); stroke-width: .5; stroke-dasharray: 1.6 1.1; opacity: .85; }
+    .card-back-landscape--minimal .star { fill: var(--gold); stroke: var(--on-primary); stroke-width: .4; }
+    .card-back-landscape--minimal .corner { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+  </style>
+  <defs>
+    <pattern id="lattice--card-back-landscape--minimal" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <path fill="var(--paper)" d="M0 0h7v7H0z"/>
+      <path fill="none" stroke="var(--primary-2)" stroke-width=".55" d="m3.5.8 2.7 2.7-2.7 2.7L.8 3.5Z"/>
+      <circle cx="3.5" cy="3.5" r=".7" fill="var(--gold)" opacity=".65"/>
+    </pattern>
+  </defs>
+  <g id="card-face--card-back-landscape--minimal">
+    <rect width="86" height="61" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="82.4" height="57.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <rect id="field--card-back-landscape--minimal" width="75" height="50" x="6.5" y="6.5" class="field" rx="1.8"/>
+  <g id="corner-ornaments--card-back-landscape--minimal">
+    <path d="M10 7.454 12.546 10 10 12.546 7.454 10z" class="corner"/>
+    <path d="M78 7.454 80.546 10 78 12.546 75.454 10z" class="corner"/>
+    <path d="M10 50.454 12.546 53 10 55.546 7.454 53z" class="corner"/>
+    <path d="M78 50.454 80.546 53 78 55.546 75.454 53z" class="corner"/>
+  </g>
+  <g id="medallion--card-back-landscape--minimal">
+    <circle cx="44" cy="31.5" r="12.5" class="medallion"/>
+    <circle cx="44" cy="31.5" r="9.4" class="ring"/>
+    <path d="m44 23.7 7.6 7.8-7.6 7.8-7.6-7.8Z" class="star"/>
+    <circle cx="44" cy="31.5" r="1.5" fill="var(--on-primary)"/>
+  </g>
+</svg>`,
+  "card-back": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="card-back--minimal bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .card-back--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .card-back--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
@@ -421,7 +577,7 @@ const ART = {
     .card-back--minimal .star { fill: var(--gold); stroke: var(--on-primary); stroke-width: .4; }
     .card-back--minimal .corner { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
     .card-back--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .card-back--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .card-back--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <pattern id="lattice--card-back--minimal" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
@@ -448,7 +604,7 @@ const ART = {
     <circle cx="31.5" cy="44" r="1.7" fill="var(--on-primary)"/>
   </g>
 </svg>`,
-  "character": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "character": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .character--minimal text { font-family: var(--font-body); fill: var(--ink); }
     .character--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
@@ -467,7 +623,7 @@ const ART = {
     .character--minimal .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
     .character--minimal .art { fill: url(#art-bg--character--minimal); stroke: var(--ink); stroke-width: .55; }
     .character--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .character--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .character--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--character--minimal" x1="0" x2="0" y1="0" y2="1">
@@ -514,7 +670,74 @@ const ART = {
   </g>
   <text id="footer--character--minimal" x="31.5" y="82.4" class="footer">MATTERS OF THE REALM · 003</text>
 </svg>`,
-  "equipment": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="equipment--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "duel": `<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="duel--minimal bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  <style>
+    .duel--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .duel--minimal .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }
+    .duel--minimal .epithet { font-size: 2.8px; font-style: italic; fill: var(--on-primary); opacity: .85; }
+    .duel--minimal .headline-val { font-family: var(--font-display); font-weight: 700; font-size: 9px; fill: var(--ink); text-anchor: middle; }
+    .duel--minimal .headline-lbl { font-size: 2.4px; letter-spacing: 1.1px; fill: var(--ink-soft); text-anchor: middle; }
+    .duel--minimal .stat-lbl { font-size: 3.1px; }
+    .duel--minimal .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; text-anchor: end; }
+    .duel--minimal .footer { font-size: 2.2px; letter-spacing: .4px; fill: var(--ink-soft); text-anchor: middle; }
+    .duel--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .duel--minimal .idcard { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .duel--minimal .portrait { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .duel--minimal .icon { fill: var(--primary); }
+    .duel--minimal .headbox { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .duel--minimal .row-alt { fill: var(--secondary); opacity: .4; }
+    .duel--minimal .rowline { stroke: var(--ink-soft); stroke-width: .25; }
+    .duel--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .45; }
+  </style>
+  <defs>
+    <symbol id="icon-shield--duel--minimal" viewBox="0 0 24 24">
+      <path fill="var(--primary)" stroke="var(--gold)" stroke-width=".8" d="m12 2 8 3v7c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5Z"/>
+      <path fill="var(--secondary)" d="M12 6 8 7.5V12c0 2.8 1.6 4.9 4 5.9 2.4-1 4-3.1 4-5.9V7.5Z"/>
+    </symbol>
+  </defs>
+  <rect id="card-face--duel--minimal" width="86" height="61" x="1" y="1" class="card-face" rx="3"/>
+  <g id="identity--duel--minimal">
+    <rect width="34" height="14" x="4.5" y="4.5" class="idcard" rx="1.8"/>
+    <text x="7" y="10.6" class="name">IRONSENTINEL</text>
+    <text x="7" y="15.2" class="epithet">guardian of the low gate</text>
+  </g>
+  <g id="portrait--duel--minimal" data-slot="icon">
+    <rect width="34" height="34" x="4.5" y="21" class="portrait" rx="1.6"/>
+    <use width="20" height="20" x="11.5" y="26" class="icon" href="#icon-shield--duel--minimal"/>
+    <text x="21.5" y="53" class="footer">SERIES II · 019</text>
+  </g>
+  <g id="stats--duel--minimal">
+    <rect width="41.5" height="50.5" x="42" y="4.5" class="panel" rx="1.6"/>
+    <path d="M42.8 16h39.9v8.2H42.8z" class="row-alt"/>
+    <path d="M42.8 36.8h39.9V45H42.8z" class="row-alt"/>
+    <g class="row">
+      <text x="45" y="12" class="stat-lbl">ATTACK</text>
+      <text x="79" y="12" class="stat-val">14</text>
+      <path d="M44 16h37.5" class="rowline"/>
+    </g>
+    <g class="row">
+      <text x="45" y="24" class="stat-lbl">DEFENSE</text>
+      <text x="79" y="24" class="stat-val">21</text>
+      <path d="M44 28h37.5" class="rowline"/>
+    </g>
+    <g class="row">
+      <text x="45" y="32" class="stat-lbl">SPEED</text>
+      <text x="79" y="32" class="stat-val">6</text>
+      <path d="M44 36h37.5" class="rowline"/>
+    </g>
+    <g class="row">
+      <text x="45" y="40" class="stat-lbl">WEALTH</text>
+      <text x="79" y="40" class="stat-val">11</text>
+      <path d="M44 44h37.5" class="rowline"/>
+    </g>
+    <g class="row">
+      <text x="45" y="48" class="stat-lbl">LUCK</text>
+      <text x="79" y="48" class="stat-val">9</text>
+    </g>
+  </g>
+  <text id="footer--duel--minimal" x="62.7" y="59.8" class="footer">HIGHEST STAT WINS THE DUEL</text>
+</svg>`,
+  "equipment": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="equipment--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .equipment--minimal text { font-family: var(--font-body); fill: var(--ink); }
     .equipment--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -535,7 +758,7 @@ const ART = {
     .equipment--minimal .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
     .equipment--minimal .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
     .equipment--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .equipment--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .equipment--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--equipment--minimal" x1="0" x2="0" y1="0" y2="1">
@@ -588,7 +811,298 @@ const ART = {
   </g>
   <text id="footer--equipment--minimal" x="31.5" y="82" class="footer">MATTERS OF THE REALM · 021</text>
 </svg>`,
-  "resource": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--minimal bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "event": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="event--minimal bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .event--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .event--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .event--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .event--minimal .body { font-size: 3.6px; }
+    .event--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .event--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .event--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .event--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .event--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .event--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .event--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .event--minimal .medallion { fill: var(--secondary); stroke: var(--gold); stroke-width: .8; }
+    .event--minimal .icon { fill: var(--primary); }
+  </style>
+  <defs>
+    <symbol id="icon-hourglass--event--minimal" viewBox="0 0 24 24">
+      <path fill="var(--icon, var(--primary))" stroke="var(--gold)" stroke-width=".8" d="M6 2h12v4l-5 6 5 6v4H6v-4l5-6-5-6Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--event--minimal">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--event--minimal">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">CARAVAN ARRIVES</text>
+  </g>
+  <g id="icon-slot--event--minimal" data-slot="icon">
+    <circle cx="31.5" cy="28.5" r="12" class="medallion"/>
+    <use width="14" height="14" x="24.5" y="21.5" href="#icon-hourglass--event--minimal"/>
+  </g>
+  <g id="type-strip--event--minimal">
+    <rect width="23" height="5.4" x="20" y="42.5" class="strip" rx="2.7"/>
+    <text x="31.5" y="46.1" class="type-label">EVENT</text>
+  </g>
+  <g id="text-box--event--minimal">
+    <rect width="53" height="27.5" x="5" y="50" class="panel" rx="1.4"/>
+    <text x="7.5" y="55.4" class="body">All players gain 1 trade good.</text>
+    <text x="7.5" y="60.2" class="body">Then, the active player draws</text>
+    <text x="7.5" y="65" class="body">and discards one card.</text>
+    <text x="7.5" y="73" class="flavor">&quot;Dust, spices, and rumors.&quot;</text>
+  </g>
+  <text id="footer--event--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 061</text>
+</svg>`,
+  "mini-card": `<svg xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="mini-card--minimal bgg-card bgg-card--mini" data-category="cards" data-debug="off" data-size="mini" data-title="Mini Resource Card" data-type="mini-card" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 44 67">
+  <style>
+    .mini-card--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .mini-card--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.2px; fill: var(--on-primary); text-anchor: middle; letter-spacing: .2px; }
+    .mini-card--minimal .qty { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--ink); text-anchor: middle; }
+    .mini-card--minimal .note { font-size: 2.6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mini-card--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
+    .mini-card--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .4; }
+    .mini-card--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .4; }
+    .mini-card--minimal .iconwell { fill: var(--secondary); stroke: var(--gold); stroke-width: .45; }
+  </style>
+  <defs>
+    <symbol id="icon-wheat--mini-card--minimal" viewBox="0 0 24 24">
+      <path stroke="var(--primary)" stroke-width="1.8" d="M12 22V9"/>
+      <path fill="var(--gold)" d="M12 9C8 9 6 6.5 6 3c4 0 6 2.5 6 6m0 0c4 0 6-2.5 6-6-4 0-6 2.5-6 6m0 6c-3.6 0-5.4-2.2-5.4-5.4 3.6 0 5.4 2.2 5.4 5.4m0 0c3.6 0 5.4-2.2 5.4-5.4-3.6 0-5.4 2.2-5.4 5.4"/>
+    </symbol>
+  </defs>
+  <g id="card-face--mini-card--minimal">
+    <rect width="42" height="65" x="1" y="1" class="card-face" rx="2.5"/>
+    <rect width="38.8" height="61.8" x="2.6" y="2.6" class="frame" rx="1.6"/>
+  </g>
+  <g id="title-band--mini-card--minimal">
+    <rect width="37" height="7.5" x="3.5" y="3.5" class="banner" rx="1.5"/>
+    <text x="22" y="8.6" class="title">GRAIN</text>
+  </g>
+  <g id="icon-slot--mini-card--minimal" data-slot="icon">
+    <rect width="34" height="26" x="5" y="13.5" class="iconwell" rx="1.4"/>
+    <use width="21" height="21" x="11.5" y="16.5" href="#icon-wheat--mini-card--minimal"/>
+  </g>
+  <g id="quantity--mini-card--minimal">
+    <text x="22" y="49.5" class="qty">+2</text>
+    <text x="22" y="55.5" class="note">per harvest</text>
+    <text x="22" y="60.5" class="note">trade at 1:1</text>
+  </g>
+</svg>`,
+  "monster": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="monster--minimal bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .monster--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .monster--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .monster--minimal .body { font-size: 3.6px; }
+    .monster--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .monster--minimal .stat-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--minimal .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .monster--minimal .danger-lbl { font-size: 2.2px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .monster--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .monster--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .monster--minimal .arena { fill: var(--secondary); stroke: var(--gold); stroke-width: .55; }
+    .monster--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .monster--minimal .stat-tab { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .monster--minimal .dot-on { fill: var(--gold); stroke: var(--ink); stroke-width: .3; }
+    .monster--minimal .dot-off { fill: none; stroke: var(--ink-soft); stroke-width: .4; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <symbol id="icon-skull--monster--minimal" viewBox="0 0 24 24">
+      <path fill="var(--primary)" d="M12 2c-5 0-8 3.4-8 8 0 2.6 1.2 4.4 3 5.6V19a1 1 0 0 0 1 1h2v-2.5h2V20h2a1 1 0 0 0 1-1v-3.4c1.8-1.2 3-3 3-5.6 0-4.6-3-8-8-8Z"/>
+      <circle cx="9" cy="10.5" r="1.8" fill="var(--secondary)"/>
+      <circle cx="15" cy="10.5" r="1.8" fill="var(--secondary)"/>
+    </symbol>
+  </defs>
+  <g id="card-face--monster--minimal">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--monster--minimal">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">CRYPT HOLLOWER</text>
+  </g>
+  <g id="icon-slot--monster--minimal" data-slot="icon">
+    <rect width="53" height="26" x="5" y="16.5" class="arena" rx="1.4"/>
+    <use width="15" height="15" x="24" y="19.5" href="#icon-skull--monster--minimal"/>
+    <g id="danger--monster--minimal">
+      <text x="31.5" y="39.6" class="danger-lbl">DANGER</text>
+      <circle cx="25" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="28.5" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="32" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="35.5" cy="41" r="1.2" class="dot-on"/>
+      <circle cx="39" cy="41" r="1.2" class="dot-off"/>
+    </g>
+  </g>
+  <g id="stats--monster--minimal">
+    <g class="stat">
+      <rect width="20" height="9" x="8" y="44" class="stat-tab" rx="1.2"/>
+      <text x="18" y="47.6" class="stat-lbl">ATTACK</text>
+      <text x="18" y="51.9" class="stat-val">7</text>
+    </g>
+    <g class="stat">
+      <rect width="20" height="9" x="35" y="44" class="stat-tab" rx="1.2"/>
+      <text x="45" y="47.6" class="stat-lbl">HEALTH</text>
+      <text x="45" y="51.9" class="stat-val">12</text>
+    </g>
+  </g>
+  <g id="text-box--monster--minimal">
+    <rect width="53" height="22" x="5" y="55.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="60.6" class="body">Ambush: when revealed, steal</text>
+    <text x="7.5" y="65.2" class="body">2 goods from the richest trader.</text>
+    <text x="7.5" y="73.8" class="flavor">&quot;It digs where the coin sleeps.&quot;</text>
+  </g>
+  <text id="footer--monster--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 074</text>
+</svg>`,
+  "mystic": `<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="120mm" class="mystic--minimal bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 70 120">
+  <style>
+    .mystic--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .mystic--minimal .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .mystic--minimal .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .mystic--minimal .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--minimal .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--minimal .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .mystic--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .mystic--minimal .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--minimal .well { fill: url(#well-bg--mystic--minimal); stroke: var(--gold); stroke-width: .6; }
+    .mystic--minimal .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--minimal .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg--mystic--minimal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--mystic--minimal">
+    <rect width="68" height="118" x="1" y="1" class="card-face" rx="4"/>
+    <rect width="63.2" height="113.2" x="3.4" y="3.4" class="frame" rx="2.6"/>
+  </g>
+  <g id="crown--mystic--minimal">
+    <rect width="26" height="11" x="22" y="6.5" class="crown" rx="2"/>
+    <text x="35" y="14.4" class="numeral">XVIII</text>
+  </g>
+  <g id="art-slot--mystic--minimal" data-slot="art">
+    <rect width="58" height="66" x="6" y="22" class="well" rx="1.8"/>
+    <path d="M12 82V38a23 23 0 0 1 46 0v44" class="arch"/>
+    <text x="35" y="56" class="hint">ARTWORK</text>
+  </g>
+  <g id="nameplate--mystic--minimal">
+    <rect width="58" height="10.5" x="6" y="91" class="nameplate" rx="1.8"/>
+    <text x="35" y="97.9" class="name">THE LANTERN</text>
+  </g>
+  <g id="meaning--mystic--minimal">
+    <text x="35" y="107.4" class="meaning">hope kept in a dark year</text>
+    <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>`,
+  "objective": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="objective--minimal bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .objective--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .objective--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .objective--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .objective--minimal .body { font-size: 3.6px; }
+    .objective--minimal .value { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .objective--minimal .value-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .objective--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .objective--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .objective--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .objective--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .objective--minimal .check { fill: var(--paper); stroke: var(--ink); stroke-width: .5; }
+    .objective--minimal .reward { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+  </style>
+  <g id="card-face--objective--minimal">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--objective--minimal">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">UNITE THE GUILDS</text>
+  </g>
+  <g id="reward--objective--minimal">
+    <rect width="18" height="16" x="40" y="16.5" class="reward" rx="1.6"/>
+    <text x="49" y="26.4" class="value">10</text>
+    <text x="49" y="30.4" class="value-lbl">POINTS</text>
+  </g>
+  <g id="checklist--objective--minimal" data-slot="progress">
+    <rect width="32" height="40.5" x="5" y="16.5" class="panel" rx="1.4"/>
+    <circle cx="9.5" cy="22" r="2" class="check"/>
+    <text x="13.5" y="23.2" class="body">Trade 3 times</text>
+    <circle cx="9.5" cy="31.5" r="2" class="check"/>
+    <text x="13.5" y="32.7" class="body">Build 2 halls</text>
+    <circle cx="9.5" cy="41" r="2" class="check"/>
+    <text x="13.5" y="42.2" class="body">Ally 2 guilds</text>
+    <circle cx="9.5" cy="50.5" r="2" class="check"/>
+    <text x="13.5" y="51.7" class="body">End of round 6</text>
+  </g>
+  <g id="text-box--objective--minimal">
+    <rect width="53" height="18" x="5" y="59.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="64.6" class="body">Score when all four conditions</text>
+    <text x="7.5" y="69.2" class="body">are met; partial progress scores 0.</text>
+  </g>
+  <text id="footer--objective--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 088</text>
+</svg>`,
+  "reference": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="reference--minimal bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .reference--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .reference--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .reference--minimal .sec { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: .55px; fill: var(--on-primary); text-anchor: middle; }
+    .reference--minimal .row { font-size: 3.1px; }
+    .reference--minimal .row-hd { font-size: 3.1px; font-weight: 700; }
+    .reference--minimal .val { font-size: 3.1px; text-anchor: end; }
+    .reference--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .reference--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .reference--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .reference--minimal .sechead { fill: var(--primary-2); }
+    .reference--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .reference--minimal .zebra { fill: var(--secondary); opacity: .35; }
+    .reference--minimal .rule { stroke: var(--ink-soft); stroke-width: .25; stroke-dasharray: 1 .6; }
+  </style>
+  <rect id="card-face--reference--minimal" width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+  <g id="title-band--reference--minimal">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">TURN PHASES</text>
+  </g>
+  <g id="section-1--reference--minimal">
+    <rect width="53" height="5" x="5" y="16.5" class="sechead" rx="1.2"/>
+    <text x="31.5" y="20" class="sec">DRAW · TRADE · BUILD</text>
+    <rect width="53" height="24" x="5" y="22.6" class="panel" rx="1.2"/>
+    <path d="M5.6 27h51.8v4.4H5.6z" class="zebra"/>
+    <path d="M5.6 36.2h51.8v4.4H5.6z" class="zebra"/>
+    <text x="7.5" y="25.8" class="row-hd">1. Draw</text>
+    <text x="20" y="25.8" class="row">hand to 5; reveal event</text>
+    <text x="7.5" y="30.4" class="row-hd">2. Trade</text>
+    <text x="20" y="30.4" class="row">1 good per hall built</text>
+    <text x="7.5" y="35" class="row-hd">3. Build</text>
+    <text x="20" y="35" class="row">pay costs left to right</text>
+    <text x="7.5" y="39.6" class="row-hd">4. Workers</text>
+    <text x="20" y="39.6" class="row">place or advance one</text>
+    <text x="7.5" y="44.2" class="row-hd">5. Upkeep</text>
+    <text x="20" y="44.2" class="row">discard above limit 7</text>
+  </g>
+  <g id="section-2--reference--minimal">
+    <rect width="53" height="5" x="5" y="49" class="sechead" rx="1.2"/>
+    <text x="31.5" y="52.5" class="sec">COST SHORTHAND</text>
+    <rect width="53" height="19.5" x="5" y="55.1" class="panel" rx="1.2"/>
+    <text x="7.5" y="59.3" class="row-hd">W wood</text>
+    <text x="56" y="59.3" class="val">brown cube</text>
+    <text x="7.5" y="63.7" class="row-hd">S stone</text>
+    <text x="56" y="63.7" class="val">grey cube</text>
+    <text x="7.5" y="68.1" class="row-hd">G gold</text>
+    <text x="56" y="68.1" class="val">coin token</text>
+    <path d="M6 70.8h51" class="rule"/>
+    <text x="7.5" y="73.6" class="row">X = any good   /2 = twice</text>
+  </g>
+  <text id="footer--reference--minimal" x="31.5" y="79.4" class="footer">KEEP FACE-UP · ALL PLAYERS</text>
+</svg>`,
+  "resource": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--minimal bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
     .resource--minimal text { font-family: var(--font-body); fill: var(--ink); }
     .resource--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -605,7 +1119,7 @@ const ART = {
     .resource--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .resource--minimal .art { fill: url(#art-bg--resource--minimal); stroke: var(--ink); stroke-width: .55; }
     .resource--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .resource--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .resource--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--resource--minimal" x1="0" x2="0" y1="0" y2="1">
@@ -643,6 +1157,144 @@ const ART = {
     <text x="7.5" y="73" class="flavor">&quot;Riches have a price.&quot;</text>
   </g>
   <text id="footer--resource--minimal" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 012</text>
+</svg>`,
+  "rules": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="rules--minimal bgg-card bgg-card--rules" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Rules Card" data-type="rules" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .rules--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .rules--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .rules--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); text-anchor: middle; }
+    .rules--minimal .body { font-size: 3.4px; }
+    .rules--minimal .example-lbl { font-size: 2.4px; letter-spacing: 1.2px; fill: var(--ink-soft); text-anchor: middle; }
+    .rules--minimal .example { font-size: 3.1px; font-style: italic; }
+    .rules--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .rules--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .rules--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .rules--minimal .numdisc { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .rules--minimal .ruleline { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; }
+    .rules--minimal .panel { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; opacity: .95; }
+  </style>
+  <rect id="card-face--rules--minimal" width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+  <g id="title-band--rules--minimal">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">RIVERS &amp; BLOCKING</text>
+  </g>
+  <g id="rules--rules--minimal">
+    <g class="clause">
+      <circle cx="8" cy="19.5" r="3.1" class="numdisc"/>
+      <text x="8" y="20.7" class="num">1</text>
+      <rect width="45" height="8.2" x="13" y="15.5" class="ruleline" rx="1.2"/>
+      <text x="14.8" y="18.9" class="body">Rivers cost 2 moves to</text>
+      <text x="14.8" y="22.6" class="body">cross, or build a bridge.</text>
+    </g>
+    <g class="clause">
+      <circle cx="8" cy="31.5" r="3.1" class="numdisc"/>
+      <text x="8" y="32.7" class="num">2</text>
+      <rect width="45" height="8.2" x="13" y="27.5" class="ruleline" rx="1.2"/>
+      <text x="14.8" y="30.9" class="body">A blocked route cannot be</text>
+      <text x="14.8" y="34.6" class="body">entered, only bypassed.</text>
+    </g>
+    <g class="clause">
+      <circle cx="8" cy="43.5" r="3.1" class="numdisc"/>
+      <text x="8" y="44.7" class="num">3</text>
+      <rect width="45" height="8.2" x="13" y="39.5" class="ruleline" rx="1.2"/>
+      <text x="14.8" y="42.9" class="body">Bridges count as routes</text>
+      <text x="14.8" y="46.6" class="body">for longest-road score.</text>
+    </g>
+    <g class="clause">
+      <circle cx="8" cy="55.5" r="3.1" class="numdisc"/>
+      <text x="8" y="56.7" class="num">4</text>
+      <rect width="45" height="8.2" x="13" y="51.5" class="ruleline" rx="1.2"/>
+      <text x="14.8" y="54.9" class="body">Ties for longest road</text>
+      <text x="14.8" y="58.6" class="body">score nothing for either.</text>
+    </g>
+  </g>
+  <g id="example--rules--minimal">
+    <rect width="53" height="14" x="5" y="62.5" class="panel" rx="1.4"/>
+    <text x="31.5" y="66.4" class="example-lbl">EXAMPLE</text>
+    <text x="7.5" y="70.4" class="example">Red crosses, paying 2 moves;</text>
+    <text x="7.5" y="74.2" class="example">Blue builds first: 1 + 2 wood.</text>
+  </g>
+  <text id="footer--rules--minimal" x="31.5" y="81.6" class="footer">RULEBOOK §4.2 · P.37</text>
+</svg>`,
+  "scene": `<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="scene--minimal bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  <style>
+    .scene--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .scene--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; }
+    .scene--minimal .type-label { font-size: 2.8px; letter-spacing: 1.5px; fill: var(--on-primary); text-anchor: middle; }
+    .scene--minimal .body { font-size: 3.4px; }
+    .scene--minimal .flavor { font-size: 3px; font-style: italic; fill: var(--ink-soft); }
+    .scene--minimal .footer { font-size: 2.3px; letter-spacing: .4px; fill: var(--ink-soft); }
+    .scene--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .scene--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .scene--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .scene--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .scene--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .scene--minimal .art { fill: url(#art-bg--scene--minimal); stroke: var(--ink); stroke-width: .55; }
+    .scene--minimal .icon-cell { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .scene--minimal .hint { font-size: 3.2px; letter-spacing: 2.4px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg--scene--minimal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="icon-sun--scene--minimal" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="5" fill="var(--gold)"/>
+      <g stroke="var(--gold)" stroke-width="1.6">
+        <path d="M12 1.5v3"/>
+        <path d="M12 19.5v3"/>
+        <path d="M1.5 12h3"/>
+        <path d="M19.5 12h3"/>
+        <path d="m4.6 4.6 2.1 2.1"/>
+        <path d="m17.3 17.3 2.1 2.1"/>
+        <path d="m4.6 19.4 2.1-2.1"/>
+        <path d="m17.3 6.7 2.1-2.1"/>
+      </g>
+    </symbol>
+  </defs>
+  <g id="card-face--scene--minimal">
+    <rect width="86" height="61" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="82.4" height="57.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--scene--minimal">
+    <rect width="56" height="9" x="4.5" y="4.5" class="banner" rx="1.8"/>
+    <text x="7.5" y="10.4" class="title">MARKET SQUARE AT DAWN</text>
+  </g>
+  <g id="icon-column--scene--minimal" data-slot="icon">
+    <rect width="14" height="14" x="4.5" y="16" class="icon-cell" rx="1.6"/>
+    <use width="10" height="10" x="6.5" y="18" href="#icon-sun--scene--minimal"/>
+    <rect width="14" height="5.2" x="4.5" y="32.5" class="strip" rx="2.6"/>
+    <text x="11.5" y="36" class="type-label">SCENE</text>
+  </g>
+  <g id="art-slot--scene--minimal" data-slot="art">
+    <rect width="62.5" height="27" x="21" y="16" class="art" rx="1.4"/>
+    <text x="52.2" y="30" class="hint">WIDE ARTWORK</text>
+  </g>
+  <g id="text-box--scene--minimal">
+    <rect width="62.5" height="11" x="21" y="45.5" class="panel" rx="1.4"/>
+    <text x="23.5" y="50" class="body">First player places one extra worker here.</text>
+    <text x="23.5" y="54" class="flavor">&quot;Every deal starts before the stalls open.&quot;</text>
+  </g>
+  <text id="footer--scene--minimal" x="68" y="60.2" class="footer">· 103 ·</text>
+</svg>`,
+  "d4-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d4-iso--minimal bgg-die bgg-die--d4-iso" data-category="dice" data-size="25mm" data-title="d4 (Isometric)" data-type="d4-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .d4-iso--minimal .f-left { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--minimal .f-right { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--minimal .f-front { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d4-iso--minimal .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--ink); text-anchor: middle; }
+    .d4-iso--minimal .num-light { font-family: var(--font-display); font-weight: 700; font-size: 5px; fill: var(--on-primary); text-anchor: middle; }
+    .d4-iso--minimal .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse id="shadow--d4-iso--minimal" cx="25" cy="43" class="shadow" rx="16" ry="2.6"/>
+  <g id="faces--d4-iso--minimal">
+    <path d="M25 7 7 38l18-6Z" class="f-left"/>
+    <path d="m25 7 18 31-18-6Z" class="f-right"/>
+    <path d="M7 38h36l-18-6Z" class="f-front"/>
+    <text x="25" y="37.6" class="num-light">4</text>
+    <text x="18" y="27" class="num-dark">4</text>
+    <text x="32" y="27" class="num-dark">4</text>
+  </g>
 </svg>`,
   "d6-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--minimal bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
@@ -756,6 +1408,135 @@ const ART = {
     <text x="21.4" y="63.4" class="face-num">5</text>
   </g>
 </svg>`,
+  "d8-iso": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d8-iso--minimal bgg-die bgg-die--d8-iso" data-category="dice" data-size="25mm" data-title="d8 (Isometric)" data-type="d8-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .d8-iso--minimal .f-nw { fill: var(--paper); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .f-ne { fill: var(--secondary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .f-sw { fill: var(--primary); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .f-se { fill: var(--primary-2); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+    .d8-iso--minimal .num-dark { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--ink); text-anchor: middle; }
+    .d8-iso--minimal .num-light { font-family: var(--font-display); font-weight: 700; font-size: 4.6px; fill: var(--on-primary); text-anchor: middle; }
+    .d8-iso--minimal .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse id="shadow--d8-iso--minimal" cx="25" cy="46" class="shadow" rx="15" ry="2.4"/>
+  <g id="faces--d8-iso--minimal">
+    <path d="M25 5 7 25l17 2Z" class="f-nw"/>
+    <path d="m25 5 18 20-19 2Z" class="f-ne"/>
+    <path d="m7 25 18 20-1-18Z" class="f-sw"/>
+    <path d="M43 25 25 45l-1-18Z" class="f-se"/>
+    <text x="18.5" y="21" class="num-dark">3</text>
+    <text x="31" y="21" class="num-dark">6</text>
+    <text x="18" y="33" class="num-light">1</text>
+    <text x="31" y="33" class="num-light">8</text>
+  </g>
+</svg>`,
+  "die-face-1": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-1--minimal bgg-die bgg-die--face-1" data-category="dice" data-size="20mm" data-title="Die Face 1" data-type="die-face-1" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  <style>
+    .face-1--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-1--minimal .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-1--minimal" r="3"/>
+  </defs>
+  <g id="die-face--face-1--minimal">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="20" y="20" class="pip" href="#pip--face-1--minimal"/>
+  </g>
+</svg>`,
+  "die-face-2": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-2--minimal bgg-die bgg-die--face-2" data-category="dice" data-size="20mm" data-title="Die Face 2" data-type="die-face-2" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  <style>
+    .face-2--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-2--minimal .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-2--minimal" r="3"/>
+  </defs>
+  <g id="die-face--face-2--minimal">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="11" class="pip" href="#pip--face-2--minimal"/>
+    <use x="29" y="29" class="pip" href="#pip--face-2--minimal"/>
+  </g>
+</svg>`,
+  "die-face-3": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-3--minimal bgg-die bgg-die--face-3" data-category="dice" data-size="20mm" data-title="Die Face 3" data-type="die-face-3" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  <style>
+    .face-3--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-3--minimal .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-3--minimal" r="3"/>
+  </defs>
+  <g id="die-face--face-3--minimal">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="11" class="pip" href="#pip--face-3--minimal"/>
+    <use x="20" y="20" class="pip" href="#pip--face-3--minimal"/>
+    <use x="29" y="29" class="pip" href="#pip--face-3--minimal"/>
+  </g>
+</svg>`,
+  "die-face-4": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-4--minimal bgg-die bgg-die--face-4" data-category="dice" data-size="20mm" data-title="Die Face 4" data-type="die-face-4" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  <style>
+    .face-4--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-4--minimal .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-4--minimal" r="3"/>
+  </defs>
+  <g id="die-face--face-4--minimal">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="11" class="pip" href="#pip--face-4--minimal"/>
+    <use x="29" y="11" class="pip" href="#pip--face-4--minimal"/>
+    <use x="11" y="29" class="pip" href="#pip--face-4--minimal"/>
+    <use x="29" y="29" class="pip" href="#pip--face-4--minimal"/>
+  </g>
+</svg>`,
+  "die-face-5": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-5--minimal bgg-die bgg-die--face-5" data-category="dice" data-size="20mm" data-title="Die Face 5" data-type="die-face-5" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  <style>
+    .face-5--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-5--minimal .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-5--minimal" r="3"/>
+  </defs>
+  <g id="die-face--face-5--minimal">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="11" class="pip" href="#pip--face-5--minimal"/>
+    <use x="29" y="11" class="pip" href="#pip--face-5--minimal"/>
+    <use x="20" y="20" class="pip" href="#pip--face-5--minimal"/>
+    <use x="11" y="29" class="pip" href="#pip--face-5--minimal"/>
+    <use x="29" y="29" class="pip" href="#pip--face-5--minimal"/>
+  </g>
+</svg>`,
+  "die-face-6": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-6--minimal bgg-die bgg-die--face-6" data-category="dice" data-size="20mm" data-title="Die Face 6" data-type="die-face-6" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  <style>
+    .face-6--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .face-6--minimal .pip { fill: var(--ink); }
+  </style>
+  <defs>
+    <circle id="pip--face-6--minimal" r="3"/>
+  </defs>
+  <g id="die-face--face-6--minimal">
+    <rect width="36" height="36" x="2" y="2" class="face" rx="6"/>
+    <use x="11" y="10" class="pip" href="#pip--face-6--minimal"/>
+    <use x="11" y="20" class="pip" href="#pip--face-6--minimal"/>
+    <use x="11" y="30" class="pip" href="#pip--face-6--minimal"/>
+    <use x="29" y="10" class="pip" href="#pip--face-6--minimal"/>
+    <use x="29" y="20" class="pip" href="#pip--face-6--minimal"/>
+    <use x="29" y="30" class="pip" href="#pip--face-6--minimal"/>
+  </g>
+</svg>`,
+  "knight": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="knight--minimal bgg-pawn bgg-pawn--knight" data-category="pawns" data-debug="off" data-size="20mm" data-title="Knight Pawn" data-type="knight" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  <style>
+    .knight--minimal .body { fill: var(--primary); }
+    .knight--minimal .eye { fill: var(--paper); }
+    .knight--minimal .shade { fill: var(--ink); opacity: .15; }
+    .knight--minimal .base { fill: var(--primary); stroke: var(--ink); stroke-opacity: .35; stroke-width: 2; }
+  </style>
+  <ellipse cx="50" cy="95" class="shade" rx="26" ry="4"/>
+  <g id="knight--knight--minimal">
+    <path d="M38 84c-2-14 2-24 10-30-8 2-15-1-17-9-1-5 1-9 5-12-1-6 2-14 10-19 6-4 14-5 20-2l8-6c1 5-1 9-5 12 5 4 7 11 5 20-2 14-10 24-16 32-3 5-4 10-4 14Z" class="body"/>
+    <path d="M33 84h27q4 0 4 4 0 3-4 3H33q-4 0-4-3 0-4 4-4Z" class="base"/>
+    <circle cx="58" cy="22" r="3.2" class="eye"/>
+  </g>
+</svg>`,
   "meeple": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--minimal bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
   <style>
     .meeple--minimal .body { fill: var(--primary); }
@@ -770,6 +1551,74 @@ const ART = {
       <rect id="arm-right--meeple--minimal" width="32" height="10" x="51" y="34" rx="5" transform="rotate(-15 54 39)"/>
       <path id="base--meeple--minimal" d="M39 44h22l7 35q1.5 7-5.5 7H57q-5.5 0-6.2-5l-.8-9-.8 9q-.7 5-6.2 5h-5.5q-7 0-5.5-7Z"/>
     </g>
+  </g>
+</svg>`,
+  "rabbit": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="rabbit--minimal bgg-pawn bgg-pawn--rabbit" data-category="pawns" data-debug="off" data-size="20mm" data-title="Rabbit Pawn" data-type="rabbit" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  <style>
+    .rabbit--minimal .body { fill: var(--primary); }
+    .rabbit--minimal .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="rabbit--rabbit--minimal">
+    <ellipse cx="50" cy="94" class="shade" rx="24" ry="4"/>
+    <g class="body">
+      <ellipse id="ear-left--rabbit--minimal" cx="41" cy="16" rx="6.5" ry="16" transform="rotate(-8 41 16)"/>
+      <ellipse id="ear-right--rabbit--minimal" cx="57" cy="15" rx="6.5" ry="17" transform="rotate(6 57 15)"/>
+      <circle id="head--rabbit--minimal" cx="50" cy="38" r="12"/>
+      <ellipse id="haunch--rabbit--minimal" cx="55" cy="68" rx="20" ry="16"/>
+      <ellipse id="chest--rabbit--minimal" cx="42" cy="58" rx="11" ry="13"/>
+      <circle id="tail--rabbit--minimal" cx="73" cy="72" r="6"/>
+      <rect id="foot--rabbit--minimal" width="26" height="9" x="30" y="76" rx="4.5"/>
+    </g>
+  </g>
+</svg>`,
+  "standee": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="28mm" class="standee--minimal bgg-pawn bgg-pawn--standee" data-category="pawns" data-debug="off" data-size="20mm" data-title="Standee (cardboard miniature)" data-type="standee" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 56">
+  <style>
+    .standee--minimal .silhouette { fill: var(--primary); }
+    .standee--minimal .post { fill: var(--primary-2); }
+    .standee--minimal .base { fill: var(--secondary); stroke: var(--ink); stroke-width: 1.2; }
+    .standee--minimal .tab { fill: var(--primary-2); stroke: var(--ink); stroke-width: .8; }
+    .standee--minimal .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="standee--standee--minimal">
+    <ellipse cx="20" cy="53" class="shade" rx="16" ry="2.6"/>
+    <path d="M20 3a5.5 5.5 0 0 1 5.5 5.5A5.5 5.5 0 0 1 20 14a5.5 5.5 0 0 1-5.5-5.5A5.5 5.5 0 0 1 20 3m-7 14q7-3 14 0l3 17q-10 4-20 0Z" class="silhouette"/>
+    <path d="M18 34h4v8h-4z" class="post"/>
+    <rect width="8" height="5" x="16" y="39" class="tab" rx="1"/>
+    <ellipse cx="20" cy="47.5" class="base" rx="14" ry="5"/>
+  </g>
+</svg>`,
+  "wizard": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="wizard--minimal bgg-pawn bgg-pawn--wizard" data-category="pawns" data-debug="off" data-size="20mm" data-title="Wizard Pawn" data-type="wizard" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  <style>
+    .wizard--minimal .body { fill: var(--primary); }
+    .wizard--minimal .hat { fill: var(--primary-2); }
+    .wizard--minimal .accent { fill: var(--gold); }
+    .wizard--minimal .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <ellipse cx="50" cy="94" class="shade" rx="26" ry="4"/>
+  <g id="wizard--wizard--minimal">
+    <g class="body">
+      <path id="hat--wizard--minimal" d="M50 4c8 16 12 26 14 36H36c2-10 6-20 14-36" class="hat"/>
+      <path id="brim--wizard--minimal" d="M30 40q20-6 40 0-4 6-20 6t-20-6"/>
+      <circle id="head--wizard--minimal" cx="50" cy="52" r="10"/>
+      <path id="robe--wizard--minimal" d="M40 60h20l7 24q1.5 6-5 6H38q-6.5 0-5-6Z"/>
+    </g>
+    <g id="staff--wizard--minimal">
+      <rect width="4" height="48" x="73" y="42" class="hat" rx="2"/>
+      <circle cx="75" cy="38" r="6" class="accent"/>
+    </g>
+    <path d="M44 70h12l2 8H42Z" class="accent" opacity=".9"/>
+  </g>
+</svg>`,
+  "marker-arrow": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--minimal bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .arrow--minimal .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+    .arrow--minimal .sheen { fill: var(--on-primary); opacity: .25; }
+    .arrow--minimal .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="marker--arrow--minimal">
+    <ellipse cx="25" cy="47" class="shadow" rx="15" ry="2.2"/>
+    <path d="m25 4 19 22-12-2 2 22H16l2-22-12 2Z" class="arrow"/>
+    <path d="m25 8 13 16.5-6.5-.9L25 13Z" class="sheen"/>
   </g>
 </svg>`,
   "chip": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip--minimal bgg-token bgg-token--chip" data-category="tokens" data-debug="off" data-size="20mm" data-title="Currency Chip" data-type="chip" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
@@ -788,18 +1637,119 @@ const ART = {
     <text x="25" y="31" class="denom">5</text>
   </g>
 </svg>`,
+  "coin": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin--minimal bgg-token bgg-token--coin" data-category="tokens" data-debug="off" data-size="20mm" data-title="Gold Coin" data-type="coin" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .coin--minimal .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
+    .coin--minimal .inner { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 1.1 .8; opacity: .55; }
+    .coin--minimal .mark { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; opacity: .8; }
+    .coin--minimal .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="coin--coin--minimal">
+    <ellipse cx="25" cy="47.5" class="shadow" rx="19" ry="2.3"/>
+    <circle cx="25" cy="25" r="23" class="rim"/>
+    <circle cx="25" cy="25" r="17.5" class="inner"/>
+    <text x="25" y="31" class="mark">G</text>
+  </g>
+</svg>`,
+  "cube": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="cube--minimal bgg-token bgg-token--cube" data-category="tokens" data-debug="off" data-size="20mm" data-title="Resource Cube" data-type="cube" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .cube--minimal .cube-top { fill: var(--paper); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+    .cube--minimal .cube-left { fill: var(--secondary); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+    .cube--minimal .cube-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+    .cube--minimal .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="cube--cube--minimal">
+    <ellipse cx="25" cy="45.5" class="shadow" rx="15" ry="2.6"/>
+    <path d="m25 8 16 9-16 9-16-9Z" class="cube-top"/>
+    <path d="m9 17 16 9v16L9 33Z" class="cube-left"/>
+    <path d="m25 26 16-9v16l-16 9Z" class="cube-right"/>
+  </g>
+</svg>`,
+  "star-marker": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="star--minimal bgg-token bgg-token--star" data-category="tokens" data-debug="off" data-size="20mm" data-title="Victory Star" data-type="star-marker" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .star--minimal .star { fill: var(--gold); stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; }
+    .star--minimal .glow { fill: var(--gold); opacity: .25; }
+    .star--minimal .shadow { fill: var(--ink); opacity: .12; }
+  </style>
+  <g id="star--star--minimal">
+    <ellipse cx="25" cy="46" class="shadow" rx="16" ry="2.4"/>
+    <circle cx="25" cy="25" r="21" class="glow"/>
+    <path d="m25 3 5.6 14.4 15.2.7-11.9 9.8L38.8 43 25 34.2 11.2 43l4.9-15.1-11.9-9.8 15.2-.7Z" class="star"/>
+  </g>
+</svg>`,
+  "card-flip": `<svg xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--minimal bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <style>
+    .card-flip--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .card-flip--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--on-primary); text-anchor: middle; }
+    .card-flip--minimal .body { font-size: 3px; }
+    .card-flip--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .card-flip--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .card-flip--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .card-flip--minimal .strip { fill: var(--primary-2); }
+    .card-flip--minimal .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
+    .card-flip--minimal .field { fill: url(#field-bg--card-flip--minimal); stroke: var(--gold); stroke-width: .6; }
+    .card-flip--minimal .ring { fill: none; stroke: var(--on-primary); stroke-width: .5; stroke-dasharray: 1.6 1.1; opacity: .85; }
+    .card-flip--minimal.bgg-anim--card-flip .half-back { transform-box: fill-box; transform-origin: 50% 50%;
+      animation: flipBack 2.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+    .card-flip--minimal.bgg-anim--card-flip .half-front { transform-box: fill-box; transform-origin: 50% 50%;
+      animation: flipFront 2.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+    @keyframes flipBack {
+      0%, 42%, 100% { transform: scaleX(1); opacity: 1; }
+      46%, 96% { transform: scaleX(0); opacity: 0; }
+    }
+    @keyframes flipFront {
+      0%, 46%, 100% { transform: scaleX(0); opacity: 0; }
+      50%, 92% { transform: scaleX(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card-flip--minimal.bgg-anim--card-flip .half-back { animation: none; }
+      .card-flip--minimal.bgg-anim--card-flip .half-front { animation: none; opacity: 0; }
+    }
+    @media print {
+      .card-flip--minimal.bgg-anim--card-flip .half-back { animation: none; }
+      .card-flip--minimal.bgg-anim--card-flip .half-front { animation: none; opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="field-bg--card-flip--minimal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <pattern id="lattice--card-flip--minimal" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <path fill="var(--paper)" d="M0 0h7v7H0z"/>
+      <path fill="none" stroke="var(--primary-2)" stroke-width=".55" d="m3.5.8 2.7 2.7-2.7 2.7L.8 3.5Z"/>
+    </pattern>
+  </defs>
+  <g id="face-back--card-flip--minimal" class="half-back">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="50" height="75" x="6.5" y="6.5" fill="url(#lattice--card-flip--minimal)" class="field" rx="1.8"/>
+    <circle cx="31.5" cy="44" r="11" class="ring"/>
+    <path fill="var(--gold)" stroke="var(--on-primary)" stroke-width=".4" d="m31.5 36 7 8-7 8-7-8Z"/>
+  </g>
+  <g id="face-front--card-flip--minimal" class="half-front">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">MOMENT OF TRUTH</text>
+    <circle cx="31.5" cy="34" r="12" class="medallion"/>
+    <rect width="53" height="25" x="5" y="52" class="panel" rx="1.4"/>
+    <text x="7.5" y="57.4" class="body">Flip a card: on an event, all</text>
+    <text x="7.5" y="62" class="body">players discard one good;</text>
+    <text x="7.5" y="66.6" class="body">otherwise gain two.</text>
+    <rect width="23" height="4.6" x="20" y="79" class="strip" rx="2.3"/>
+  </g>
+</svg>`,
   "chip-bob": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip-bob--minimal bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 20 20">
   <style>
-    .chip-bob--minimal .bgg-anim--chip-bob .rim { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
-    .chip-bob--minimal .bgg-anim--chip-bob .face { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }
-    .chip-bob--minimal .bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
-    .chip-bob--minimal .bgg-anim--chip-bob .shadow { fill: var(--ink); opacity: .15; }
-    .chip-bob--minimal .bgg-anim--chip-bob .bob {
+    .chip-bob--minimal.bgg-anim--chip-bob .rim { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
+    .chip-bob--minimal.bgg-anim--chip-bob .face { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }
+    .chip-bob--minimal.bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .chip-bob--minimal.bgg-anim--chip-bob .shadow { fill: var(--ink); opacity: .15; }
+    .chip-bob--minimal.bgg-anim--chip-bob .bob {
       transform-box: fill-box;
       transform-origin: 50% 100%;
       animation: bobChip 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
     }
-    .chip-bob--minimal .bgg-anim--chip-bob .shadow-pulse {
+    .chip-bob--minimal.bgg-anim--chip-bob .shadow-pulse {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: bobChipShadow 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
@@ -814,10 +1764,10 @@ const ART = {
       100% { transform: scale(0.78); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .chip-bob--minimal .bgg-anim--chip-bob .bob, .chip-bob--minimal .bgg-anim--chip-bob .shadow-pulse { animation: none; }
+      .chip-bob--minimal.bgg-anim--chip-bob .bob, .chip-bob--minimal.bgg-anim--chip-bob .shadow-pulse { animation: none; }
     }
     @media print {
-      .chip-bob--minimal .bgg-anim--chip-bob .bob, .chip-bob--minimal .bgg-anim--chip-bob .shadow-pulse { animation: none; }
+      .chip-bob--minimal.bgg-anim--chip-bob .bob, .chip-bob--minimal.bgg-anim--chip-bob .shadow-pulse { animation: none; }
     }
   </style>
   <ellipse id="shadow--chip-bob--minimal" class="shadow shadow-pulse" rx="6.8" ry="1.3" transform="translate(10 17.4)"/>
@@ -827,17 +1777,59 @@ const ART = {
     <text y="2.2" class="denom">5</text>
   </g>
 </svg>`,
+  "coin-spin": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin-spin--minimal bgg-anim bgg-anim--coin-spin" data-category="animated" data-size="20mm" data-title="Gold Coin (spin)" data-type="coin-spin" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .coin-spin--minimal.bgg-anim--coin-spin .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
+    .coin-spin--minimal.bgg-anim--coin-spin .inner { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 1.1 .8; opacity: .55; }
+    .coin-spin--minimal.bgg-anim--coin-spin .mark { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; }
+    .coin-spin--minimal.bgg-anim--coin-spin .shadow { fill: var(--ink); opacity: .12; }
+    .coin-spin--minimal.bgg-anim--coin-spin .spin {
+      transform-box: fill-box; transform-origin: 50% 50%;
+      animation: coinSpin 1.6s linear infinite;
+    }
+    .coin-spin--minimal.bgg-anim--coin-spin .spin-shadow {
+      transform-box: fill-box; transform-origin: 50% 50%;
+      animation: coinSpinShadow 1.6s linear infinite;
+    }
+    @keyframes coinSpin {
+      0%   { transform: scaleX(1); }
+      20%  { transform: scaleX(.28); }
+      40%  { transform: scaleX(1); }
+      60%  { transform: scaleX(1); }
+      80%  { transform: scaleX(.28); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes coinSpinShadow {
+      0%, 40%, 60%, 100% { transform: scaleX(1); }
+      20%, 80% { transform: scaleX(.35); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .coin-spin--minimal.bgg-anim--coin-spin .spin, .coin-spin--minimal.bgg-anim--coin-spin .spin-shadow { animation: none; }
+    }
+    @media print {
+      .coin-spin--minimal.bgg-anim--coin-spin .spin, .coin-spin--minimal.bgg-anim--coin-spin .spin-shadow { animation: none; }
+    }
+  </style>
+  <g id="placement--coin-spin--minimal">
+    <ellipse cx="25" cy="47" class="shadow spin-shadow" rx="19" ry="2.3"/>
+    <g class="spin">
+      <circle cx="25" cy="25" r="22.5" class="rim"/>
+      <circle cx="25" cy="25" r="17" class="inner"/>
+      <text x="25" y="31" class="mark">G</text>
+    </g>
+  </g>
+</svg>`,
   "d6-tumble": `<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-tumble--minimal bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <style>
-    .d6-tumble--minimal .bgg-anim--d6-tumble .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
     /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
-    .d6-tumble--minimal .bgg-anim--d6-tumble .shade-left { fill: #000000; opacity: .10; }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .edge { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .rim { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .pip { fill: var(--ink); }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .tumble {
+    .d6-tumble--minimal.bgg-anim--d6-tumble .shade-left { fill: #000000; opacity: .10; }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .edge { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .rim { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .pip { fill: var(--ink); }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
+    .d6-tumble--minimal.bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: tumbleDie 3.2s ease-in-out infinite;
@@ -850,7 +1842,7 @@ const ART = {
       75%  { transform: rotate(360deg) translateY(0); }
       100% { transform: rotate(360deg) translateY(0); }
     }
-    .d6-tumble--minimal .bgg-anim--d6-tumble .shadow-flatten {
+    .d6-tumble--minimal.bgg-anim--d6-tumble .shadow-flatten {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: tumbleShadow 3.2s ease-in-out infinite;
@@ -862,10 +1854,10 @@ const ART = {
       75%      { transform: scale(1); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .d6-tumble--minimal .bgg-anim--d6-tumble .tumble, .d6-tumble--minimal .bgg-anim--d6-tumble .shadow-flatten { animation: none; }
+      .d6-tumble--minimal.bgg-anim--d6-tumble .tumble, .d6-tumble--minimal.bgg-anim--d6-tumble .shadow-flatten { animation: none; }
     }
     @media print {
-      .d6-tumble--minimal .bgg-anim--d6-tumble .tumble, .d6-tumble--minimal .bgg-anim--d6-tumble .shadow-flatten { animation: none; }
+      .d6-tumble--minimal.bgg-anim--d6-tumble .tumble, .d6-tumble--minimal.bgg-anim--d6-tumble .shadow-flatten { animation: none; }
     }
   </style>
   <defs>
@@ -905,15 +1897,15 @@ const ART = {
 </svg>`,
   "gem-pulse": `<svg xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="gem-pulse--minimal bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 14 14">
   <style>
-    .gem-pulse--minimal .bgg-anim--gem-pulse .gem { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
-    .gem-pulse--minimal .bgg-anim--gem-pulse .val { font-family: var(--font-display); font-weight: 700; font-size: 5.2px; fill: var(--on-primary); text-anchor: middle; }
-    .gem-pulse--minimal .bgg-anim--gem-pulse .ring { fill: none; stroke: var(--gold); stroke-width: .45; stroke-dasharray: 1.2 .9; }
-    .gem-pulse--minimal .bgg-anim--gem-pulse .pulse {
+    .gem-pulse--minimal.bgg-anim--gem-pulse .gem { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .gem-pulse--minimal.bgg-anim--gem-pulse .val { font-family: var(--font-display); font-weight: 700; font-size: 5.2px; fill: var(--on-primary); text-anchor: middle; }
+    .gem-pulse--minimal.bgg-anim--gem-pulse .ring { fill: none; stroke: var(--gold); stroke-width: .45; stroke-dasharray: 1.2 .9; }
+    .gem-pulse--minimal.bgg-anim--gem-pulse .pulse {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: pulseGem 1.4s ease-in-out infinite alternate;
     }
-    .gem-pulse--minimal .bgg-anim--gem-pulse .ring-wave {
+    .gem-pulse--minimal.bgg-anim--gem-pulse .ring-wave {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: pulseGemRing 1.4s ease-out infinite;
@@ -927,12 +1919,12 @@ const ART = {
       to   { transform: scale(1.22); opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .gem-pulse--minimal .bgg-anim--gem-pulse .pulse, .gem-pulse--minimal .bgg-anim--gem-pulse .ring-wave { animation: none; }
-      .gem-pulse--minimal .bgg-anim--gem-pulse .ring-wave { opacity: .45; }
+      .gem-pulse--minimal.bgg-anim--gem-pulse .pulse, .gem-pulse--minimal.bgg-anim--gem-pulse .ring-wave { animation: none; }
+      .gem-pulse--minimal.bgg-anim--gem-pulse .ring-wave { opacity: .45; }
     }
     @media print {
-      .gem-pulse--minimal .bgg-anim--gem-pulse .pulse, .gem-pulse--minimal .bgg-anim--gem-pulse .ring-wave { animation: none; }
-      .gem-pulse--minimal .bgg-anim--gem-pulse .ring-wave { opacity: .45; }
+      .gem-pulse--minimal.bgg-anim--gem-pulse .pulse, .gem-pulse--minimal.bgg-anim--gem-pulse .ring-wave { animation: none; }
+      .gem-pulse--minimal.bgg-anim--gem-pulse .ring-wave { opacity: .45; }
     }
   </style>
   <g id="placement--gem-pulse--minimal" transform="translate(7 7)">
@@ -941,6 +1933,69 @@ const ART = {
       <path d="m0-5.3 4.6 2.7v5.2L0 5.3l-4.6-2.7v-5.2Z" class="gem"/>
       <text y="1.9" class="val">4</text>
     </g>
+  </g>
+</svg>`,
+  "marker-ping": `<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="marker-ping--minimal bgg-anim bgg-anim--marker-ping" data-category="animated" data-size="20mm" data-title="Turn Marker (ping)" data-type="marker-ping" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <style>
+    .marker-ping--minimal.bgg-anim--marker-ping .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+    .marker-ping--minimal.bgg-anim--marker-ping .sheen { fill: var(--on-primary); opacity: .25; }
+    .marker-ping--minimal.bgg-anim--marker-ping .ping { fill: none; stroke: var(--gold); stroke-width: 1.2; }
+    .marker-ping--minimal.bgg-anim--marker-ping .shadow { fill: var(--ink); opacity: .12; }
+    .marker-ping--minimal.bgg-anim--marker-ping .ping {
+      transform-box: fill-box; transform-origin: 50% 50%;
+      animation: markerPingRing 1.6s ease-out infinite;
+    }
+    .marker-ping--minimal.bgg-anim--marker-ping .hop {
+      transform-box: fill-box; transform-origin: 50% 100%;
+      animation: markerPingHop 1.6s ease-in-out infinite;
+    }
+    @keyframes markerPingRing {
+      from { transform: scale(.55); opacity: .9; }
+      to   { transform: scale(1.15); opacity: 0; }
+    }
+    @keyframes markerPingHop {
+      0%, 100% { transform: translateY(0); }
+      45% { transform: translateY(-2px) scale(1.02); }
+      50% { transform: translateY(-2.4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marker-ping--minimal.bgg-anim--marker-ping .ping, .marker-ping--minimal.bgg-anim--marker-ping .hop { animation: none; }
+      .marker-ping--minimal.bgg-anim--marker-ping .ping { opacity: .5; }
+    }
+    @media print {
+      .marker-ping--minimal.bgg-anim--marker-ping .ping, .marker-ping--minimal.bgg-anim--marker-ping .hop { animation: none; }
+      .marker-ping--minimal.bgg-anim--marker-ping .ping { opacity: .5; }
+    }
+  </style>
+  <g id="placement--marker-ping--minimal">
+    <circle cx="25" cy="25" r="21" class="ping"/>
+    <g class="hop">
+      <ellipse cx="25" cy="47" class="shadow" rx="13" ry="2"/>
+      <path d="m25 4 19 22-12-2 2 22H16l2-22-12 2Z" class="arrow"/>
+      <path d="m25 8 13 16.5-6.5-.9L25 13Z" class="sheen"/>
+    </g>
+  </g>
+</svg>`,
+  "dice-tray": `<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" class="dice-tray--minimal bgg-board bgg-board--tray" data-category="boards" data-size="100x80mm" data-title="Dice Tray" data-type="dice-tray" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 80">
+  <style>
+    .dice-tray--minimal .rim { fill: var(--primary-2); stroke: var(--ink); stroke-width: 1.4; }
+    .dice-tray--minimal .rimgrain { fill: none; stroke: var(--gold); stroke-width: .4; opacity: .35; }
+    .dice-tray--minimal .well { fill: url(#felt--dice-tray--minimal); stroke: var(--ink); stroke-width: .6; }
+    .dice-tray--minimal .cove { fill: none; stroke: var(--ink); stroke-width: .5; opacity: .35; }
+    .dice-tray--minimal .hint { font-family: var(--font-body); font-size: 3px; letter-spacing: 2.5px; fill: var(--on-primary); opacity: .35; text-anchor: middle; }
+  </style>
+  <defs>
+    <linearGradient id="felt--dice-tray--minimal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="tray--dice-tray--minimal">
+    <rect width="96" height="76" x="2" y="2" class="rim" rx="9"/>
+    <rect width="91.6" height="71.6" x="4.2" y="4.2" class="rimgrain" rx="7.5"/>
+    <rect width="83" height="63" x="8.5" y="8.5" class="well" rx="6"/>
+    <path d="M8.5 14.5q6-6 0-6m83 6q-6-6 0-6m-83 57q6 6 0 6m83-6q-6 6 0 6" class="cove"/>
+    <text x="50" y="42" class="hint">DICE TRAY</text>
   </g>
 </svg>`,
   "d4-net": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118.9 54.0" width="118.9mm" height="54.0mm"
@@ -1324,6 +2379,210 @@ const ART = {
     <use href="#hex--hex-grid-8x6--minimal" class="tile t-plain" transform="translate(61.50 38.64)"/>
     <use href="#hex--hex-grid-8x6--minimal" class="tile t-plain" transform="translate(61.50 47.30)"/>
     <use href="#hex--hex-grid-8x6--minimal" class="tile t-plain" transform="translate(61.50 55.96)"/>
+  </g>
+</svg>`,
+  "square-grid": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 62" width="62mm" height="62mm"
+     class="square-grid-8x8--minimal bgg-board" data-category="boards" data-type="square-grid"
+     data-title="Square Grid 8x8" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .square-grid-8x8--minimal .light { fill: var(--paper); }
+    .square-grid-8x8--minimal .dark { fill: var(--secondary); }
+    .square-grid-8x8--minimal .edge { fill: none; stroke: var(--ink); stroke-width: .8; }
+  </style>
+  <g id="square-grid--square-grid-8x8--minimal">
+    <rect class="light" x="3.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="3.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="3.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="3.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="3.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="10.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="10.00" y="52.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="17.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="17.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="24.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="24.00" y="52.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="31.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="31.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="38.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="38.00" y="52.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="3.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="10.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="17.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="24.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="31.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="38.00" width="7" height="7"/>
+    <rect class="light" x="45.00" y="45.00" width="7" height="7"/>
+    <rect class="dark" x="45.00" y="52.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="3.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="10.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="17.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="24.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="31.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="38.00" width="7" height="7"/>
+    <rect class="dark" x="52.00" y="45.00" width="7" height="7"/>
+    <rect class="light" x="52.00" y="52.00" width="7" height="7"/>
+    <rect class="edge" x="3" y="3" width="56" height="56"/>
+  </g>
+</svg>`,
+  "race-track": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 119.00 83.00" width="119.0mm" height="83.0mm"
+     class="race-track-28--minimal bgg-board" data-category="boards" data-type="race-track"
+     data-title="Race Track 28" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <style>
+    .race-track-28--minimal .tcell { stroke: var(--ink); stroke-width: .5; }
+    .race-track-28--minimal .plain { fill: var(--paper); }
+    .race-track-28--minimal .alt { fill: var(--secondary); }
+    .race-track-28--minimal .bonus { fill: var(--gold); }
+    .race-track-28--minimal .start { fill: var(--primary); stroke-width: .8; }
+    .race-track-28--minimal .cellnum { font-family: var(--font-display); font-size: 2.6px; font-weight: 700; fill: var(--on-primary); text-anchor: middle; }
+    .race-track-28--minimal .lane { fill: none; stroke: var(--ink); stroke-width: .3; stroke-dasharray: 1.5 1.5; opacity: .35; }
+  </style>
+  <g id="race-track--race-track-28--minimal">
+    <ellipse class="lane" cx="59.50" cy="41.50" rx="52.00" ry="34.00"/>
+    <g transform="translate(59.50 7.50) rotate(0.0)">
+      <rect class="tcell start" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      <text class="cellnum" x="0" y="1.3">S</text>
+    </g>
+    <g transform="translate(71.07 8.35) rotate(12.9)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(82.06 10.87) rotate(25.7)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(91.92 14.92) rotate(38.6)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(100.16 20.30) rotate(51.4)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(106.35 26.75) rotate(64.3)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(110.20 33.93) rotate(77.1)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(111.50 41.50) rotate(90.0)">
+      <rect class="tcell bonus" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      <text class="cellnum" x="0" y="1.3">+</text>
+    </g>
+    <g transform="translate(110.20 49.07) rotate(102.9)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(106.35 56.25) rotate(115.7)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(100.16 62.70) rotate(128.6)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(91.92 68.08) rotate(141.4)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(82.06 72.13) rotate(154.3)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(71.07 74.65) rotate(167.1)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(59.50 75.50) rotate(180.0)">
+      <rect class="tcell bonus" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      <text class="cellnum" x="0" y="1.3">+</text>
+    </g>
+    <g transform="translate(47.93 74.65) rotate(192.9)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(36.94 72.13) rotate(205.7)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(27.08 68.08) rotate(218.6)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(18.84 62.70) rotate(231.4)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(12.65 56.25) rotate(244.3)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(8.80 49.07) rotate(257.1)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(7.50 41.50) rotate(270.0)">
+      <rect class="tcell bonus" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      <text class="cellnum" x="0" y="1.3">+</text>
+    </g>
+    <g transform="translate(8.80 33.93) rotate(282.9)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(12.65 26.75) rotate(295.7)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(18.84 20.30) rotate(308.6)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(27.08 14.92) rotate(321.4)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(36.94 10.87) rotate(334.3)">
+      <rect class="tcell plain" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
+    <g transform="translate(47.93 8.35) rotate(347.1)">
+      <rect class="tcell alt" x="-3.5" y="-3.5" width="7" height="7" rx="1.6"/>
+      
+    </g>
   </g>
 </svg>`,
 };

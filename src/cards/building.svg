@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · building card — cost gems row, capacity pips, income footer -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
+     class="bgg-card bgg-card--building" data-category="cards" data-type="building"
+     data-title="Building Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .body { font-size: 3.6px; }
+    .income { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; fill: var(--on-primary); text-anchor: middle; }
+    .cap { font-size: 2.4px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: end; }
+    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .art { fill: url(#art-bg); stroke: var(--ink); stroke-width: .55; }
+    .pip { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .pip-off { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+  </style>
+  <defs>
+    <linearGradient id="art-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+    <symbol id="icon-hall" viewBox="0 0 24 24">
+      <path d="M12 2 21 8H3Z" fill="var(--primary)"/>
+      <path d="M5 9h14v10H5Z" fill="var(--primary-2)"/>
+      <path d="M10 12h4v7h-4Z" fill="var(--secondary)"/>
+    </symbol>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="61" height="86" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="57.4" height="82.4" rx="2"/>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="4" width="54" height="9.5" rx="1.8"/>
+    <text class="title" x="31.5" y="10.2">MERCHANT HALL</text>
+  </g>
+  <g id="art-slot" data-slot="art">
+    <rect class="art" x="5" y="16.5" width="53" height="24" rx="1.4"/>
+    <use href="#icon-hall" x="22" y="19" width="19" height="19"/>
+  </g>
+  <g id="capacity" data-slot="capacity">
+    <text class="cap" x="58" y="44.6">CAPACITY</text>
+    <circle class="pip" cx="43" cy="47.5" r="1.7"/>
+    <circle class="pip" cx="47.6" cy="47.5" r="1.7"/>
+    <circle class="pip" cx="52.2" cy="47.5" r="1.7"/>
+    <circle class="pip-off" cx="56.8" cy="47.5" r="1.7"/>
+  </g>
+  <g id="type-strip">
+    <rect class="strip" x="15" y="50.5" width="33" height="5.4" rx="2.7"/>
+    <text class="type-label" x="31.5" y="54.1">BUILDING</text>
+  </g>
+  <g id="text-box">
+    <rect class="panel" x="5" y="58" width="53" height="19.5" rx="1.4"/>
+    <text class="body" x="7.5" y="63">Place a worker to trade:</text>
+    <text class="body" x="7.5" y="67.6">each unused capacity is</text>
+    <text class="body" x="7.5" y="72.2">one extra good at round end.</text>
+  </g>
+  <g id="footer">
+    <text class="footer" x="31.5" y="81.4">MATTERS OF THE REALM · 052</text>
+  </g>
+</svg>

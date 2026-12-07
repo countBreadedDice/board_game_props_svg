@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="28mm" class="standee--dark-fantasy bgg-pawn bgg-pawn--standee" data-category="pawns" data-debug="off" data-size="20mm" data-title="Standee (cardboard miniature)" data-type="standee" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 40 56">
+  <style>
+    .standee--dark-fantasy .silhouette { fill: var(--primary); }
+    .standee--dark-fantasy .post { fill: var(--primary-2); }
+    .standee--dark-fantasy .base { fill: var(--secondary); stroke: var(--ink); stroke-width: 1.2; }
+    .standee--dark-fantasy .tab { fill: var(--primary-2); stroke: var(--ink); stroke-width: .8; }
+    .standee--dark-fantasy .shade { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="standee--standee--dark-fantasy">
+    <ellipse cx="20" cy="53" class="shade" rx="16" ry="2.6"/>
+    <path d="M20 3a5.5 5.5 0 0 1 5.5 5.5A5.5 5.5 0 0 1 20 14a5.5 5.5 0 0 1-5.5-5.5A5.5 5.5 0 0 1 20 3m-7 14q7-3 14 0l3 17q-10 4-20 0Z" class="silhouette"/>
+    <path d="M18 34h4v8h-4z" class="post"/>
+    <rect width="8" height="5" x="16" y="39" class="tab" rx="1"/>
+    <ellipse cx="20" cy="47.5" class="base" rx="14" ry="5"/>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="equipment--bridge--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 57 80">
+  <g class="bgp-scale" transform="scale(.90476 .90909)">
+    <style>
+      .equipment--bridge--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .equipment--bridge--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .equipment--bridge--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+    .equipment--bridge--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .equipment--bridge--minimal .body { font-size: 3.6px; }
+    .equipment--bridge--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .equipment--bridge--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .equipment--bridge--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .equipment--bridge--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .equipment--bridge--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .equipment--bridge--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .equipment--bridge--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .equipment--bridge--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .equipment--bridge--minimal .art { fill: url(#art-bg--equipment--bridge--minimal); stroke: var(--ink); stroke-width: .55; }
+    .equipment--bridge--minimal .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+    .equipment--bridge--minimal .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
+    .equipment--bridge--minimal .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .equipment--bridge--minimal .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+    .equipment--bridge--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .equipment--bridge--minimal.bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    </style>
+    <defs>
+      <linearGradient id="art-bg--equipment--bridge--minimal" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0%" stop-color="var(--secondary)"/>
+        <stop offset="100%" stop-color="var(--paper)"/>
+      </linearGradient>
+      <symbol id="cost-gem--equipment--bridge--minimal" viewBox="0 0 24 24">
+        <path fill="var(--primary)" stroke="var(--gold)" stroke-width="1.4" d="M12 1.5 21.5 7v10L12 22.5 2.5 17V7Z"/>
+      </symbol>
+    </defs>
+    <g id="card-face--equipment--bridge--minimal">
+      <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+      <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+    </g>
+    <g id="title-band--equipment--bridge--minimal">
+      <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+      <text x="36.5" y="10.2" class="title">OAKEN BUCKLER</text>
+    </g>
+    <g id="cost--equipment--bridge--minimal">
+      <use width="11.5" height="11.5" x="3.2" y="2.8" href="#cost-gem--equipment--bridge--minimal"/>
+      <text x="9" y="10.3" class="cost">3</text>
+    </g>
+    <g id="art-slot--equipment--bridge--minimal" data-slot="art">
+      <rect width="53" height="24" x="5" y="16.5" class="art" rx="1.4"/>
+      <text x="31.5" y="29.6" class="hint">ARTWORK</text>
+    </g>
+    <g id="slot-row--equipment--bridge--minimal" data-slot="equip-slots">
+      <rect width="6.5" height="6.5" x="5" y="43" class="slot-icon" rx="1.2"/>
+      <text x="8.25" y="47.6" class="slot-letter">H</text>
+      <rect width="6.5" height="6.5" x="13" y="43" class="slot-icon" rx="1.2"/>
+      <text x="16.25" y="47.6" class="slot-letter">O</text>
+      <rect width="6.5" height="6.5" x="21" y="43" class="slot-icon" rx="1.2"/>
+      <text x="24.25" y="47.6" class="slot-letter">F</text>
+    </g>
+    <g id="durability--equipment--bridge--minimal">
+      <circle cx="44" cy="46.2" r="1.9" class="pip-full"/>
+      <circle cx="49" cy="46.2" r="1.9" class="pip-full"/>
+      <circle cx="54" cy="46.2" r="1.9" class="pip-full"/>
+      <circle cx="59" cy="46.2" r="1.9" class="pip-lost"/>
+    </g>
+    <g id="type-strip--equipment--bridge--minimal">
+      <rect width="34" height="5.4" x="14.5" y="51.5" class="strip" rx="2.7"/>
+      <text x="31.5" y="55.1" class="type-label">EQUIPMENT</text>
+    </g>
+    <g id="text-box--equipment--bridge--minimal">
+      <rect width="53" height="19.5" x="5" y="58.5" class="panel" rx="1.4"/>
+      <text x="7.5" y="63.4" class="body">Equip: +2 defense while this</text>
+      <text x="7.5" y="68" class="body">item has at least 1 durability.</text>
+      <text x="7.5" y="75.6" class="flavor">&quot;Not pretty. Effective.&quot;</text>
+    </g>
+    <text id="footer--equipment--bridge--minimal" x="31.5" y="82" class="footer">MATTERS OF THE REALM · 021</text>
+  </g>
+</svg>

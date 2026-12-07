@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · pulsing position marker (digital) — arrow with a ring
+     that expands and fades, the "you are here / whose turn" tell. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="20mm" height="20mm"
+     class="bgg-anim bgg-anim--marker-ping" data-category="animated" data-type="marker-ping"
+     data-title="Turn Marker (ping)" data-size="20mm" style="{{THEME_VARS}}">
+  <style>
+    .bgg-anim--marker-ping .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+    .bgg-anim--marker-ping .sheen { fill: var(--on-primary); opacity: .25; }
+    .bgg-anim--marker-ping .ping { fill: none; stroke: var(--gold); stroke-width: 1.2; }
+    .bgg-anim--marker-ping .shadow { fill: var(--ink); opacity: .12; }
+    .bgg-anim--marker-ping .ping {
+      transform-box: fill-box; transform-origin: 50% 50%;
+      animation: markerPingRing 1.6s ease-out infinite;
+    }
+    .bgg-anim--marker-ping .hop {
+      transform-box: fill-box; transform-origin: 50% 100%;
+      animation: markerPingHop 1.6s ease-in-out infinite;
+    }
+    @keyframes markerPingRing {
+      from { transform: scale(.55); opacity: .9; }
+      to   { transform: scale(1.15); opacity: 0; }
+    }
+    @keyframes markerPingHop {
+      0%, 100% { transform: translateY(0); }
+      45% { transform: translateY(-2px) scale(1.02); }
+      50% { transform: translateY(-2.4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bgg-anim--marker-ping .ping, .bgg-anim--marker-ping .hop { animation: none; }
+      .bgg-anim--marker-ping .ping { opacity: .5; }
+    }
+    @media print {
+      .bgg-anim--marker-ping .ping, .bgg-anim--marker-ping .hop { animation: none; }
+      .bgg-anim--marker-ping .ping { opacity: .5; }
+    }
+  </style>
+  <g id="placement" transform="translate(0 0)">
+    <circle class="ping" cx="25" cy="25" r="21"/>
+    <g transform="translate(0 0)">
+      <g class="hop">
+        <ellipse class="shadow" cx="25" cy="47" rx="13" ry="2"/>
+        <path class="arrow" d="M25 4 44 26 32 24 34 46 H16 L18 24 6 26Z"/>
+        <path class="sheen" d="M25 8 38 24.5 31.5 23.6 25 13Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

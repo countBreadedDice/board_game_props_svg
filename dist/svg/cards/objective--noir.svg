@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="objective--noir bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 63 88">
+  <style>
+    .objective--noir text { font-family: var(--font-body); fill: var(--ink); }
+    .objective--noir .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .objective--noir .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .objective--noir .body { font-size: 3.6px; }
+    .objective--noir .value { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .objective--noir .value-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--noir .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--noir .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .objective--noir .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .objective--noir .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .objective--noir .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .objective--noir .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .objective--noir .check { fill: var(--paper); stroke: var(--ink); stroke-width: .5; }
+    .objective--noir .reward { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+  </style>
+  <g id="card-face--objective--noir">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.4" height="82.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="title-band--objective--noir">
+    <rect width="54" height="9.5" x="4.5" y="4" class="banner" rx="1.8"/>
+    <text x="31.5" y="10.2" class="title">UNITE THE GUILDS</text>
+  </g>
+  <g id="reward--objective--noir">
+    <rect width="18" height="16" x="40" y="16.5" class="reward" rx="1.6"/>
+    <text x="49" y="26.4" class="value">10</text>
+    <text x="49" y="30.4" class="value-lbl">POINTS</text>
+  </g>
+  <g id="checklist--objective--noir" data-slot="progress">
+    <rect width="32" height="40.5" x="5" y="16.5" class="panel" rx="1.4"/>
+    <circle cx="9.5" cy="22" r="2" class="check"/>
+    <text x="13.5" y="23.2" class="body">Trade 3 times</text>
+    <circle cx="9.5" cy="31.5" r="2" class="check"/>
+    <text x="13.5" y="32.7" class="body">Build 2 halls</text>
+    <circle cx="9.5" cy="41" r="2" class="check"/>
+    <text x="13.5" y="42.2" class="body">Ally 2 guilds</text>
+    <circle cx="9.5" cy="50.5" r="2" class="check"/>
+    <text x="13.5" y="51.7" class="body">End of round 6</text>
+  </g>
+  <g id="text-box--objective--noir">
+    <rect width="53" height="18" x="5" y="59.5" class="panel" rx="1.4"/>
+    <text x="7.5" y="64.6" class="body">Score when all four conditions</text>
+    <text x="7.5" y="69.2" class="body">are met; partial progress scores 0.</text>
+  </g>
+  <text id="footer--objective--noir" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 088</text>
+</svg>

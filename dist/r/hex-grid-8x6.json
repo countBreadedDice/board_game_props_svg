@@ -2,7 +2,7 @@
   "name": "hex-grid-8x6",
   "type": "registry:component",
   "title": "Hex Board 8x6",
-  "description": "Board-game prop “Hex Board 8x6” (boards, 70.5 x 64 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
+  "description": "Board-game prop “Hex Board 8x6” (boards, 70.5 x 64.3 mm). SVG with mm-unit viewBox; theme via CSS custom properties, override with the themeVars prop.",
   "homepage": "https://countBreadedDice.github.io/board_game_props_svg",
   "files": [
     {

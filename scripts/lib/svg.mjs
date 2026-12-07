@@ -37,13 +37,37 @@ export function readMeta(markup) {
   const attr = (name) => (markup.match(new RegExp(`data-${name}="([^"]*)"`)) || [])[1] || ''
   const w = (markup.match(/width="([\d.]+)mm"/) || [])[1]
   const h = (markup.match(/height="([\d.]+)mm"/) || [])[1]
+  const sizes = attr('sizes').split(/\s+/).filter(Boolean)
   return {
     type: attr('type'),
     title: attr('title'),
     category: attr('category'),
     size: attr('size') || (w && h ? `${w}x${h}mm` : ''),
     dims: w && h ? `${w} x ${h} mm` : '',
+    baseW: Number(w), baseH: Number(h),
+    sizes: sizes.length ? sizes : [attr('size') || 'single'],
   }
+}
+
+/**
+ * Re-render a themed base-size asset at another card size via a scale-group
+ * wrapper. Intended ONLY for near-uniform aspects (poker→bridge→jumbo differ
+ * <1%; squishier formats deserve native templates). viewBox/width/height/
+ * data-size are rewritten; content is wrapped, not reflowed.
+ */
+export function rescaleSvg(markup, preset, baseW, baseH, sizeName) {
+  const { w, h } = preset
+  const sx = (w / baseW).toFixed(5), sy = (h / baseH).toFixed(5)
+  let out = markup
+    .replace(/viewBox="0 0 [\d.]+ [\d.]+"/, `viewBox="0 0 ${w} ${h}"`)
+    .replace(/width="[\d.]+mm"/, `width="${w}mm"`)
+    .replace(/height="[\d.]+mm"/, `height="${h}mm"`)
+    .replace(/data-size="[^"]*"/, `data-size="${sizeName}"`)
+  const svgStart = out.indexOf('<svg')
+  const openEnd = out.indexOf('>', svgStart) + 1
+  return out.slice(0, openEnd)
+    + `\n  <g class="bgp-scale" transform="scale(${sx} ${sy})">`
+    + out.slice(openEnd).replace(/<\/svg>\s*$/, '</g>\n</svg>\n')
 }
 
 /** True when SVGO was found and actually ran during this build. */
@@ -53,20 +77,31 @@ export function svgoActive() {
 
 /** Prefix every CSS rule in the file's <style> block(s) with an asset-unique
  *  class (also injected on the root svg), so inlined assets never collide:
- *  meeple's `.body` vs dice's `.body` is the canonical victim. Guards:
- *  at-rules (@media/@keyframes) stay; keyframe steps (%, from, to) stay. */
+ *  meeple's `.body` vs dice's `.body` is the canonical victim.
+ *  Selector intelligence:
+ *   - rules already starting at the ROOT element (first class is one of the
+ *     root's own classes) get a COMPOUND prefix `.scope.rootclass …` — a
+ *     descendant prefix there could never match (no element is its own ancestor)
+ *   - everything else gets `.scope …` descendant prefix
+ *   - at-rules and keyframe steps (%, from, to) are never prefixed. */
 export function scopeStyles(markup, scopeClass) {
   const KEYFRAME_STEP = /^(?:\d+%(?:\s*,\s*\d+%)*|from|to)(?:\s*,\s*(?:from|to|\d+%))*$/;
+  const rootClsM = markup.match(/<svg\b[^>]*?\sclass="([^"]*)"/);
+  const rootClasses = new Set((rootClsM ? rootClsM[1] : '').split(/\s+/));
+  const scoped = (rawSel) => rawSel.split(',').map((piece) => {
+    const s = piece.trim();
+    const first = (s.match(/^\.[\w-]+/) || [''])[0];
+    if (first && rootClasses.has(first.slice(1))) return `.${scopeClass}${s}`;   // compound: same element
+    return `.${scopeClass} ${s}`;                                                  // descendant
+  }).join(', ');
   const out = markup.replace(/<style>([\s\S]*?)<\/style>/g, (blk, css) =>
     '<style>' + css.replace(/(^|\n|;|\})([ \t]*)([^\r\n{}@;][^{}\r\n]*?)\{/g, (mm, lead, indent, rawSel) => {
       const sel = rawSel.trim();
       if (!sel || sel.startsWith('@') || KEYFRAME_STEP.test(sel)) return mm;
-      const prefixed = sel.split(',').map((p) => `.${scopeClass} ${p.trim()}`).join(', ');
-      return `${lead}${indent}${prefixed} {`;
+      return `${lead}${indent}${scoped(sel)} {`;
     }) + '</style>');
   // put the scope class on the root svg
-  const clsM = out.match(/<svg\b[^>]*\sclass="([^"]*)"/);
-  if (clsM) return out.replace(clsM[0], clsM[0].replace(`class="`, `class="${scopeClass} `));
+  if (rootClsM) return out.replace(rootClsM[0], rootClsM[0].replace(`class="`, `class="${scopeClass} `));
   return out.replace('<svg ', `<svg class="${scopeClass}" `);
 }
 

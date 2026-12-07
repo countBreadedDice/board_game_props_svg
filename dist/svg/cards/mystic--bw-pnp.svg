@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="120mm" class="mystic--bw-pnp bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 70 120">
+  <style>
+    .mystic--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
+    .mystic--bw-pnp .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
+    .mystic--bw-pnp .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
+    .mystic--bw-pnp .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--bw-pnp .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--bw-pnp .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .mystic--bw-pnp .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
+    .mystic--bw-pnp .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--bw-pnp .well { fill: url(#well-bg--mystic--bw-pnp); stroke: var(--gold); stroke-width: .6; }
+    .mystic--bw-pnp .nameplate { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .mystic--bw-pnp .arch { fill: none; stroke: var(--gold); stroke-width: .55; opacity: .8; }
+  </style>
+  <defs>
+    <linearGradient id="well-bg--mystic--bw-pnp" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--mystic--bw-pnp">
+    <rect width="68" height="118" x="1" y="1" class="card-face" rx="4"/>
+    <rect width="63.2" height="113.2" x="3.4" y="3.4" class="frame" rx="2.6"/>
+  </g>
+  <g id="crown--mystic--bw-pnp">
+    <rect width="26" height="11" x="22" y="6.5" class="crown" rx="2"/>
+    <text x="35" y="14.4" class="numeral">XVIII</text>
+  </g>
+  <g id="art-slot--mystic--bw-pnp" data-slot="art">
+    <rect width="58" height="66" x="6" y="22" class="well" rx="1.8"/>
+    <path d="M12 82V38a23 23 0 0 1 46 0v44" class="arch"/>
+    <text x="35" y="56" class="hint">ARTWORK</text>
+  </g>
+  <g id="nameplate--mystic--bw-pnp">
+    <rect width="58" height="10.5" x="6" y="91" class="nameplate" rx="1.8"/>
+    <text x="35" y="97.9" class="name">THE LANTERN</text>
+  </g>
+  <g id="meaning--mystic--bw-pnp">
+    <text x="35" y="107.4" class="meaning">hope kept in a dark year</text>
+    <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
+  </g>
+</svg>

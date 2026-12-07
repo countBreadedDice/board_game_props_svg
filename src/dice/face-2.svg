@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · flat die face 2 (20x20). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="20mm" height="20mm"
+     class="bgg-die bgg-die--face-2" data-category="dice" data-type="die-face-2"
+     data-title="Die Face 2" data-size="20mm" style="{{THEME_VARS}}">
+  <style>
+    .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+    .pip  { fill: var(--ink); }
+  </style>
+  <defs><circle id="pip" r="3"/></defs>
+  <g id="die-face">
+    <rect class="face" x="2" y="2" width="36" height="36" rx="6"/>
+    <use class="pip" href="#pip" x="11" y="11"/>
+    <use class="pip" href="#pip" x="29" y="29"/>
+  </g>
+</svg>

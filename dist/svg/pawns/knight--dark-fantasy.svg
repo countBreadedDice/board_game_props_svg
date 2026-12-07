@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="knight--dark-fantasy bgg-pawn bgg-pawn--knight" data-category="pawns" data-debug="off" data-size="20mm" data-title="Knight Pawn" data-type="knight" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 100 100">
+  <style>
+    .knight--dark-fantasy .body { fill: var(--primary); }
+    .knight--dark-fantasy .eye { fill: var(--paper); }
+    .knight--dark-fantasy .shade { fill: var(--ink); opacity: .15; }
+    .knight--dark-fantasy .base { fill: var(--primary); stroke: var(--ink); stroke-opacity: .35; stroke-width: 2; }
+  </style>
+  <ellipse cx="50" cy="95" class="shade" rx="26" ry="4"/>
+  <g id="knight--knight--dark-fantasy">
+    <path d="M38 84c-2-14 2-24 10-30-8 2-15-1-17-9-1-5 1-9 5-12-1-6 2-14 10-19 6-4 14-5 20-2l8-6c1 5-1 9-5 12 5 4 7 11 5 20-2 14-10 24-16 32-3 5-4 10-4 14Z" class="body"/>
+    <path d="M33 84h27q4 0 4 4 0 3-4 3H33q-4 0-4-3 0-4 4-4Z" class="base"/>
+    <circle cx="58" cy="22" r="3.2" class="eye"/>
+  </g>
+</svg>

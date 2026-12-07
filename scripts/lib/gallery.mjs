@@ -5,13 +5,13 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const attr = (s) => esc(s).replace(/"/g, '&quot;')
 
 const CATEGORY_META = {
-  cards:    { title: 'Cards',       lead: 'Card templates on the poker 63×88 trim — resource, action, character, equipment and back. Every element reads the theme variables.' },
-  dice:     { title: 'Dice',        lead: 'Isometric d6 plus true-scale paper nets for d4–d20, unfolded by exact hinge geometry and overlap-proven at build time.' },
-  pawns:    { title: 'Pawns',       lead: 'The meeple, composed from editable primitives — head, arms and base stay individually shapeable.' },
-  tokens:   { title: 'Tokens',      lead: 'Currency chips sized in millimetres for real cardboard or crisp on-screen play.' },
+  cards:    { title: 'Cards',       lead: 'Portrait types (resource, action, character, equipment, event, objective, monster, building, reference, rules, back) across the poker/bridge/jumbo size family; landscape types (scene, duel, mission banner, back) at 88×63 and 80×57; native tarot and mini layouts.' },
+  dice:     { title: 'Dice',        lead: 'Isometric d4/d6/d8, flat faces 1–6, true-scale paper nets d4–d20 unfolded by exact hinge geometry, and baked 3D perspective renders.' },
+  pawns:    { title: 'Pawns',       lead: 'Meeple, knight, rabbit, wizard, and the cardboard standee — composed from editable primitives.' },
+  tokens:   { title: 'Tokens',      lead: 'Currency chip, gold coin, resource cube, victory star, turn-marker arrow — all sized in millimetres.' },
   animated: { title: 'Animated',    lead: 'Digital-first props driven by scoped CSS keyframes — reduced-motion gated and print-static by design.' },
-  boards:   { title: 'Boards',      lead: 'Generated modular hex-grid boards, terrain sampled deterministically so every build matches the last.' },
-  print:    { title: 'Print',       lead: 'A4 nine-up imposition sheets with trim outlines and crop marks — print at 100% and cut.' },
+  boards:   { title: 'Boards',      lead: 'Generated hex grids, checker squares, race-track rings, and the dice tray — deterministic per theme.' },
+  print:    { title: 'Print',       lead: 'A4 imposition sheets per size family — 9-up poker, 8-up landscape, 16-up mini, 4-up tarot — with trim outlines and crop marks.' },
 }
 const ORDER = ['cards', 'dice', 'pawns', 'tokens', 'animated', 'boards', 'print']
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="cube--scifi bgg-token bgg-token--cube" data-category="tokens" data-debug="off" data-size="20mm" data-title="Resource Cube" data-type="cube" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <style>
+    .cube--scifi .cube-top { fill: var(--paper); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+    .cube--scifi .cube-left { fill: var(--secondary); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+    .cube--scifi .cube-right { fill: var(--primary-2); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+    .cube--scifi .shadow { fill: var(--ink); opacity: .15; }
+  </style>
+  <g id="cube--cube--scifi">
+    <ellipse cx="25" cy="45.5" class="shadow" rx="15" ry="2.6"/>
+    <path d="m25 8 16 9-16 9-16-9Z" class="cube-top"/>
+    <path d="m9 17 16 9v16L9 33Z" class="cube-left"/>
+    <path d="m25 26 16-9v16l-16 9Z" class="cube-right"/>
+  </g>
+</svg>

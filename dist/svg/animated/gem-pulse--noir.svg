@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="gem-pulse--noir bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 14 14">
   <style>
-    .gem-pulse--noir .bgg-anim--gem-pulse .gem { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
-    .gem-pulse--noir .bgg-anim--gem-pulse .val { font-family: var(--font-display); font-weight: 700; font-size: 5.2px; fill: var(--on-primary); text-anchor: middle; }
-    .gem-pulse--noir .bgg-anim--gem-pulse .ring { fill: none; stroke: var(--gold); stroke-width: .45; stroke-dasharray: 1.2 .9; }
-    .gem-pulse--noir .bgg-anim--gem-pulse .pulse {
+    .gem-pulse--noir.bgg-anim--gem-pulse .gem { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
+    .gem-pulse--noir.bgg-anim--gem-pulse .val { font-family: var(--font-display); font-weight: 700; font-size: 5.2px; fill: var(--on-primary); text-anchor: middle; }
+    .gem-pulse--noir.bgg-anim--gem-pulse .ring { fill: none; stroke: var(--gold); stroke-width: .45; stroke-dasharray: 1.2 .9; }
+    .gem-pulse--noir.bgg-anim--gem-pulse .pulse {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: pulseGem 1.4s ease-in-out infinite alternate;
     }
-    .gem-pulse--noir .bgg-anim--gem-pulse .ring-wave {
+    .gem-pulse--noir.bgg-anim--gem-pulse .ring-wave {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: pulseGemRing 1.4s ease-out infinite;
@@ -22,12 +22,12 @@
       to   { transform: scale(1.22); opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .gem-pulse--noir .bgg-anim--gem-pulse .pulse, .gem-pulse--noir .bgg-anim--gem-pulse .ring-wave { animation: none; }
-      .gem-pulse--noir .bgg-anim--gem-pulse .ring-wave { opacity: .45; }
+      .gem-pulse--noir.bgg-anim--gem-pulse .pulse, .gem-pulse--noir.bgg-anim--gem-pulse .ring-wave { animation: none; }
+      .gem-pulse--noir.bgg-anim--gem-pulse .ring-wave { opacity: .45; }
     }
     @media print {
-      .gem-pulse--noir .bgg-anim--gem-pulse .pulse, .gem-pulse--noir .bgg-anim--gem-pulse .ring-wave { animation: none; }
-      .gem-pulse--noir .bgg-anim--gem-pulse .ring-wave { opacity: .45; }
+      .gem-pulse--noir.bgg-anim--gem-pulse .pulse, .gem-pulse--noir.bgg-anim--gem-pulse .ring-wave { animation: none; }
+      .gem-pulse--noir.bgg-anim--gem-pulse .ring-wave { opacity: .45; }
     }
   </style>
   <g id="placement--gem-pulse--noir" transform="translate(7 7)">

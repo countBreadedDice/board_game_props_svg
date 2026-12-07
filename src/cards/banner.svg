@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · banner card (landscape 88x63) — wide mission/rules band:
+     full-width title, left emblem, two columns of short clauses. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 63" width="88mm" height="63mm"
+     class="bgg-card bgg-card--banner" data-category="cards" data-type="banner"
+     data-title="Mission Banner (Landscape)" data-size="landscape" data-sizes="landscape bridge-landscape" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); letter-spacing: .15px; text-anchor: middle; }
+    .type-label { font-size: 2.6px; letter-spacing: 2px; fill: var(--on-primary); text-anchor: middle; }
+    .col-hd { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: 1px; fill: var(--primary); }
+    .body { font-size: 2.9px; }
+    .footer { font-size: 2.2px; letter-spacing: .4px; fill: var(--ink-soft); text-anchor: middle; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .strip { fill: var(--primary-2); }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .emblem { fill: var(--secondary); stroke: var(--gold); stroke-width: .6; }
+    .divline { stroke: var(--ink-soft); stroke-width: .3; stroke-dasharray: 1 .8; }
+  </style>
+  <defs>
+    <symbol id="icon-flag" viewBox="0 0 24 24">
+      <path d="M5 2v20" stroke="var(--primary)" stroke-width="2.4"/>
+      <path d="M6.5 3 19 6l-4.5 3.5L19 13 6.5 16Z" fill="var(--gold)"/>
+    </symbol>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="86" height="61" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="82.4" height="57.4" rx="2"/>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="4.5" width="79" height="9" rx="1.8"/>
+    <text class="title" x="44" y="10.4">THE LONG MARCH — MISSION BRIEF</text>
+  </g>
+  <g id="emblem" data-slot="icon">
+    <circle class="emblem" cx="13" cy="28" r="7.5"/>
+    <use href="#icon-flag" x="8" y="21.5" width="11" height="11"/>
+    <rect class="strip" x="6.5" y="38" width="13" height="4.6" rx="2.3"/>
+    <text class="type-label" x="13" y="41.2">MISSION</text>
+  </g>
+  <g id="column-1">
+    <rect class="panel" x="23.5" y="16.5" width="31" height="32" rx="1.4"/>
+    <text class="col-hd" x="25.5" y="21">MOVE</text>
+    <text class="body" x="25.5" y="25.4">Cross the mountain pass</text>
+    <text class="body" x="25.5" y="29.4">before round 8.</text>
+    <text class="col-hd" x="25.5" y="35.4">SUPPLY</text>
+    <text class="body" x="25.5" y="39.8">Keep 2+ goods per unit</text>
+    <text class="body" x="25.5" y="43.8">or lose one at upkeep.</text>
+  </g>
+  <g id="column-2">
+    <rect class="panel" x="56.5" y="16.5" width="27" height="32" rx="1.4"/>
+    <text class="col-hd" x="58.5" y="21">REWARD</text>
+    <text class="body" x="58.5" y="25.4">+8 score and the pass</text>
+    <text class="body" x="58.5" y="29.4">stays open for you.</text>
+    <text class="col-hd" x="58.5" y="35.4">FAIL</text>
+    <text class="body" x="58.5" y="39.8">Rivals gain a free</text>
+    <text class="body" x="58.5" y="43.8">fort in the foothills.</text>
+  </g>
+  <line class="divline" x1="55.7" y1="18.5" x2="55.7" y2="46.5"/>
+  <g id="footer">
+    <text class="footer" x="44" y="54.5">SOLO VARIANT: REDUCE SUPPLY TO 1 GOOD PER UNIT</text>
+    <text class="footer" x="44" y="59">MATTERS OF THE REALM · 118</text>
+  </g>
+</svg>
