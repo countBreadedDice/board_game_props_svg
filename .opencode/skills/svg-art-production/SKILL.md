@@ -1,6 +1,6 @@
 ---
 name: SVG Art & Production
-description: Author, theme, validate, and ship production-grade SVG graphics and asset libraries — icons, cards, dice, boards, diagrams, print-ready sheets. Use when generating SVG programmatically, setting up a template×theme pipeline, extending a props/asset library, validating SVG correctness, or producing print/imposition output.
+description: Author, theme, validate, and ship production-grade SVG graphics and asset libraries — icons, cards, dice, boards, diagrams, print-ready sheets — plus SVG/CSS animation for web use. Use when generating SVG programmatically, setting up a template×theme pipeline, extending a props/asset library, validating SVG correctness, animating SVG in the browser, or producing print/imposition output.
 ---
 
 # SVG Art & Production
@@ -37,11 +37,14 @@ If the target repo already has a props pipeline (e.g. `scripts/build.mjs` + `tok
 - Overlap tests (SAT): bare point/edge contact between hinged faces is NOT overlap; use a small positive tolerance, else every valid net is rejected.
 - Platonic duals must share chirality: icosa `(0,±1,±φ)` pairs with dodeca rings `(0,±φ,±1/φ)` — the mirror set silently produces degenerate faces.
 - `<use>` inherits custom properties from its **original tree** in some renderers — inline content or re-declare vars at the use site for runtime theming.
+- **CSS `transform` animations overwrite an element's `transform="translate(…)"` attribute** (same property — the animation wins, the object flies away). Animate a child `<g>` inside a static wrapper `<g transform>`, never the positioned element itself.
+- **`transform-origin` percentages resolve against the SVG viewport unless `transform-box: fill-box`** is set — rotation/scaling pivots land in the wrong place (worse in Safari). Set both on every animated element. Details + loop/stagger recipes: `references/animation.md`.
 
 ## References
 
 - `references/conventions.md` — authoring contract: root attributes, ids, comments, entities, typography sizing table, patterns/gradients with vars.
 - `references/production.md` — pipeline architecture, safe SVGO config, manifest/gallery, print math (bleed, safe, imposition, crop marks), export commands (Inkscape/resvg).
 - `references/geometry.md` — mm coordinate math: grids, hex layout, polyhedral-net unfolding algorithm + numbering conventions.
+- `references/animation.md` — browser-side SVG/CSS motion: transform-box & wrapper gotchas, seamless loops, stagger/squash recipes, reduced-motion + print gating.
 - `scripts/check-svg.mjs` — mechanical validator (zero dependencies).
 - `scripts/screenshot.mjs` — headless visual capture helper (Edge/Chrome/Chromium autodetect).
