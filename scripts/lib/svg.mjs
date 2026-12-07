@@ -51,6 +51,25 @@ export function svgoActive() {
   return Boolean(svgoModule) && svgoModule !== null
 }
 
+/** Prefix every CSS rule in the file's <style> block(s) with an asset-unique
+ *  class (also injected on the root svg), so inlined assets never collide:
+ *  meeple's `.body` vs dice's `.body` is the canonical victim. Guards:
+ *  at-rules (@media/@keyframes) stay; keyframe steps (%, from, to) stay. */
+export function scopeStyles(markup, scopeClass) {
+  const KEYFRAME_STEP = /^(?:\d+%(?:\s*,\s*\d+%)*|from|to)(?:\s*,\s*(?:from|to|\d+%))*$/;
+  const out = markup.replace(/<style>([\s\S]*?)<\/style>/g, (blk, css) =>
+    '<style>' + css.replace(/(^|\n|;|\})([ \t]*)([^\r\n{}@;][^{}\r\n]*?)\{/g, (mm, lead, indent, rawSel) => {
+      const sel = rawSel.trim();
+      if (!sel || sel.startsWith('@') || KEYFRAME_STEP.test(sel)) return mm;
+      const prefixed = sel.split(',').map((p) => `.${scopeClass} ${p.trim()}`).join(', ');
+      return `${lead}${indent}${prefixed} {`;
+    }) + '</style>');
+  // put the scope class on the root svg
+  const clsM = out.match(/<svg\b[^>]*\sclass="([^"]*)"/);
+  if (clsM) return out.replace(clsM[0], clsM[0].replace(`class="`, `class="${scopeClass} `));
+  return out.replace('<svg ', `<svg class="${scopeClass}" `);
+}
+
 /** Minify/normalize with SVGO when the optional dependency is installed;
  *  otherwise pass the markup through untouched. cleanupIds and
  *  minifyStyles are disabled: readable ids/styles ARE the product here. */

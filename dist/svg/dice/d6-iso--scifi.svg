@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--scifi bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    .d6-iso--scifi .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
     /* shading overlays: structural black (theme-independent darkening, like debug guides).
        Using the ink variable here would LIGHTEN side faces on dark themes — inverted lighting. */
-    .shade-left  { fill: #000000; opacity: .10; }
-    .shade-right { fill: #000000; opacity: .20; }
-    .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
-    .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
-    .pip   { fill: var(--ink); }
-    .pip-lip { fill: var(--paper); }
+    .d6-iso--scifi .shade-left { fill: #000000; opacity: .10; }
+    .d6-iso--scifi .shade-right { fill: #000000; opacity: .20; }
+    .d6-iso--scifi .edge { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .d6-iso--scifi .rim { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .d6-iso--scifi .pip { fill: var(--ink); }
+    .d6-iso--scifi .pip-lip { fill: var(--paper); }
   </style>
   <defs>
     <radialGradient id="die-shadow--d6-iso--scifi" cx="50%" cy="50%" r="50%">

@@ -4,12 +4,12 @@
      light-dot flat shading via structural-black overlays). Theme-flips automatically:
      faces read the paper variable, values the ink variable. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
-     class="bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
+     class="d8-solid--noir bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
      data-title="D8 (3D render)" data-debug="off" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace">
   <style>
-    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d8-solid--noir .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .d8-solid--noir .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .d8-solid--noir .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d8-solid--noir" cx="50%" cy="50%" r="50%">

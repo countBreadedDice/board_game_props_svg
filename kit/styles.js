@@ -1,0 +1,57 @@
+/**
+ * styles.js — one stylesheet for all kit components (injected once).
+ * Kit chrome uses fixed neutral tokens; anything inside an SVG goes through
+ * the theme variables like the rest of the library.
+ * Tag selectors MUST be the custom element names: bg-die / bg-board / bg-pawn / bg-deck.
+ */
+
+export const KIT_CSS = `
+bg-die { display:inline-block; position:relative; width:110px; }
+bg-die > svg { width:100%; height:auto; display:block; }
+bg-die.rolling > svg { animation: bgpTumble 0.9s cubic-bezier(0.28, 0.84, 0.42, 1); transform-origin: 50% 50%; }
+@keyframes bgpTumble {
+  0%   { transform: rotate(0deg)    translateY(0)      scale(1); }
+  20%  { transform: rotate(80deg)   translateY(-14px)  scale(1.08); }
+  55%  { transform: rotate(240deg)  translateY(0)      scale(1); }
+  75%  { transform: rotate(340deg)  translateY(-6px)   scale(1.04); }
+  100% { transform: rotate(360deg)  translateY(0)      scale(1); }
+}
+bg-die .bgp-readout {
+  position:absolute; left:50%; bottom:-8px; translate:-50% 0; z-index:2;
+  background:#15181f; color:#f4f4f5; border:1px solid #ffffff26; border-radius:999px;
+  font:600 12px/1 ui-monospace,Consolas,monospace; padding:5px 11px; pointer-events:none;
+  animation: bgpPop 0.25s cubic-bezier(0.28, 0.84, 0.42, 1);
+}
+bg-die .bgp-readout[hidden] { display:none; }
+@keyframes bgpPop { from { transform:scale(.6); opacity:0 } to { transform:scale(1); opacity:1 } }
+
+bg-board { display:inline-block; position:relative; touch-action:none; }
+bg-board > svg { display:block; width:100%; height:auto; }
+bg-board .cell { fill: var(--paper); stroke: var(--ink); stroke-opacity:.32; stroke-width:.5; }
+bg-board .cell.hazard { fill: var(--secondary); }
+bg-board .cell.legal { fill: var(--gold); fill-opacity:.35; cursor:pointer; }
+bg-board .cell.invalid { fill: var(--ink); fill-opacity:.10; }
+
+bg-pawn { position:absolute; width:44px; height:44px; z-index:3; cursor:grab;
+  transform:translate(-50%,-50%); transition: left .18s ease, top .18s ease; }
+bg-pawn > svg { width:100%; height:auto; display:block; filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
+bg-pawn.dragging { transition:none; cursor:grabbing; z-index:9; }
+bg-pawn.illegal-return { transition: left .25s cubic-bezier(0.5, -0.3, 0.6, 1.3), top .25s cubic-bezier(0.5, -0.3, 0.6, 1.3); }
+
+bg-deck { display:inline-flex; gap:12px; align-items:flex-start; }
+bg-deck .bgp-stack { position:relative; width:96px; height:134px; flex:none; }
+bg-deck .bgp-card { position:absolute; inset:0; transition: transform .35s cubic-bezier(0.28,0.84,0.42,1), opacity .35s; }
+bg-deck .bgp-card svg { width:100%; height:auto; display:block;
+  filter:drop-shadow(0 2px 5px rgba(0,0,0,.30)); }
+bg-deck .bgp-discard { display:flex; flex-direction:column; gap:8px; }
+bg-deck .bgp-discard .bgp-card { position:static; width:64px; }
+`;
+
+export function injectKitStyles(doc) {
+  const d = doc || document;
+  if (d.getElementById('bgp-kit-css')) return;
+  const s = d.createElement('style');
+  s.id = 'bgp-kit-css';
+  s.textContent = KIT_CSS;
+  d.head.appendChild(s);
+}

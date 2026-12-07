@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
+<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-tumble--kids bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .bgg-anim--d6-tumble .body  { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+    .d6-tumble--kids .bgg-anim--d6-tumble .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
     /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */
-    .bgg-anim--d6-tumble .shade-left  { fill: #000000; opacity: .10; }
-    .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
-    .bgg-anim--d6-tumble .edge  { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
-    .bgg-anim--d6-tumble .rim   { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
-    .bgg-anim--d6-tumble .pip   { fill: var(--ink); }
-    .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
-    .bgg-anim--d6-tumble .tumble {
+    .d6-tumble--kids .bgg-anim--d6-tumble .shade-left { fill: #000000; opacity: .10; }
+    .d6-tumble--kids .bgg-anim--d6-tumble .shade-right { fill: #000000; opacity: .20; }
+    .d6-tumble--kids .bgg-anim--d6-tumble .edge { fill: none; stroke: var(--ink); stroke-opacity: .30; stroke-width: .7; stroke-linecap: round; }
+    .d6-tumble--kids .bgg-anim--d6-tumble .rim { fill: none; stroke: var(--ink); stroke-opacity: .45; stroke-width: .8; stroke-linejoin: round; }
+    .d6-tumble--kids .bgg-anim--d6-tumble .pip { fill: var(--ink); }
+    .d6-tumble--kids .bgg-anim--d6-tumble .pip-lip { fill: var(--paper); }
+    .d6-tumble--kids .bgg-anim--d6-tumble .tumble {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: tumbleDie 3.2s ease-in-out infinite;
@@ -21,7 +21,7 @@
       75%  { transform: rotate(360deg) translateY(0); }
       100% { transform: rotate(360deg) translateY(0); }
     }
-    .bgg-anim--d6-tumble .shadow-flatten {
+    .d6-tumble--kids .bgg-anim--d6-tumble .shadow-flatten {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: tumbleShadow 3.2s ease-in-out infinite;
@@ -33,10 +33,10 @@
       75%      { transform: scale(1); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .bgg-anim--d6-tumble .tumble, .bgg-anim--d6-tumble .shadow-flatten { animation: none; }
+      .d6-tumble--kids .bgg-anim--d6-tumble .tumble, .d6-tumble--kids .bgg-anim--d6-tumble .shadow-flatten { animation: none; }
     }
     @media print {
-      .bgg-anim--d6-tumble .tumble, .bgg-anim--d6-tumble .shadow-flatten { animation: none; }
+      .d6-tumble--kids .bgg-anim--d6-tumble .tumble, .d6-tumble--kids .bgg-anim--d6-tumble .shadow-flatten { animation: none; }
     }
   </style>
   <defs>

@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--bw-pnp bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-    text { font-family: var(--font-body); fill: var(--ink); }
-    .title   { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
-    .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
-    .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-    .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-    .faction   { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
-    .body    { font-size: 3.6px; }
-    .flavor  { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
-    .footer  { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .hint    { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-    .frame   { fill: none; stroke: var(--gold); stroke-width: .5; }
-    .banner  { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-    .panel   { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-    .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
-    .art     { fill: url(#art-bg--character--bw-pnp); stroke: var(--ink); stroke-width: .55; }
-    .debug   { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .character--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
+    .character--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
+    .character--bw-pnp .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--bw-pnp .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--bw-pnp .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+    .character--bw-pnp .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
+    .character--bw-pnp .body { font-size: 3.6px; }
+    .character--bw-pnp .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
+    .character--bw-pnp .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--bw-pnp .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .character--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .character--bw-pnp .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .character--bw-pnp .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .character--bw-pnp .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .character--bw-pnp .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
+    .character--bw-pnp .art { fill: url(#art-bg--character--bw-pnp); stroke: var(--ink); stroke-width: .55; }
+    .character--bw-pnp .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .character--bw-pnp .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--character--bw-pnp" x1="0" x2="0" y1="0" y2="1">

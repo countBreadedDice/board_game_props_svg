@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 100 100">
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--scifi bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 100 100">
   <style>
-    .body  { fill: var(--primary); }
-    .shade { fill: var(--ink); opacity: .15; }
+    .meeple--scifi .body { fill: var(--primary); }
+    .meeple--scifi .shade { fill: var(--ink); opacity: .15; }
   </style>
   <g id="meeple--meeple--scifi">
     <ellipse cx="50" cy="94" class="shade" rx="26" ry="4"/>

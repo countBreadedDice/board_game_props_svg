@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--dark-fantasy bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
   <style>
-    text { font-family: var(--font-body); fill: var(--ink); }
-    .title   { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .cost    { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-    .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .body    { font-size: 3.6px; }
-    .flavor  { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .footer  { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-    .frame   { fill: none; stroke: var(--gold); stroke-width: .5; }
-    .banner  { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-    .strip   { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-    .panel   { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-    .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
-    .debug   { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .action--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
+    .action--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+    .action--dark-fantasy .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+    .action--dark-fantasy .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+    .action--dark-fantasy .body { font-size: 3.6px; }
+    .action--dark-fantasy .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+    .action--dark-fantasy .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .action--dark-fantasy .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .action--dark-fantasy .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .action--dark-fantasy .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .action--dark-fantasy .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .action--dark-fantasy .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .action--dark-fantasy .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
+    .action--dark-fantasy .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .action--dark-fantasy .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <symbol id="icon-bolt--action--dark-fantasy" viewBox="0 0 24 24">

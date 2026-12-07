@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 100 100">
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--kids bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 100 100">
   <style>
-    .body  { fill: var(--primary); }
-    .shade { fill: var(--ink); opacity: .15; }
+    .meeple--kids .body { fill: var(--primary); }
+    .meeple--kids .shade { fill: var(--ink); opacity: .15; }
   </style>
   <g id="meeple--meeple--kids">
     <ellipse cx="50" cy="94" class="shade" rx="26" ry="4"/>

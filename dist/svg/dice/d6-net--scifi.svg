@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" class="bgg-die bgg-die--d6-net" data-category="dice" data-debug="off" data-title="d6 Net (print)" data-type="d6-net" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 60 80">
+<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" class="d6-net--scifi bgg-die bgg-die--d6-net" data-category="dice" data-debug="off" data-title="d6 Net (print)" data-type="d6-net" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 60 80">
   <style>
-    .cell     { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
-    .fold     { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.2 .9; }
-    .pip      { fill: var(--ink); }
-    .face-num { font-family: var(--font-display); font-size: 2.6px; fill: var(--ink-soft); opacity: .6; }
+    .d6-net--scifi .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
+    .d6-net--scifi .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.2 .9; }
+    .d6-net--scifi .pip { fill: var(--ink); }
+    .d6-net--scifi .face-num { font-family: var(--font-display); font-size: 2.6px; fill: var(--ink-soft); opacity: .6; }
   </style>
   <defs>
     <circle id="pip-def--d6-net--scifi" r="2.1"/>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- bgg · GENERATED · hex board grid 8x6, hex R=5mm, 1 unit = 1 mm -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70.50 64.29" width="70.5mm" height="64.3mm"
-     class="bgg-board" data-category="boards" data-type="hex-grid"
+     class="hex-grid-8x6--dark-fantasy bgg-board" data-category="boards" data-type="hex-grid"
      data-title="Hex Board 8x6" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
   <style>
-    .tile   { stroke: var(--ink); stroke-width: .45; }
-    .t-plain  { fill: var(--paper); }
-    .t-forest { fill: var(--secondary); }
-    .t-gold   { fill: var(--gold); }
+    .hex-grid-8x6--dark-fantasy .tile { stroke: var(--ink); stroke-width: .45; }
+    .hex-grid-8x6--dark-fantasy .t-plain { fill: var(--paper); }
+    .hex-grid-8x6--dark-fantasy .t-forest { fill: var(--secondary); }
+    .hex-grid-8x6--dark-fantasy .t-gold { fill: var(--gold); }
   </style>
   <defs>
     <polygon id="hex--hex-grid-8x6--dark-fantasy" points="5.00,0.00 2.50,4.33 -2.50,4.33 -5.00,0.00 -2.50,-4.33 2.50,-4.33"/>

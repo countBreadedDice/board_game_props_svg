@@ -4,12 +4,12 @@
      light-dot flat shading via structural-black overlays). Theme-flips automatically:
      faces read the paper variable, values the ink variable. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
-     class="bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
+     class="d20-solid--dark-fantasy bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
      data-title="D20 (3D render)" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
   <style>
-    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d20-solid--dark-fantasy .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .d20-solid--dark-fantasy .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .d20-solid--dark-fantasy .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d20-solid--dark-fantasy" cx="50%" cy="50%" r="50%">

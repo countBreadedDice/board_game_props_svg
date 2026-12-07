@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="bgg-token bgg-token--chip" data-category="tokens" data-debug="off" data-size="20mm" data-title="Currency Chip" data-type="chip" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip--kids bgg-token bgg-token--chip" data-category="tokens" data-debug="off" data-size="20mm" data-title="Currency Chip" data-type="chip" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
   <style>
-    .rim  { fill: var(--primary); stroke: var(--ink); stroke-width: 1; }
-    .face { fill: var(--paper); }
-    .ring { fill: none; stroke: var(--gold); stroke-width: 1; stroke-dasharray: 2.4 1.4; }
-    .denom { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; }
-    .shadow { fill: var(--ink); opacity: .12; }
+    .chip--kids .rim { fill: var(--primary); stroke: var(--ink); stroke-width: 1; }
+    .chip--kids .face { fill: var(--paper); }
+    .chip--kids .ring { fill: none; stroke: var(--gold); stroke-width: 1; stroke-dasharray: 2.4 1.4; }
+    .chip--kids .denom { font-family: var(--font-display); font-weight: 700; font-size: 15px; fill: var(--ink); text-anchor: middle; }
+    .chip--kids .shadow { fill: var(--ink); opacity: .12; }
   </style>
   <g id="chip--chip--kids">
     <ellipse cx="25" cy="47.5" class="shadow" rx="20" ry="2.4"/>

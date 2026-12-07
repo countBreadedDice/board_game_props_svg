@@ -13,23 +13,23 @@
   <rect class="page" x="0" y="0" width="210" height="297"/>
   <g id="cards">
   <g id="cell-0" data-asset="action--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.00" width="63" height="88" class="ic0 bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.00" width="63" height="88" class="ic0 action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic0 text { font-family: var(--font-body); fill: var(--ink); }
-.ic0 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic0 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic0 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic0 .body { font-size: 3.6px; }
-.ic0 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic0 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic0 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic0 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic0 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic0 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic0 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic0 .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
-.ic0 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic0 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic0 .action--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic0 .action--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic0 .action--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic0 .action--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic0 .action--minimal .body { font-size: 3.6px; }
+.ic0 .action--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic0 .action--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic0 .action--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic0 .action--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic0 .action--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic0 .action--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic0 .action--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic0 .action--minimal .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
+.ic0 .action--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic0 .action--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <symbol id="icon-bolt--action--minimal--inst0" viewBox="0 0 24 24">
@@ -71,26 +71,26 @@
 
   </g>
   <g id="cell-1" data-asset="character--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.00" width="63" height="88" class="ic1 bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.00" width="63" height="88" class="ic1 character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic1 text { font-family: var(--font-body); fill: var(--ink); }
-.ic1 .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
-.ic1 .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
-.ic1 .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-.ic1 .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-.ic1 .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
-.ic1 .body { font-size: 3.6px; }
-.ic1 .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
-.ic1 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic1 .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-.ic1 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic1 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic1 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic1 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic1 .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
-.ic1 .art { fill: url(#art-bg--character--minimal--inst1); stroke: var(--ink); stroke-width: .55; }
-.ic1 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic1 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic1 .character--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic1 .character--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
+.ic1 .character--minimal .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
+.ic1 .character--minimal .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+.ic1 .character--minimal .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+.ic1 .character--minimal .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
+.ic1 .character--minimal .body { font-size: 3.6px; }
+.ic1 .character--minimal .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
+.ic1 .character--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic1 .character--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+.ic1 .character--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic1 .character--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic1 .character--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic1 .character--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic1 .character--minimal .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
+.ic1 .character--minimal .art { fill: url(#art-bg--character--minimal--inst1); stroke: var(--ink); stroke-width: .55; }
+.ic1 .character--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic1 .character--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--character--minimal--inst1" x1="0" x2="0" y1="0" y2="1">
@@ -140,28 +140,28 @@
 
   </g>
   <g id="cell-2" data-asset="equipment--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.00" width="63" height="88" class="ic2 bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.00" width="63" height="88" class="ic2 equipment--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic2 text { font-family: var(--font-body); fill: var(--ink); }
-.ic2 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic2 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic2 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic2 .body { font-size: 3.6px; }
-.ic2 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic2 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic2 .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-.ic2 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic2 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic2 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic2 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic2 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic2 .art { fill: url(#art-bg--equipment--minimal--inst2); stroke: var(--ink); stroke-width: .55; }
-.ic2 .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
-.ic2 .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
-.ic2 .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
-.ic2 .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
-.ic2 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic2 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic2 .equipment--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic2 .equipment--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic2 .equipment--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic2 .equipment--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic2 .equipment--minimal .body { font-size: 3.6px; }
+.ic2 .equipment--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic2 .equipment--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic2 .equipment--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+.ic2 .equipment--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic2 .equipment--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic2 .equipment--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic2 .equipment--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic2 .equipment--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic2 .equipment--minimal .art { fill: url(#art-bg--equipment--minimal--inst2); stroke: var(--ink); stroke-width: .55; }
+.ic2 .equipment--minimal .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+.ic2 .equipment--minimal .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
+.ic2 .equipment--minimal .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+.ic2 .equipment--minimal .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+.ic2 .equipment--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic2 .equipment--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--equipment--minimal--inst2" x1="0" x2="0" y1="0" y2="1">
@@ -217,24 +217,24 @@
 
   </g>
   <g id="cell-3" data-asset="resource--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.00" width="63" height="88" class="ic3 bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.00" width="63" height="88" class="ic3 resource--minimal bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic3 text { font-family: var(--font-body); fill: var(--ink); }
-.ic3 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic3 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic3 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic3 .body { font-size: 3.6px; }
-.ic3 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic3 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic3 .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-.ic3 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic3 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic3 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic3 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic3 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic3 .art { fill: url(#art-bg--resource--minimal--inst3); stroke: var(--ink); stroke-width: .55; }
-.ic3 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic3 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic3 .resource--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic3 .resource--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic3 .resource--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic3 .resource--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic3 .resource--minimal .body { font-size: 3.6px; }
+.ic3 .resource--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic3 .resource--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic3 .resource--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+.ic3 .resource--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic3 .resource--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic3 .resource--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic3 .resource--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic3 .resource--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic3 .resource--minimal .art { fill: url(#art-bg--resource--minimal--inst3); stroke: var(--ink); stroke-width: .55; }
+.ic3 .resource--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic3 .resource--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--resource--minimal--inst3" x1="0" x2="0" y1="0" y2="1">
@@ -276,23 +276,23 @@
 
   </g>
   <g id="cell-4" data-asset="action--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.00" width="63" height="88" class="ic4 bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.00" width="63" height="88" class="ic4 action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic4 text { font-family: var(--font-body); fill: var(--ink); }
-.ic4 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic4 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic4 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic4 .body { font-size: 3.6px; }
-.ic4 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic4 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic4 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic4 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic4 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic4 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic4 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic4 .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
-.ic4 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic4 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic4 .action--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic4 .action--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic4 .action--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic4 .action--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic4 .action--minimal .body { font-size: 3.6px; }
+.ic4 .action--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic4 .action--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic4 .action--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic4 .action--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic4 .action--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic4 .action--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic4 .action--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic4 .action--minimal .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
+.ic4 .action--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic4 .action--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <symbol id="icon-bolt--action--minimal--inst4" viewBox="0 0 24 24">
@@ -334,26 +334,26 @@
 
   </g>
   <g id="cell-5" data-asset="character--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.00" width="63" height="88" class="ic5 bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.00" width="63" height="88" class="ic5 character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic5 text { font-family: var(--font-body); fill: var(--ink); }
-.ic5 .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
-.ic5 .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
-.ic5 .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-.ic5 .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-.ic5 .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
-.ic5 .body { font-size: 3.6px; }
-.ic5 .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
-.ic5 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic5 .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-.ic5 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic5 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic5 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic5 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic5 .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
-.ic5 .art { fill: url(#art-bg--character--minimal--inst5); stroke: var(--ink); stroke-width: .55; }
-.ic5 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic5 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic5 .character--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic5 .character--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
+.ic5 .character--minimal .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
+.ic5 .character--minimal .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
+.ic5 .character--minimal .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
+.ic5 .character--minimal .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
+.ic5 .character--minimal .body { font-size: 3.6px; }
+.ic5 .character--minimal .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
+.ic5 .character--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic5 .character--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+.ic5 .character--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic5 .character--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic5 .character--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic5 .character--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic5 .character--minimal .stat-box { fill: var(--paper); stroke: var(--gold); stroke-width: .5; }
+.ic5 .character--minimal .art { fill: url(#art-bg--character--minimal--inst5); stroke: var(--ink); stroke-width: .55; }
+.ic5 .character--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic5 .character--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--character--minimal--inst5" x1="0" x2="0" y1="0" y2="1">
@@ -403,28 +403,28 @@
 
   </g>
   <g id="cell-6" data-asset="equipment--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.00" width="63" height="88" class="ic6 bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.00" width="63" height="88" class="ic6 equipment--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic6 text { font-family: var(--font-body); fill: var(--ink); }
-.ic6 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic6 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic6 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic6 .body { font-size: 3.6px; }
-.ic6 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic6 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic6 .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-.ic6 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic6 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic6 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic6 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic6 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic6 .art { fill: url(#art-bg--equipment--minimal--inst6); stroke: var(--ink); stroke-width: .55; }
-.ic6 .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
-.ic6 .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
-.ic6 .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
-.ic6 .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
-.ic6 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic6 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic6 .equipment--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic6 .equipment--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic6 .equipment--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic6 .equipment--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic6 .equipment--minimal .body { font-size: 3.6px; }
+.ic6 .equipment--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic6 .equipment--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic6 .equipment--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+.ic6 .equipment--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic6 .equipment--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic6 .equipment--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic6 .equipment--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic6 .equipment--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic6 .equipment--minimal .art { fill: url(#art-bg--equipment--minimal--inst6); stroke: var(--ink); stroke-width: .55; }
+.ic6 .equipment--minimal .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
+.ic6 .equipment--minimal .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
+.ic6 .equipment--minimal .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+.ic6 .equipment--minimal .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
+.ic6 .equipment--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic6 .equipment--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--equipment--minimal--inst6" x1="0" x2="0" y1="0" y2="1">
@@ -480,24 +480,24 @@
 
   </g>
   <g id="cell-7" data-asset="resource--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.00" width="63" height="88" class="ic7 bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.00" width="63" height="88" class="ic7 resource--minimal bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic7 text { font-family: var(--font-body); fill: var(--ink); }
-.ic7 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic7 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic7 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic7 .body { font-size: 3.6px; }
-.ic7 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic7 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic7 .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
-.ic7 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic7 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic7 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic7 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic7 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic7 .art { fill: url(#art-bg--resource--minimal--inst7); stroke: var(--ink); stroke-width: .55; }
-.ic7 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic7 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic7 .resource--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic7 .resource--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic7 .resource--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic7 .resource--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic7 .resource--minimal .body { font-size: 3.6px; }
+.ic7 .resource--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic7 .resource--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic7 .resource--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+.ic7 .resource--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic7 .resource--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic7 .resource--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic7 .resource--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic7 .resource--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic7 .resource--minimal .art { fill: url(#art-bg--resource--minimal--inst7); stroke: var(--ink); stroke-width: .55; }
+.ic7 .resource--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic7 .resource--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <linearGradient id="art-bg--resource--minimal--inst7" x1="0" x2="0" y1="0" y2="1">
@@ -539,23 +539,23 @@
 
   </g>
   <g id="cell-8" data-asset="action--minimal">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.00" width="63" height="88" class="ic8 bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.00" width="63" height="88" class="ic8 action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-.ic8 text { font-family: var(--font-body); fill: var(--ink); }
-.ic8 .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-.ic8 .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-.ic8 .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-.ic8 .body { font-size: 3.6px; }
-.ic8 .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-.ic8 .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-.ic8 .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-.ic8 .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
-.ic8 .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
-.ic8 .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-.ic8 .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
-.ic8 .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
-.ic8 .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-.ic8 .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+.ic8 .action--minimal text { font-family: var(--font-body); fill: var(--ink); }
+.ic8 .action--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
+.ic8 .action--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
+.ic8 .action--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
+.ic8 .action--minimal .body { font-size: 3.6px; }
+.ic8 .action--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
+.ic8 .action--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+.ic8 .action--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+.ic8 .action--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+.ic8 .action--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+.ic8 .action--minimal .strip { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+.ic8 .action--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+.ic8 .action--minimal .medallion { fill: var(--primary-2); stroke: var(--gold); stroke-width: .7; }
+.ic8 .action--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+.ic8 .action--minimal .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <symbol id="icon-bolt--action--minimal--inst8" viewBox="0 0 24 24">

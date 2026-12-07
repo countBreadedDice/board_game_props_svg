@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 20 20">
+<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip-bob--scifi bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 20 20">
   <style>
-    .bgg-anim--chip-bob .rim   { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
-    .bgg-anim--chip-bob .face  { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }
-    .bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
-    .bgg-anim--chip-bob .shadow { fill: var(--ink); opacity: .15; }
-    .bgg-anim--chip-bob .bob {
+    .chip-bob--scifi .bgg-anim--chip-bob .rim { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
+    .chip-bob--scifi .bgg-anim--chip-bob .face { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }
+    .chip-bob--scifi .bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .chip-bob--scifi .bgg-anim--chip-bob .shadow { fill: var(--ink); opacity: .15; }
+    .chip-bob--scifi .bgg-anim--chip-bob .bob {
       transform-box: fill-box;
       transform-origin: 50% 100%;
       animation: bobChip 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
     }
-    .bgg-anim--chip-bob .shadow-pulse {
+    .chip-bob--scifi .bgg-anim--chip-bob .shadow-pulse {
       transform-box: fill-box;
       transform-origin: 50% 50%;
       animation: bobChipShadow 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
@@ -24,10 +24,10 @@
       100% { transform: scale(0.78); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .bgg-anim--chip-bob .bob, .bgg-anim--chip-bob .shadow-pulse { animation: none; }
+      .chip-bob--scifi .bgg-anim--chip-bob .bob, .chip-bob--scifi .bgg-anim--chip-bob .shadow-pulse { animation: none; }
     }
     @media print {
-      .bgg-anim--chip-bob .bob, .bgg-anim--chip-bob .shadow-pulse { animation: none; }
+      .chip-bob--scifi .bgg-anim--chip-bob .bob, .chip-bob--scifi .bgg-anim--chip-bob .shadow-pulse { animation: none; }
     }
   </style>
   <ellipse id="shadow--chip-bob--scifi" class="shadow shadow-pulse" rx="6.8" ry="1.3" transform="translate(10 17.4)"/>

@@ -14,9 +14,10 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'nod
 import { join, dirname, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadThemes, themeVars } from './lib/theme.mjs'
-import { injectVars, namespaceIds, readMeta, optimize, svgoActive } from './lib/svg.mjs'
+import { injectVars, namespaceIds, readMeta, optimize, svgoActive, scopeStyles } from './lib/svg.mjs'
 import { hexBoardSvg } from './lib/boards.mjs'
 import { generateRegistry } from './registry.mjs'
+import { generateKit } from './kit.mjs'
 import { polyNetSvg } from './lib/polyhedra.mjs'
 import { solidRenderSvg, RENDER_POSES } from './lib/project3d.mjs'
 import { buildGallery } from './lib/gallery.mjs'
@@ -41,6 +42,7 @@ for (const cat of TEMPLATE_DIRS) {
     for (const theme of themes) {
       const id = `${name}--${theme.id}`
       let out = injectVars(tpl, themeVars(theme))
+      out = scopeStyles(out, id)
       out = namespaceIds(out, id)
       const before = out.length
       out = await optimize(out)
@@ -68,7 +70,7 @@ for (const key of ['d4', 'd8', 'd12', 'd20']) {
     const id = `${key}-net--${theme.id}`
     const { markup, dims } = polyNetSvg(key, themeVars(theme))
     const rel = `svg/dice/${id}.svg`
-    writeFileSync(join(DIST, rel), namespaceIds(markup, id))
+    writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(markup, id), id))
     manifest.push({
       id,
       category: 'dice',
@@ -90,7 +92,7 @@ for (const key of Object.keys(RENDER_POSES)) {
     const id = `${key}-solid--${theme.id}`
     const markup = solidRenderSvg(key, themeVars(theme), RENDER_POSES[key])
     const rel = `svg/dice/${id}.svg`
-    writeFileSync(join(DIST, rel), namespaceIds(markup, id))
+    writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(markup, id), id))
     manifest.push({
       id,
       category: 'dice',
@@ -111,7 +113,7 @@ for (const theme of themes) {
   const id = `hex-grid-8x6--${theme.id}`
   const svg = hexBoardSvg(themeVars(theme), { cols: 8, rows: 6, r: 5 })
   const rel = `svg/boards/${id}.svg`
-  writeFileSync(join(DIST, rel), namespaceIds(svg, id))
+  writeFileSync(join(DIST, rel), namespaceIds(scopeStyles(svg, id), id))
   manifest.push({
     id,
     category: 'boards',
@@ -132,6 +134,7 @@ writeFileSync(
 )
 generateRegistry(DIST, manifest)
 buildGallery(DIST, manifest, themes)
+generateKit()
 
 console.log(`\n  Board Game Props build`)
 console.log(`  themes      : ${themes.map((t) => t.id).join(', ')}`)

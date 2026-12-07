@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="poker" data-title="Card Back" data-type="card-back" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="card-back--bw-pnp bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="poker" data-title="Card Back" data-type="card-back" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
   <style>
-    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
-    .frame     { fill: none; stroke: var(--gold); stroke-width: .5; }
-    .field     { fill: url(#lattice--card-back--bw-pnp); stroke: var(--gold); stroke-width: .6; }
-    .medallion { fill: var(--primary); stroke: var(--gold); stroke-width: 1; }
-    .ring      { fill: none; stroke: var(--on-primary); stroke-width: .5; stroke-dasharray: 1.6 1.1; opacity: .85; }
-    .star      { fill: var(--gold); stroke: var(--on-primary); stroke-width: .4; }
-    .corner    { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
-    .debug     { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
-    .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
+    .card-back--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .card-back--bw-pnp .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .card-back--bw-pnp .field { fill: url(#lattice--card-back--bw-pnp); stroke: var(--gold); stroke-width: .6; }
+    .card-back--bw-pnp .medallion { fill: var(--primary); stroke: var(--gold); stroke-width: 1; }
+    .card-back--bw-pnp .ring { fill: none; stroke: var(--on-primary); stroke-width: .5; stroke-dasharray: 1.6 1.1; opacity: .85; }
+    .card-back--bw-pnp .star { fill: var(--gold); stroke: var(--on-primary); stroke-width: .4; }
+    .card-back--bw-pnp .corner { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .card-back--bw-pnp .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
+    .card-back--bw-pnp .bgg-card[data-debug=&quot;on&quot;] .debug { opacity: 1; }
   </style>
   <defs>
     <pattern id="lattice--card-back--bw-pnp" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">

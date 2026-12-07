@@ -38,6 +38,42 @@ import { BgpChipBob } from "@/components/bgp/chip-bob"
 > with `/dist` as source… or keep `dist/gallery` reachable at that path, then components,
 > previews and `npx shadcn add` all work off the same static folder with zero build infra.
 
+## Interactive kit — logic attached to the props
+
+The library is three layers; behavior never lives inside the SVG files:
+
+```
+Layer 3  engine         kit/engine.js — Game: turns, seeded RNG, action log, dispatch/subscribe
+Layer 2  behavior       kit/*.js — Web Components: <bg-die> <bg-board> <bg-pawn> <bg-deck>
+Layer 1  presentation   everything above — themed SVG art (static, printable, editable)
+```
+
+- **Dice randomness**: `die.roll({ game })` — the value is decided synchronously from the
+  (seeded!) engine, the tumble animation is cosmetic → replays/AI/network can trust numbers.
+- **Pawn movement**: `movement="step1|range2|rangeN|any"` or a plain
+  `(from, to, ctx) => bool` policy; dragging highlights legal cells, illegal drops spring back.
+- **Board**: runtime hex grid in axial coords (odd-q offset), occupancy, `bg-move` events.
+- **Deck**: seeded shuffle/draw over the card art, `bg-draw` / `bg-shuffle` events.
+
+Playground: **`dist/play/index.html`** — opens straight from disk. Dice table, draggable
+pawns, draw cards, type a seed and watch identical replay in the event log, switch all six
+themes live (the same variable-swap trick, applied to components instead of files).
+
+```
+npm test        # 15 unit tests for rng/hex/engine (node --test, zero deps)
+npm run kit     # regenerate dist/kit/bgp.js (classic) + bgp.mjs (ESM) + playroom
+```
+
+```html
+<script src="kit/bgp.js"></script>            <!-- auto-registers; exposes window.BGP -->
+<bg-board cols="7" rows="6"><bg-pawn movement="range2"></bg-pawn></bg-board>
+<bg-die faces="20"></bg-die>
+<script>
+  const game = new BGP.Game({ seed: 'rematch-42' });
+  document.querySelector('bg-die').roll({ game });
+</script>
+```
+
 ## What's in the library
 
 | Category | Props | Themes |

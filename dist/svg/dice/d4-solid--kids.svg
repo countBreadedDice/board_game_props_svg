@@ -4,12 +4,12 @@
      light-dot flat shading via structural-black overlays). Theme-flips automatically:
      faces read the paper variable, values the ink variable. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
-     class="bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
+     class="d4-solid--kids bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
      data-title="D4 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
   <style>
-    .face  { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
-    .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
-    .val   { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+    .d4-solid--kids .face { fill: var(--paper); stroke: var(--ink); stroke-width: .55; stroke-linejoin: round; }
+    .d4-solid--kids .shade { fill: #000000; } /* structural overlay: darkens regardless of theme */
+    .d4-solid--kids .val { font-family: var(--font-display); font-weight: 700; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
   </style>
   <defs>
     <radialGradient id="die-shadow--d4-solid--kids" cx="50%" cy="50%" r="50%">

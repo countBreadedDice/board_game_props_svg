@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{font:14px system-ui;background:#eee;padding:20px}</style></head>
+<body>
+<bg-board id="b" cols="7" rows="6" radius="30" style="background:#fff"></bg-board>
+<pre id="out" style="margin-top:14px;background:#fff;padding:10px"></pre>
+<script src="../../dist/kit/bgp.js"></script>
+<script>
+(function () {
+  var b = document.getElementById('b');
+  var log = [];
+  function mk(q, r, label) {
+    var p = document.createElement('bg-pawn');
+    p.setAttribute('movement', 'range2');
+    b.appendChild(p);
+    setTimeout(function () {
+      try { p.setCell(q, r); } catch (e) { log.push(label + ' setCell ERR ' + e.message); }
+      log.push(label + ' cell=' + JSON.stringify(p.cell) + ' style=' + p.style.left + ',' + p.style.top + ' rect=' + JSON.stringify(p.getBoundingClientRect()));
+      document.getElementById('out').textContent = log.join('\n');
+    }, 60);
+  }
+  mk(0, 0, 'P1');
+  mk(6, 2, 'P2');
+  setTimeout(function () {
+    log.push('cells q6: ' + b.cellList().filter(function (c) { return c.q === 6; }).map(function (c) { return c.q + ',' + c.r; }).join(' '));
+    log.push('cssFor(6,2): ' + JSON.stringify(b.cssFor({ q: 6, r: 2 })));
+    var ps = b.querySelectorAll('bg-pawn');
+    log.push('pawn count: ' + ps.length);
+    ps.forEach(function (p, i) {
+      var cs = getComputedStyle(p);
+      log.push('P' + (i + 1) + ' pos=' + cs.position + ' left=' + cs.left + ' top=' + cs.top + ' w=' + cs.width + ' html=' + p.innerHTML.length + ' rect=' + JSON.stringify(p.getBoundingClientRect()));
+    });
+    document.getElementById('out').textContent = log.join('\n');
+  }, 1200);
+})();
+</script>
+</body></html>

@@ -15,10 +15,13 @@ dist/manifest.json                   # catalog: id, category, type, title, theme
 Build steps per file (all pure string transforms, no DOM needed):
 
 1. **inject**: replace `{{THEME_VARS}}` with `Object.entries(theme.style).map(([k,v])=>`${k}:${v}`).join(';')`.
-2. **namespace ids**: collect every `id="X"`, rename to `X--<slug>`, rewrite references
-   `#X(?![\w-])` — but split markup on `<!--…-->` boundaries first and only transform code
-   segments (renaming inside comments corrupts docs and can inject illegal `--` into comments).
-3. **optimize** (optional): SVGO with a *safe* config — the default config destroys this
+2. **scope styles**: prefix every `<style>` rule with an asset-unique class added to the root
+   (`d6-iso--minimal .body { … }`) — inline-collision immunity at the source. Guards: never
+   prefix `@-rules` or keyframe steps (`0%`/`from`/`to`).
+3. **namespace ids**: collect ids across all code segments (a definition and its references can
+   live in different comment-split segments — collecting per segment caused 72 dangling refs),
+   rename `id="X"` → `X--<slug>` and rewrite `#X` references. Comments stay untouched.
+4. **optimize** (optional): SVGO with a *safe* config — the default config destroys this
    architecture (mangles ids, inlines styles).
 
 ```json
