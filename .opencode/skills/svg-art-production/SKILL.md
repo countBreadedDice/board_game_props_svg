@@ -1,5 +1,5 @@
 ---
-name: SVG Art & Production
+name: svg-art-production
 description: Author, theme, validate, and ship production-grade SVG graphics and asset libraries — icons, cards, dice, boards, diagrams, print-ready sheets — plus SVG/CSS animation for web use. Use when generating SVG programmatically, setting up a template×theme pipeline, extending a props/asset library, validating SVG correctness, animating SVG in the browser, or producing print/imposition output.
 ---
 
