@@ -28,7 +28,12 @@ export class Session {
     this.journal = [];
     this.over = false;
     this.listeners = new Set();
-    this.state = rules.initial({ game: this.game, session: this });
+    // ctx.random is BOUND — rules must never receive unbound method references
+    this.state = rules.initial({
+      game: this.game,
+      session: this,
+      random: () => this.game.random(),
+    });
   }
 
   /** Current seat (the game engine's turn pointer) acts. */
@@ -36,7 +41,7 @@ export class Session {
     if (this.over) throw new Error('session is over');
     const seat = this.game.state.current;
     const action = Object.freeze({ ...rawAction });
-    const ctx = { game: this.game, session: this };
+    const ctx = { game: this.game, session: this, random: () => this.game.random() };
     // validate BEFORE journaling: illegal actions leave no trace
     const next = this.rules.apply({ ...action, seat }, this.state, ctx);
     this.state = next;
@@ -63,9 +68,22 @@ export class Session {
 
   subscribe(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); }
 
+  /** Rebuild the session state as of journal entry n (0 = initial).
+   *  The scrubber's primitive: any prefix of the journal is the whole truth. */
+  stateAt(n) {
+    if (!this.game.seed) throw new Error('stateAt requires a seeded session');
+    const s = new Session({
+      name: this.name, rules: this.rules, seed: this.game.seed, players: this.players,
+    });
+    for (let i = 0; i < Math.min(n, this.journal.length); i++) s.act(this.journal[i].action);
+    return s;
+  }
+
   serialize() {
     return {
+      schemaVersion: 1,
       name: this.name,
+      rules: this.rules.name || this.name,
       players: this.players,
       seed: this.game.seed,
       journal: structuredClone(this.journal),

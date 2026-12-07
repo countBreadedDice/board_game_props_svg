@@ -21,6 +21,7 @@
 import { createInterface } from 'node:readline';
 import { Session } from './session.js';
 import { EmberDuel } from './ember-duel.js';
+import { viewForSeat } from './zones.js';
 
 const RULES = { 'ember-duel': EmberDuel };
 let session = null;
@@ -54,6 +55,14 @@ function handle(req) {
       return snap();
     }
     case 'state': return snap();
+    case 'view': {
+      // zone-masked state for a seat: hidden info enforcement is server-side,
+      // never renderer etiquette. seat must be a JSON number.
+      if (!session.state.zones) throw new Error('game does not use zones');
+      const seat = Number(req.seat);
+      return { ok: true, view: viewForSeat(session.state.zones, seat), seat,
+        over: session.over, winner: session.rules.winner ? session.rules.winner(session.state) : null };
+    }
     default: throw new Error('unknown cmd: ' + req.cmd);
   }
 }

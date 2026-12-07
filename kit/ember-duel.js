@@ -1,38 +1,37 @@
 /**
- * ember-duel.js — a shipped example game, written purely as rules data for
- * Session. Eight ember cards (1–8); two players each hold four; each trick
- * both secretly choose one, higher wins the trick (equal: burn), first to
- * win two tricks takes the match.
+ * ember-duel.js — example game v2: rules as data ON THE ZONE MODEL.
+ * Eight ember cards (1–8); each player holds four; per trick both play one
+ * card to their public table slot; higher wins the trick (equal: burn);
+ * first to two tricks wins the match.
  *
- * The engine knows nothing about ember; the game knows nothing about DOM.
- * That seam is the point: this exact object could drive a browser table,
- * a console app, or a native renderer (even, someday, a Kaiju front-end).
+ * State is zones + counters; hidden information is declarative (zone
+ * visibility), not a rendering convention. See games/ember-duel/game.json
+ * for the package manifest.
  */
+import { zonesInit, zoneMove, zoneShuffle } from './zones.js';
 
 const CARDS = [1, 2, 3, 4, 5, 6, 7, 8];
 
-function shuffleInPlace(rng, arr) {
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
 export const EmberDuel = {
+  name: 'ember-duel',
+  schemaVersion: 2,
   seats: 2,
-  bestOf: 2, // first to 2 tricks
+  bestOf: 2,
 
   initial(ctx) {
-    const deck = shuffleInPlace(() => ctx.game.random(), CARDS.slice());
-    return {
-      hands: [deck.slice(0, 4), deck.slice(4, 8)],
-      table: [null, null],          // played cards for the current trick
-      tricks: [0, 0],
-      lastTrickWinner: null,
-      matchWinner: null,
-      taunts: 0,
-    };
+    const zones = zonesInit([
+      { id: 'deck', visibility: 'secret' },
+      { id: 'hand-0', visibility: 'owner', owner: 0 },
+      { id: 'hand-1', visibility: 'owner', owner: 1 },
+      { id: 'table', visibility: 'public' },
+      { id: 'discard', visibility: 'public' },
+    ]);
+    zones.deck.items = CARDS.slice();
+    zoneShuffle(ctx.random, zones, 'deck');
+    zones['hand-0'].items = zones.deck.items.splice(0, 4);
+    zones['hand-1'].items = zones.deck.items.splice(0, 4);
+    zones.table.items = [null, null]; // slot index === seat
+    return { zones, tricks: [0, 0], lastTrickWinner: null, matchWinner: null, taunts: 0 };
   },
 
   apply(action, state, ctx) {
@@ -43,22 +42,23 @@ export const EmberDuel = {
     if (action.type !== 'play') throw new Error('unknown action: ' + action.type);
 
     const seat = action.seat;
-    if (s.table[seat] != null) throw new Error('seat already played this trick');
-    const hand = s.hands[seat];
+    const z = s.zones;
+    if (z.table.items[seat] != null) throw new Error('seat already played this trick');
+    const hand = z['hand-' + seat].items;
     if (!hand.includes(action.card)) throw new Error('card not in hand');
 
-    hand.splice(hand.indexOf(action.card), 1);
-    s.table[seat] = action.card;
+    zoneMove(z, 'hand-' + seat, 'table', action.card, seat);
 
-    if (s.table[0] != null && s.table[1] != null) {
-      const [a, b] = s.table;
+    if (z.table.items[0] != null && z.table.items[1] != null) {
+      const [a, b] = z.table.items;
       const w = a === b ? -1 : (a > b ? 0 : 1);
       s.lastTrickWinner = w;
+      z.discard.items.push(a, b);
+      z.table.items = [null, null];
       if (w >= 0) {
         s.tricks[w]++;
         if (s.tricks[w] >= EmberDuel.bestOf) s.matchWinner = w;
       }
-      s.table = [null, null];
     }
     if (s.matchWinner == null) ctx.game.endTurn();
     return s;
@@ -66,9 +66,9 @@ export const EmberDuel = {
 
   winner(state) { return state.matchWinner; },
 
-  /** Play the highest card (deterministic). */
-  bot(state, seat) {
-    const hand = state.hands[seat];
+  /** Bot: highest remaining card in its hand zone. */
+  bot(state, seat, ctx) {
+    const hand = state.zones['hand-' + seat].items;
     if (!hand.length) return null;
     return { type: 'play', card: Math.max(...hand) };
   },

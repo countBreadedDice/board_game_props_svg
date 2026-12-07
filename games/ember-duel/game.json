@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "ember-duel",
+  "title": "Ember Duel",
+  "version": "2.0.0",
+  "players": { "min": 2, "max": 2 },
+  "zones": [
+    { "id": "deck", "visibility": "secret" },
+    { "id": "hand-0", "visibility": "owner", "owner": 0 },
+    { "id": "hand-1", "visibility": "owner", "owner": 1 },
+    { "id": "table", "visibility": "public" },
+    { "id": "discard", "visibility": "public" }
+  ],
+  "actions": ["play", "taunt"],
+  "deterministic": true,
+  "entry": "rules.js"
+}

@@ -38,6 +38,24 @@ import { BgpChipBob } from "@/components/bgp/chip-bob"
 > with `/dist` as source… or keep `dist/gallery` reachable at that path, then components,
 > previews and `npx shadcn add` all work off the same static folder with zero build infra.
 
+## Tabletop engine — zones, contracts, time-travel
+
+The engine core is now a genuine board/card-game specialization:
+
+- **Zones** (`kit/zones.js`): named piles with declarative visibility —
+  `public / owner / secret / revealed`. `viewForSeat(zones, seat)` masks invisible
+  contents to `null` **while preserving counts** — hidden information is a data
+  transform on the authority side, not renderer etiquette. The duel page and the
+  `view` command in the JSONL protocol both use exactly this function.
+- **The game contract** (`kit/package.js` + `games/<id>/game.json`): a validated
+  manifest — schemaVersion, players range, zone topology, action vocabulary.
+  Unknown schema versions are refused, not half-understood. Ember Duel is now a
+  proper package (`games/ember-duel/`, v2 on zones).
+- **Time travel** (`Session.stateAt(n)`): any journal prefix rebuilt from seed is
+  the full truth — try it at **`dist/scrub/index.html`**: build a match, drag the
+  timeline, flip between seat views and watch hidden information reshape the zones;
+  "Verify replay" runs the determinism proof interactively.
+
 ## Interactive kit — logic attached to the props
 
 The library is three layers; behavior never lives inside the SVG files:

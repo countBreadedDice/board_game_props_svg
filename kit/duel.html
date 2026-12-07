@@ -99,34 +99,35 @@
     var cur = session.game.state.current;
     t.setView(viewer >= 0 ? (viewer === 0 ? 'Red' : 'Blue') : 'Spectator');
     t.clear();
-    // trick slots: blue zone up top, red zone below — played cards land there
+    // zone-masked view of hands for the viewer; table is public
+    var view = BGP.viewForSeat(st.zones, viewer >= 0 ? viewer : null);
     var slots = [[60, 40], [200, 300]];
-    slots.forEach(function (p, seat) {
-      if (st.table[seat] != null) {
-        t.spawn({ type: 'card', x: p[0], y: p[1],
-          state: { prop: PROPS[(st.table[seat] - 1) % 4], value: st.table[seat], faceUp: true, inHand: false } });
-      }
+    st.zones.table.items.forEach(function (card, seat) {   // authority data for public table
+      if (card == null) return;
+      var p = slots[seat];
+      t.spawn({ type: 'card', x: p[0], y: p[1],
+        state: { prop: PROPS[(card - 1) % 4], value: card, faceUp: true, inHand: false } });
     });
-    // hands: viewer's rendered by hand bar (owner match), opp hidden
-    [0, 1].forEach(function (seat) {
-      if (seat !== viewer) return;
-      st.hands[seat].forEach(function (card) {
-        t.spawn({ type: 'card', x: 0, y: 0, owner: seat === 0 ? 'Red' : 'Blue',
+    // viewer's own hand → hand bar (opponent hands are masked nulls → never rendered)
+    if (viewer >= 0) {
+      view['hand-' + viewer].items.forEach(function (card) {
+        if (card == null) return;
+        t.spawn({ type: 'card', x: 0, y: 0, owner: viewer === 0 ? 'Red' : 'Blue',
           state: { prop: PROPS[(card - 1) % 4], value: card, inHand: true, faceUp: true } });
       });
-    });
-    // trick-win stars near each side
+    }
+    // trick-win stars
     for (var i = 0; i < st.tricks[0]; i++) t.spawn({ type: 'token', x: 470 + i * 54, y: 330, state: { art: 'star-marker' } });
     for (var j = 0; j < st.tricks[1]; j++) t.spawn({ type: 'token', x: 470 + j * 54, y: 52, state: { art: 'star-marker' } });
 
     document.getElementById('redscore').textContent = st.tricks[0];
     document.getElementById('bluescore').textContent = st.tricks[1];
     var ownLabel = mode === 'you' ? 'you' : 'hand';
-    document.getElementById('redhand').textContent = '(' + ownLabel + ' ' + st.hands[0].length + ')';
-    document.getElementById('bluehand').textContent = '(' + (mode === 'you' ? 'bot' : 'hand') + ' ' + st.hands[1].length + ')';
+    document.getElementById('redhand').textContent = '(' + ownLabel + ' ' + st.zones['hand-0'].items.length + ')';
+    document.getElementById('bluehand').textContent = '(' + (mode === 'you' ? 'bot' : 'hand') + ' ' + st.zones['hand-1'].items.length + ')';
     var stat = document.getElementById('status');
     var ban = document.getElementById('banner');
-    if (st.lastTrickWinner != null && st.table[0] == null && st.table[1] == null && st.matchWinner == null) {
+    if (st.lastTrickWinner != null && st.zones.table.items[0] == null && st.zones.table.items[1] == null && st.matchWinner == null) {
       stat.textContent = st.lastTrickWinner === -1 ? 'trick burned' : (st.lastTrickWinner === 0 ? 'Red' : 'Blue') + ' takes the trick';
     } else stat.textContent = st.matchWinner != null ? 'match over' : (cur === 0 ? 'Red' : 'Blue') + " to play";
     if (st.matchWinner != null) { ban.style.display = 'block'; ban.textContent = '★ ' + (st.matchWinner === 0 ? 'Red' : 'Blue') + ' wins the match!'; }
@@ -142,7 +143,7 @@
       if (!session || session.over || busy) return;
       if (obj.type !== 'card' || !obj.state.inHand) return;
       if (session.game.state.current !== humanSeat() || humanSeat() !== 0) return;
-      if (!session.state.hands[0].includes(obj.state.value)) return;
+      if (!session.state.zones['hand-0'].items.includes(obj.state.value)) return;
       session.act({ type: 'play', card: obj.state.value });
       render(); schedule();
     }

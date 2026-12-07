@@ -256,6 +256,105 @@ class Game {
 }
 
 
+/* ── kit/zones.js ── */
+/**
+ * zones.js — the zone model: named piles with visibility semantics.
+ *
+ * A zone is plain data ({items, visibility, owner}) so it flows through the
+ * journal, structuredClone, replay and the render-plan differ for free.
+ * Visibility kinds:
+ *   'public'   — everyone sees contents
+ *   'owner'    — only the owning seat (hands)
+ *   'secret'   — nobody sees contents until revealed (deck)
+ *   'revealed' — was private, now shown (revealed card, open table)
+ *
+ * viewForSeat(zones, seat) is THE operation hidden information reduces to:
+ * replace invisible contents with null placeholders that PRESERVE COUNTS —
+ * so renderers and opponents can show "4 cards" without ever touching values.
+ * Server-side, use this before sending any state to a seat: masking is an
+ * authority responsibility, not renderer etiquette.
+ */
+
+function zonesInit(defs) {
+  const z = {};
+  for (const d of defs) {
+    z[d.id] = { items: [], visibility: d.visibility || 'public', owner: d.owner ?? null };
+  }
+  return z;
+}
+
+function zoneItems(zones, id) {
+  if (!zones[id]) throw new Error('no such zone: ' + id);
+  return zones[id].items;
+}
+
+function zoneCount(zones, id) { return zoneItems(zones, id).length; }
+
+function zoneGet(zones, id, index) { return zoneItems(zones, id)[index]; }
+
+function zoneSet(zones, id, index, item) {
+  if (index === 'items') { zones[id].items = item; return; }
+  zoneItems(zones, id)[index] = item;
+}
+
+function zoneVisibleTo(zones, id, seat) {
+  const z = zones[id];
+  if (!z) return false;
+  if (z.visibility === 'secret') return false;
+  if (z.visibility === 'owner') return seat != null && z.owner === seat;
+  return true; // public | revealed
+}
+
+/** Move one item between zones (or within, by slot index). Returns the item. */
+function zoneMove(zones, from, to, item, toIndex = -1) {
+  const src = zoneItems(zones, from);
+  const i = src.indexOf(item);
+  if (i < 0) throw new Error(`zoneMove: ${item} not in ${from}`);
+  src.splice(i, 1);
+  const dst = zoneItems(zones, to);
+  if (toIndex >= 0) dst[toIndex] = item; else dst.push(item);
+  return item;
+}
+
+/** Fisher–Yates inside one zone. */
+function zoneShuffle(rng, zones, id) {
+  const arr = zoneItems(zones, id);
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return zones;
+}
+
+/** Deal n from one zone into several (round-robin). */
+function zoneDeal(zones, from, toIds, n = 1) {
+  const src = zoneItems(zones, from);
+  for (let k = 0; k < n; k++) {
+    for (const to of toIds) {
+      if (!src.length) return;
+      zoneItems(zones, to).push(src.pop());
+    }
+  }
+}
+
+/** The hidden-information primitive. Returns a same-shaped zones object with
+ *  invisible contents replaced by nulls. Counts survive; contents don't. */
+function viewForSeat(zones, seat) {
+  const out = {};
+  for (const id in zones) {
+    const z = zones[id];
+    const visible = z.visibility === 'public' || z.visibility === 'revealed'
+      || (z.visibility === 'owner' && seat != null && z.owner === seat);
+    out[id] = {
+      visibility: z.visibility,
+      owner: z.owner,
+      items: visible ? z.items.slice() : z.items.map(() => null),
+    };
+  }
+  return out;
+}
+
+
 /* ── kit/deck.js ── */
 /**
  * deck.js — pure playing-card deck logic (no DOM). Testable, serializable.
@@ -380,7 +479,12 @@ class Session {
     this.journal = [];
     this.over = false;
     this.listeners = new Set();
-    this.state = rules.initial({ game: this.game, session: this });
+    // ctx.random is BOUND — rules must never receive unbound method references
+    this.state = rules.initial({
+      game: this.game,
+      session: this,
+      random: () => this.game.random(),
+    });
   }
 
   /** Current seat (the game engine's turn pointer) acts. */
@@ -388,7 +492,7 @@ class Session {
     if (this.over) throw new Error('session is over');
     const seat = this.game.state.current;
     const action = Object.freeze({ ...rawAction });
-    const ctx = { game: this.game, session: this };
+    const ctx = { game: this.game, session: this, random: () => this.game.random() };
     // validate BEFORE journaling: illegal actions leave no trace
     const next = this.rules.apply({ ...action, seat }, this.state, ctx);
     this.state = next;
@@ -415,9 +519,22 @@ class Session {
 
   subscribe(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); }
 
+  /** Rebuild the session state as of journal entry n (0 = initial).
+   *  The scrubber's primitive: any prefix of the journal is the whole truth. */
+  stateAt(n) {
+    if (!this.game.seed) throw new Error('stateAt requires a seeded session');
+    const s = new Session({
+      name: this.name, rules: this.rules, seed: this.game.seed, players: this.players,
+    });
+    for (let i = 0; i < Math.min(n, this.journal.length); i++) s.act(this.journal[i].action);
+    return s;
+  }
+
   serialize() {
     return {
+      schemaVersion: 1,
       name: this.name,
+      rules: this.rules.name || this.name,
       players: this.players,
       seed: this.game.seed,
       journal: structuredClone(this.journal),
@@ -439,40 +556,39 @@ class Session {
 
 /* ── kit/ember-duel.js ── */
 /**
- * ember-duel.js — a shipped example game, written purely as rules data for
- * Session. Eight ember cards (1–8); two players each hold four; each trick
- * both secretly choose one, higher wins the trick (equal: burn), first to
- * win two tricks takes the match.
+ * ember-duel.js — example game v2: rules as data ON THE ZONE MODEL.
+ * Eight ember cards (1–8); each player holds four; per trick both play one
+ * card to their public table slot; higher wins the trick (equal: burn);
+ * first to two tricks wins the match.
  *
- * The engine knows nothing about ember; the game knows nothing about DOM.
- * That seam is the point: this exact object could drive a browser table,
- * a console app, or a native renderer (even, someday, a Kaiju front-end).
+ * State is zones + counters; hidden information is declarative (zone
+ * visibility), not a rendering convention. See games/ember-duel/game.json
+ * for the package manifest.
  */
+
 
 const CARDS = [1, 2, 3, 4, 5, 6, 7, 8];
 
-function shuffleInPlace(rng, arr) {
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
 const EmberDuel = {
+  name: 'ember-duel',
+  schemaVersion: 2,
   seats: 2,
-  bestOf: 2, // first to 2 tricks
+  bestOf: 2,
 
   initial(ctx) {
-    const deck = shuffleInPlace(() => ctx.game.random(), CARDS.slice());
-    return {
-      hands: [deck.slice(0, 4), deck.slice(4, 8)],
-      table: [null, null],          // played cards for the current trick
-      tricks: [0, 0],
-      lastTrickWinner: null,
-      matchWinner: null,
-      taunts: 0,
-    };
+    const zones = zonesInit([
+      { id: 'deck', visibility: 'secret' },
+      { id: 'hand-0', visibility: 'owner', owner: 0 },
+      { id: 'hand-1', visibility: 'owner', owner: 1 },
+      { id: 'table', visibility: 'public' },
+      { id: 'discard', visibility: 'public' },
+    ]);
+    zones.deck.items = CARDS.slice();
+    zoneShuffle(ctx.random, zones, 'deck');
+    zones['hand-0'].items = zones.deck.items.splice(0, 4);
+    zones['hand-1'].items = zones.deck.items.splice(0, 4);
+    zones.table.items = [null, null]; // slot index === seat
+    return { zones, tricks: [0, 0], lastTrickWinner: null, matchWinner: null, taunts: 0 };
   },
 
   apply(action, state, ctx) {
@@ -483,22 +599,23 @@ const EmberDuel = {
     if (action.type !== 'play') throw new Error('unknown action: ' + action.type);
 
     const seat = action.seat;
-    if (s.table[seat] != null) throw new Error('seat already played this trick');
-    const hand = s.hands[seat];
+    const z = s.zones;
+    if (z.table.items[seat] != null) throw new Error('seat already played this trick');
+    const hand = z['hand-' + seat].items;
     if (!hand.includes(action.card)) throw new Error('card not in hand');
 
-    hand.splice(hand.indexOf(action.card), 1);
-    s.table[seat] = action.card;
+    zoneMove(z, 'hand-' + seat, 'table', action.card, seat);
 
-    if (s.table[0] != null && s.table[1] != null) {
-      const [a, b] = s.table;
+    if (z.table.items[0] != null && z.table.items[1] != null) {
+      const [a, b] = z.table.items;
       const w = a === b ? -1 : (a > b ? 0 : 1);
       s.lastTrickWinner = w;
+      z.discard.items.push(a, b);
+      z.table.items = [null, null];
       if (w >= 0) {
         s.tricks[w]++;
         if (s.tricks[w] >= EmberDuel.bestOf) s.matchWinner = w;
       }
-      s.table = [null, null];
     }
     if (s.matchWinner == null) ctx.game.endTurn();
     return s;
@@ -506,13 +623,50 @@ const EmberDuel = {
 
   winner(state) { return state.matchWinner; },
 
-  /** Play the highest card (deterministic). */
-  bot(state, seat) {
-    const hand = state.hands[seat];
+  /** Bot: highest remaining card in its hand zone. */
+  bot(state, seat, ctx) {
+    const hand = state.zones['hand-' + seat].items;
     if (!hand.length) return null;
     return { type: 'play', card: Math.max(...hand) };
   },
 };
+
+
+/* ── kit/package.js ── */
+/**
+ * package.js — the game contract: manifests are validated at load, not
+ * trusted at use. A game package = game.json (identity, players, zones,
+ * actions) + a rules module implementing {initial, apply, winner?, bot?}.
+ */
+
+const VISIBILITIES = ['public', 'owner', 'secret', 'revealed'];
+
+function loadManifest(m) {
+  if (m.schemaVersion !== 1) throw new Error('manifest: unsupported schemaVersion ' + m.schemaVersion);
+  for (const f of ['name', 'title', 'version', 'players', 'zones', 'actions']) {
+    if (m[f] == null) throw new Error('manifest: missing field "' + f + '"');
+  }
+  if (m.players.min < 1 || m.players.max < m.players.min) throw new Error('manifest: bad players range');
+  const ids = new Set();
+  for (const z of m.zones) {
+    if (!z.id) throw new Error('manifest: zone without id');
+    if (ids.has(z.id)) throw new Error('manifest: duplicate zone ' + z.id);
+    ids.add(z.id);
+    if (!VISIBILITIES.includes(z.visibility)) throw new Error('manifest: zone ' + z.id + ' bad visibility');
+    if (z.visibility === 'owner' && z.owner == null) throw new Error('manifest: owner zone without owner seat');
+  }
+  return m;
+}
+
+/** Validate + index manifests by name. */
+function manifestRegistry(manifests) {
+  const out = {};
+  for (const m of manifests) {
+    const v = loadManifest(m);
+    out[v.name] = v;
+  }
+  return out;
+}
 
 
 /* ── kit/art.js ── */
@@ -524,6 +678,8 @@ const EmberDuel = {
 const THEMES = {"bw-pnp":{"name":"B/W Print & Play","style":{"--paper":"#ffffff","--primary":"#000000","--primary-2":"#1a1a1a","--secondary":"#f0f0f0","--ink":"#000000","--ink-soft":"#4d4d4d","--on-primary":"#ffffff","--gold":"#000000","--font-display":"Georgia, serif","--font-body":"Verdana, Arial, sans-serif"}},"dark-fantasy":{"name":"Dark Fantasy","style":{"--paper":"#241b12","--primary":"#6b4a1f","--primary-2":"#8a5f26","--secondary":"#3a2c18","--ink":"#e8dcc0","--ink-soft":"#a89873","--on-primary":"#f3e3b8","--gold":"#c9a227","--font-display":"Georgia, 'Palatino Linotype', serif","--font-body":"Georgia, serif"}},"kids":{"name":"Kids Bright","style":{"--paper":"#fffdf2","--primary":"#ff5d8f","--primary-2":"#7b5ce6","--secondary":"#ffe066","--ink":"#2d2a32","--ink-soft":"#8a8393","--on-primary":"#ffffff","--gold":"#ff9f1c","--font-display":"'Trebuchet MS', 'Comic Sans MS', sans-serif","--font-body":"Verdana, 'Segoe UI', sans-serif"}},"minimal":{"name":"Minimal Light","style":{"--paper":"#fbfaf7","--primary":"#1f2430","--primary-2":"#39415a","--secondary":"#dde7f2","--ink":"#20242c","--ink-soft":"#6b7280","--on-primary":"#f7f8fa","--gold":"#8a8f9c","--font-display":"'Trebuchet MS', 'Segoe UI', sans-serif","--font-body":"'Segoe UI', Arial, sans-serif"}},"noir":{"name":"Noir Crimson","style":{"--paper":"#18181d","--primary":"#2a2b33","--primary-2":"#3c3d49","--secondary":"#232329","--ink":"#d8d8de","--ink-soft":"#7d7e89","--on-primary":"#eaeaf0","--gold":"#b3162b","--font-display":"Georgia, 'Times New Roman', serif","--font-body":"'Courier New', monospace"}},"scifi":{"name":"Sci-Fi Neon","style":{"--paper":"#0d1526","--primary":"#152447","--primary-2":"#20335f","--secondary":"#12203c","--ink":"#a8dcff","--ink-soft":"#5f7fa6","--on-primary":"#d9f4ff","--gold":"#00e5ff","--font-display":"Bahnschrift, 'Segoe UI', sans-serif","--font-body":"'Segoe UI', sans-serif"}}};
 
 const MATERIALS = {"bone":{"name":"Bone","style":{"--mat-face":"#efe8d4","--mat-face2":"#e3dac2","--mat-face3":"#d8cdb0","--mat-face4":"#cfc2a3","--mat-pip":"#3c3324","--mat-pip-inv":"#efe8d4","--mat-edge":"#5a4d38","--mat-shade":"#3c3324"}},"brass":{"name":"Brass Metal","style":{"--mat-face":"#d8b34c","--mat-face2":"#c39a33","--mat-face3":"#b08a2a","--mat-face4":"#977420","--mat-pip":"#40300b","--mat-pip-inv":"#f6e9bc","--mat-edge":"#6b5312","--mat-shade":"#40300b"}},"jade":{"name":"Jade Resin","style":{"--mat-face":"#2f9e6e","--mat-face2":"#278a5e","--mat-face3":"#1f7550","--mat-face4":"#186041","--mat-pip":"#062616","--mat-pip-inv":"#eafff4","--mat-edge":"#0c3f28","--mat-shade":"#062616"}},"obsidian":{"name":"Obsidian","style":{"--mat-face":"#23262e","--mat-face2":"#1b1e25","--mat-face3":"#2c303a","--mat-face4":"#15171c","--mat-pip":"#f2f4f8","--mat-pip-inv":"#f2f4f8","--mat-edge":"#000000","--mat-shade":"#000000"}},"pearl":{"name":"Pearl Ivory","style":{"--mat-face":"#f6f3ec","--mat-face2":"#ece7dc","--mat-face3":"#e1dbcd","--mat-face4":"#d6cebc","--mat-pip":"#2b2b33","--mat-pip-inv":"#2b2b33","--mat-edge":"#9a9482","--mat-shade":"#2b2b33"}},"ruby":{"name":"Ruby Resin","style":{"--mat-face":"#b3263f","--mat-face2":"#9c1e35","--mat-face3":"#84182b","--mat-face4":"#6d1222","--mat-pip":"#2e060f","--mat-pip-inv":"#ffe9ee","--mat-edge":"#4a0d1b","--mat-shade":"#2e060f"}}};
+
+const GAME_MANIFESTS = {"ember-duel":{"schemaVersion":1,"name":"ember-duel","title":"Ember Duel","version":"2.0.0","players":{"min":2,"max":2},"zones":[{"id":"deck","visibility":"secret"},{"id":"hand-0","visibility":"owner","owner":0},{"id":"hand-1","visibility":"owner","owner":1},{"id":"table","visibility":"public"},{"id":"discard","visibility":"public"}],"actions":["play","taunt"],"deterministic":true,"entry":"rules.js"}};
 
 const ART = {
   "action": `<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
@@ -3791,5 +3947,5 @@ if (typeof customElements !== 'undefined' && typeof window !== 'undefined') {
 }
 
 
-window.BGP = { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, MATERIALS, varsOf, applyTheme, KIT_CSS, injectKitStyles, Deck, Bag, Session, EmberDuel, BgDie, BgBoard, BgPawn, BgDeck, BgTable, registerDie, registerBoard, registerPawn, registerDeck, registerTable, registerAll, setThemeAll, version };
+window.BGP = { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, MATERIALS, varsOf, applyTheme, KIT_CSS, injectKitStyles, Deck, Bag, Session, EmberDuel, zonesInit, zoneItems, zoneCount, zoneGet, zoneSet, zoneVisibleTo, zoneMove, zoneShuffle, zoneDeal, viewForSeat, loadManifest, manifestRegistry, GAME_MANIFESTS, BgDie, BgBoard, BgPawn, BgDeck, BgTable, registerDie, registerBoard, registerPawn, registerDeck, registerTable, registerAll, setThemeAll, version };
 })();
