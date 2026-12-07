@@ -8,14 +8,17 @@ import { makeRng } from './rng.js';
 export class Game {
   constructor({ seed, players, state } = {}) {
     this.players = (players && players.length) ? players : ['P1', 'P2'];
+    this.seed = seed === undefined || seed === null ? null : String(seed);
     this.rng = makeRng(seed);
+    this._calls = 0;
     this.state = { turn: 0, current: 0, ...(state || {}) };
     this.log = [];
     this.subs = new Set();
-    this.push('init', { seed: seed ?? null });
+    this.push('init', { seed: this.seed });
   }
 
-  random() { return this.rng(); }
+  random() { this._calls += 1; return this.rng(); }
+  get randomCalls() { return this._calls; }
 
   /** Record-and-return a die value. Deterministic when seeded. */
   roll(faces) {
@@ -44,4 +47,21 @@ export class Game {
 
   subscribe(fn) { this.subs.add(fn); return () => this.subs.delete(fn); }
   get currentPlayer() { return this.players[this.state.current]; }
+
+  /**
+   * Snapshot: seed + rng position + state + log. With a seed set, fromJSON()
+   * reconstructs an identical rng position → next rolls match. (Unseeded
+   * games are intentionally NOT resumable — that would be cheating a fair die.)
+   */
+  toJSON() {
+    return { seed: this.seed, calls: this._calls, players: this.players, state: this.state, log: this.log };
+  }
+
+  static fromJSON(o) {
+    if (!o.seed) throw new Error('Game.fromJSON requires a seeded game');
+    const g = new Game({ seed: o.seed, players: o.players, state: o.state });
+    g.log = o.log.slice();
+    for (let i = g._calls; i < o.calls; i++) g.random(); // burn to position
+    return g;
+  }
 }

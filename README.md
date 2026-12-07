@@ -81,6 +81,40 @@ npm run kit     # regenerate dist/kit/bgp.js (classic) + bgp.mjs (ESM) + playroo
 </script>
 ```
 
+## Tabletop engine — build games, not just props
+
+`kit/table.js` adds the layer that makes this an engine in the Tabletop-Simulator sense
+(2D, object-model-first): `<bg-table>` is a felt surface where **everything is a scriptable
+object** — drag anything anywhere, click to *use* it (flip, roll, draw), wheel-zoom + pan,
+fanned hand bar with **hidden information** (cards show face-up only to the seated owner),
+and the entire table **serializes to one JSON** alongside the seeded engine (rng position
+included — `Game.toJSON`/`fromJSON` resumes a game at the exact random position).
+
+The table contains zero rules. A game is host code: object definitions + hooks.
+The worked example is **`dist/table/index.html` — "Push to 20"** (pure push-your-luck:
+draw → play prop cards (same card twice = bust), die/bag add directly, PASS banks; first
+to 20 wins) in roughly 100 lines of definition, plus a `?auto` scripted replay hook and
+Save/Load snapshot buttons.
+
+```js
+const t = document.querySelector('bg-table');
+t.spawn({ type: 'deck', x: 90, y: 80, state: { count: deck.size } });
+t.spawn({ type: 'die', x: 90, y: 250, state: { faces: 20 } });
+t.hooks = { use(obj) { /* your rules: this is the "Lua" layer */ } };
+t.setView('Red');                       // sit a player: reveals only Red's hand
+localStorage.table = JSON.stringify({ table: t.serialize(), game: game.toJSON() });
+```
+
+Pure-logic modules (all headless-testable): `kit/deck.js` (draw/discard/reshuffle),
+`kit/bag.js` (weighted, with/without replacement), `kit/engine.js` (+snapshot/resume).
+
+**Honesty about scope:** TTS also has 3D rigid-body physics, live multiplayer and a workshop.
+The architecture here is deliberately compatible with all three later — the serializable
+snapshot + event log model is what netcode would sync, the registry is a workshop-shaped
+content pipeline, and physics could be an alternate renderer — but none of that is built.
+What exists is a complete, scriptable, stateful tabletop *engine core* in ~600 lines of
+dependency-free JS.
+
 ## What's in the library
 
 | Category | Props | Themes |

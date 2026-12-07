@@ -47,6 +47,24 @@ bg-deck .bgp-card svg { width:100%; height:auto; display:block;
   filter:drop-shadow(0 2px 5px rgba(0,0,0,.30)); }
 bg-deck .bgp-discard { display:flex; flex-direction:column; gap:8px; }
 bg-deck .bgp-discard .bgp-card { position:static; width:64px; }
+
+bg-table { display:block; position:relative; font-family: ui-sans-serif, system-ui, sans-serif; }
+bg-table .bgp-viewport { position:relative; overflow:hidden; border-radius:14px; cursor:grab; touch-action:none;
+  background: radial-gradient(130% 130% at 50% 0%, #2f5d46 0%, #1d3b2c 72%);
+  box-shadow: inset 0 0 70px rgba(0,0,0,.4); }
+bg-table .bgp-viewport:active { cursor:grabbing; }
+bg-table .bgp-world { position:absolute; left:0; top:0; width:1600px; height:1000px; transform-origin:0 0; }
+bg-table .bgp-piece { position:absolute; left:0; top:0; cursor:grab; touch-action:none; }
+bg-table .bgp-piece svg { width:100%; height:auto; display:block; filter:drop-shadow(0 6px 12px rgba(0,0,0,.4)); }
+bg-table .bgp-piece.dragging { cursor:grabbing; }
+bg-table .bgp-piece[data-type=board] svg { border-radius:10px; background:rgba(255,255,255,.92); padding:4px; }
+bg-table .bgp-badge { position:absolute; right:-8px; top:-8px; background:#15181f; color:#f4f4f5;
+  border:1px solid #ffffff2e; border-radius:999px; font:700 11px/1 ui-monospace,Consolas,monospace;
+  padding:5px 9px; pointer-events:none; max-width:140px; overflow:hidden; text-overflow:ellipsis; }
+bg-table .bgp-handbar { display:flex; justify-content:center; align-items:flex-end; padding:8px 12px 4px; min-height:6px; }
+bg-table .bgp-handbar:empty { display:none; }
+bg-table .bgp-piece.in-hand { cursor:pointer; }
+bg-table .bgp-piece.in-hand svg { filter:drop-shadow(0 4px 9px rgba(0,0,0,.45)); }
 `;
 
 export function injectKitStyles(doc) {

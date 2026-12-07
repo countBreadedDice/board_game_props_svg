@@ -17,8 +17,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
 
 const BUNDLE_ORDER = [
-  'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/art.js', 'kit/styles.js',
-  'kit/die.js', 'kit/board.js', 'kit/pawn.js', 'kit/deck.js', 'kit/index.js',
+  'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/deck.js', 'kit/bag.js', 'kit/art.js',
+  'kit/styles.js', 'kit/die.js', 'kit/board.js', 'kit/pawn.js', 'kit/deck-ui.js',
+  'kit/table.js', 'kit/index.js',
 ]
 
 const PUBLIC_NAMES = [
@@ -27,8 +28,9 @@ const PUBLIC_NAMES = [
   'hexRange', 'hexToPixel', 'pixelToHex', 'hexRound', 'hexPath', 'MOVEMENTS', 'resolveMovement',
   'ART', 'THEMES', 'varsOf', 'applyTheme',
   'KIT_CSS', 'injectKitStyles',
-  'BgDie', 'BgBoard', 'BgPawn', 'BgDeck',
-  'registerDie', 'registerBoard', 'registerPawn', 'registerDeck',
+  'Deck', 'Bag',
+  'BgDie', 'BgBoard', 'BgPawn', 'BgDeck', 'BgTable',
+  'registerDie', 'registerBoard', 'registerPawn', 'registerDeck', 'registerTable',
   'registerAll', 'setThemeAll', 'version',
 ]
 
@@ -105,11 +107,13 @@ export function applyTheme(host, overrides) {
   writeFileSync(join(DIST, 'kit', 'bgp.mjs'),
     `${noExports}\n\nexport { ${PUBLIC_NAMES.join(', ')} };\n`)
 
-  // ---- 4. demo page --------------------------------------------------------
+  // ---- 4. demo pages -------------------------------------------------------
   mkdirSync(join(DIST, 'play'), { recursive: true })
   writeFileSync(join(DIST, 'play', 'index.html'), readFileSync(join(ROOT, 'kit', 'play.html'), 'utf8'))
+  mkdirSync(join(DIST, 'table'), { recursive: true })
+  writeFileSync(join(DIST, 'table', 'index.html'), readFileSync(join(ROOT, 'kit', 'table.html'), 'utf8'))
 
-  console.log(`  kit           : ${Object.keys(art).length} art entries → bgp.js (classic) + bgp.mjs (ESM) + play/index.html`)
+  console.log(`  kit           : ${Object.keys(art).length} art entries → bgp.js + bgp.mjs → play/ + table/ demos`)
 }
 
 if (process.argv[1] && process.argv[1].endsWith('kit.mjs')) generateKit()

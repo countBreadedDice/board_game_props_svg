@@ -12,9 +12,10 @@ import { injectKitStyles } from './styles.js';
 import { registerDie } from './die.js';
 import { registerBoard } from './board.js';
 import { registerPawn } from './pawn.js';
-import { registerDeck } from './deck.js';
+import { registerDeck } from './deck-ui.js';
+import { registerTable } from './table.js';
 
-export const version = '0.1.0';
+export const version = '0.2.0';
 
 export function registerAll() {
   injectKitStyles();
@@ -22,6 +23,7 @@ export function registerAll() {
   registerBoard();
   registerPawn();
   registerDeck();
+  registerTable();
 }
 
 /** Swap every kit element to a theme id, live (variable rewrite, no rebuild). */

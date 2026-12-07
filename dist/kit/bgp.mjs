@@ -195,14 +195,17 @@ function resolveMovement(spec) {
 class Game {
   constructor({ seed, players, state } = {}) {
     this.players = (players && players.length) ? players : ['P1', 'P2'];
+    this.seed = seed === undefined || seed === null ? null : String(seed);
     this.rng = makeRng(seed);
+    this._calls = 0;
     this.state = { turn: 0, current: 0, ...(state || {}) };
     this.log = [];
     this.subs = new Set();
-    this.push('init', { seed: seed ?? null });
+    this.push('init', { seed: this.seed });
   }
 
-  random() { return this.rng(); }
+  random() { this._calls += 1; return this.rng(); }
+  get randomCalls() { return this._calls; }
 
   /** Record-and-return a die value. Deterministic when seeded. */
   roll(faces) {
@@ -231,6 +234,116 @@ class Game {
 
   subscribe(fn) { this.subs.add(fn); return () => this.subs.delete(fn); }
   get currentPlayer() { return this.players[this.state.current]; }
+
+  /**
+   * Snapshot: seed + rng position + state + log. With a seed set, fromJSON()
+   * reconstructs an identical rng position → next rolls match. (Unseeded
+   * games are intentionally NOT resumable — that would be cheating a fair die.)
+   */
+  toJSON() {
+    return { seed: this.seed, calls: this._calls, players: this.players, state: this.state, log: this.log };
+  }
+
+  static fromJSON(o) {
+    if (!o.seed) throw new Error('Game.fromJSON requires a seeded game');
+    const g = new Game({ seed: o.seed, players: o.players, state: o.state });
+    g.log = o.log.slice();
+    for (let i = g._calls; i < o.calls; i++) g.random(); // burn to position
+    return g;
+  }
+}
+
+
+/* ── kit/deck.js ── */
+/**
+ * deck.js — pure playing-card deck logic (no DOM). Testable, serializable.
+ * Cards are plain objects {id, prop?, ...anything}; the renderer decides art.
+ */
+
+
+class Deck {
+  constructor(cards = []) {
+    this.reset(cards);
+  }
+
+  reset(cards) {
+    this._all = cards.slice();
+    this.stack = this._all.slice();
+    this.discard = [];
+    return this;
+  }
+
+  get size() { return this.stack.length; }
+  peek() { return this.stack[this.stack.length - 1] || null; }
+
+  shuffleRng(rng) { this.stack = shuffle(rng, this.stack); return this; }
+
+  /** draw removes from stack (falls back to reshuffling discard when empty) */
+  draw(rng) {
+    if (!this.stack.length) {
+      if (!this.discard.length) return null;
+      this.stack = shuffle(rng, this.discard);
+      this.discard = [];
+    }
+    return this.stack.pop();
+  }
+
+  burn(card) { this.discard.push(card); return this; }
+
+  toJSON() { return { cards: this._all, stack: this.stack, discard: this.discard }; }
+
+  static fromJSON(o) {
+    const d = new Deck(o.cards);
+    d.stack = o.stack.slice();
+    d.discard = o.discard.slice();
+    return d;
+  }
+}
+
+
+/* ── kit/bag.js ── */
+/**
+ * bag.js — pure weighted-bag randomizer (no DOM), the TTS "bag of stuff".
+ * draw() removes (true bag); draw({ putBack: true }) keeps contents constant.
+ */
+
+
+class Bag {
+  constructor(items = []) {
+    // items: [{ label, weight? }]
+    this._all = items.map((i) => ({ weight: 1, ...i }));
+    this.contents = this._all.map((i) => ({ ...i }));
+  }
+
+  get size() { return this.contents.reduce((a, i) => a + i.weight, 0); }
+
+  reset() { this.contents = this._all.map((i) => ({ ...i })); return this; }
+
+  draw(rng, { putBack = false } = {}) {
+    const total = this.size;
+    if (!total) return null;
+    let pick = randInt(rng, total);
+    for (let i = 0; i < this.contents.length; i++) {
+      pick -= this.contents[i].weight;
+      if (pick < 0) {
+        const label = this.contents[i].label;
+        if (!putBack) {
+          this.contents[i].weight -= 1;
+          if (this.contents[i].weight <= 0) this.contents.splice(i, 1);
+        }
+        return { label };
+      }
+    }
+    return null;
+  }
+
+  toJSON() { return { items: this._all, contents: this.contents }; }
+
+  static fromJSON(o) {
+    const b = new Bag(o.items);
+    b.contents = o.contents.map((i) => ({ ...i }));
+    return b;
+  }
 }
 
 
@@ -1284,6 +1397,24 @@ bg-deck .bgp-card svg { width:100%; height:auto; display:block;
   filter:drop-shadow(0 2px 5px rgba(0,0,0,.30)); }
 bg-deck .bgp-discard { display:flex; flex-direction:column; gap:8px; }
 bg-deck .bgp-discard .bgp-card { position:static; width:64px; }
+
+bg-table { display:block; position:relative; font-family: ui-sans-serif, system-ui, sans-serif; }
+bg-table .bgp-viewport { position:relative; overflow:hidden; border-radius:14px; cursor:grab; touch-action:none;
+  background: radial-gradient(130% 130% at 50% 0%, #2f5d46 0%, #1d3b2c 72%);
+  box-shadow: inset 0 0 70px rgba(0,0,0,.4); }
+bg-table .bgp-viewport:active { cursor:grabbing; }
+bg-table .bgp-world { position:absolute; left:0; top:0; width:1600px; height:1000px; transform-origin:0 0; }
+bg-table .bgp-piece { position:absolute; left:0; top:0; cursor:grab; touch-action:none; }
+bg-table .bgp-piece svg { width:100%; height:auto; display:block; filter:drop-shadow(0 6px 12px rgba(0,0,0,.4)); }
+bg-table .bgp-piece.dragging { cursor:grabbing; }
+bg-table .bgp-piece[data-type=board] svg { border-radius:10px; background:rgba(255,255,255,.92); padding:4px; }
+bg-table .bgp-badge { position:absolute; right:-8px; top:-8px; background:#15181f; color:#f4f4f5;
+  border:1px solid #ffffff2e; border-radius:999px; font:700 11px/1 ui-monospace,Consolas,monospace;
+  padding:5px 9px; pointer-events:none; max-width:140px; overflow:hidden; text-overflow:ellipsis; }
+bg-table .bgp-handbar { display:flex; justify-content:center; align-items:flex-end; padding:8px 12px 4px; min-height:6px; }
+bg-table .bgp-handbar:empty { display:none; }
+bg-table .bgp-piece.in-hand { cursor:pointer; }
+bg-table .bgp-piece.in-hand svg { filter:drop-shadow(0 4px 9px rgba(0,0,0,.45)); }
 `;
 
 function injectKitStyles(doc) {
@@ -1624,12 +1755,12 @@ function registerPawn() {
 }
 
 
-/* ── kit/deck.js ── */
-/**
- * deck.js — <bg-deck copies="3">: drawable stack of the card art.
- * shuffle accepts a Game for seeded, replayable shuffles; draw() pops the top
- * card with a deal animation and emits bg-draw. Pure order/state logic — the
- * cards themselves are the themed library art.
+/* ── kit/deck-ui.js ── */
+﻿/**
+ * deck-ui.js — <bg-deck copies="3">: the visual card stack component.
+ * (The pure order/state logic class lives in deck.js as `Deck`.)
+ * shuffle accepts a Game for seeded, replayable shuffles; draw() pops the
+ * top card with a deal animation and emits bg-draw.
  */
 
 
@@ -1653,9 +1784,9 @@ class BgDeck extends HTMLElement {
   render() {
     const card = (item, i) =>
       `<div class="bgp-card" data-id="${item.id}" style="transform:translateY(${(-i * 1.2).toFixed(1)}px) rotate(${((i % 3) - 1) * 0.8}deg)">${ART[item.prop] || ''}</div>`;
-    const visible = this.stack.slice(-6).reverse(); // top card first
+    const visible = this.stack.slice(-6).reverse();
     this.innerHTML =
-      `<div class="bgp-stack">${visible.map((it, i) => card(it, this.stack.length - 1 - this.stack.length + i)).join('')}</div>
+      `<div class="bgp-stack">${visible.map((it, i) => card(it, i)).join('')}</div>
        <div class="bgp-discard">${this.discards.slice(-3).map((it) => `<div class="bgp-card">${ART[it.prop] || ''}</div>`).join('')}</div>`;
     applyTheme(this);
   }
@@ -1690,6 +1821,281 @@ function registerDeck() {
 }
 
 
+/* ── kit/table.js ── */
+/**
+ * table.js — <bg-table>: the tabletop engine, TTS's object model in 2D DOM.
+ *
+ * Everything on the table is a scriptable object: {id, type, x, y, rot, z,
+ * owner, state}. Objects drag anywhere, click = "use" (flip / roll / draw —
+ * decided by the host's hooks, not here), hidden information via owner×view
+ * (hands render face-up only for the seated player), the whole table plus
+ * camera serializes to JSON and back.
+ *
+ * The table knows NOTHING about rules or games — that is what makes it an
+ * engine: a game is a definition + hooks in host code (see dist/table).
+ */
+
+
+const SIZES = {
+  card: [96, 134], deck: [96, 134], die: [88, 68],
+  bag: [76, 76], token: [64, 64], board: [430, 396],
+};
+const DIE_ART = { 4: 'd4-solid', 6: 'd6-iso', 8: 'd8-solid', 12: 'd12-solid', 20: 'd20-solid' };
+
+class BgTable extends HTMLElement {
+  static get observedAttributes() { return ['view']; }
+
+  connectedCallback() {
+    if (this._built) return;
+    this._built = true;
+    this.objects = new Map();
+    this._els = new Map();
+    this._z = 1;
+    this._seq = 1;
+    this.camera = { x: 40, y: 20 };
+    this.zoom = 1;
+    this.hooks = {};
+    this.data = {};
+    this.game = null;
+
+    const height = Number(this.getAttribute('height')) || 540;
+    this.innerHTML =
+      `<div class="bgp-viewport" style="height:${height}px"><div class="bgp-world"></div></div>
+       <div class="bgp-handbar"></div>`;
+    this._vp = this.querySelector('.bgp-viewport');
+    this._world = this.querySelector('.bgp-world');
+    this._hand = this.querySelector('.bgp-handbar');
+
+    this._bindPanZoom();
+    this.view = this.getAttribute('view') || null;
+  }
+
+  attributeChangedCallback(name, oldV, newV) {
+    if (name === 'view' && oldV !== null) this.setView(newV || null);
+  }
+
+  /* ---------------- API ---------------- */
+
+  setView(v) { this.view = v || null; for (const o of this.objects.values()) this._paint(o); }
+
+  spawn(def) {
+    const obj = {
+      id: def.id || `obj${this._seq++}`,
+      type: def.type,
+      x: def.x || 0, y: def.y || 0, rot: def.rot || 0,
+      z: this._z++,
+      owner: def.owner || null,
+      state: Object.assign({ faceUp: def.type !== 'card' && def.type !== 'deck' }, def.state || {}),
+    };
+    this.objects.set(obj.id, obj);
+    this._mount(obj);
+    return obj;
+  }
+
+  find(id) { return this.objects.get(id) || null; }
+
+  setState(id, patch) {
+    const o = this.objects.get(id);
+    if (!o) return null;
+    Object.assign(o.state, patch);
+    this._paint(o);
+    return o;
+  }
+
+  moveTo(id, x, y) {
+    const o = this.objects.get(id);
+    if (!o) return null;
+    o.x = x; o.y = y; o.z = this._z++;
+    this._paint(o);
+    return o;
+  }
+
+  remove(id) {
+    const o = this.objects.get(id);
+    if (!o) return;
+    const el = this._els.get(id);
+    if (el) el.remove();
+    this._els.delete(id);
+    this.objects.delete(id);
+  }
+
+  clear() { for (const id of [...this.objects.keys()]) this.remove(id); }
+
+  /* ---------------- persistence ---------------- */
+
+  serialize() {
+    return {
+      camera: { ...this.camera }, zoom: this.zoom, view: this.view,
+      objects: [...this.objects.values()].map((o) => ({
+        id: o.id, type: o.type, x: o.x, y: o.y, rot: o.rot, z: o.z,
+        owner: o.owner, state: { ...o.state },
+      })),
+    };
+  }
+
+  load(s) {
+    this.clear();
+    this.camera = { ...s.camera }; this.zoom = s.zoom;
+    this._z = Math.max(1, ...s.objects.map((o) => o.z || 1));
+    for (const o of s.objects) {
+      this.objects.set(o.id, { ...o, state: { ...o.state } });
+      this._mount(this.objects.get(o.id));
+    }
+    this._applyCamera();
+    this.setView(s.view);
+  }
+
+  /* ---------------- interaction internals ---------------- */
+
+  _bindPanZoom() {
+    this._vp.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('.bgp-piece')) return; // piece drag handled there
+      const start = { x: e.clientX, y: e.clientY, cx: this.camera.x, cy: this.camera.y };
+      this._vp.setPointerCapture(e.pointerId);
+      const move = (ev) => {
+        this.camera.x = start.cx + (ev.clientX - start.x);
+        this.camera.y = start.cy + (ev.clientY - start.y);
+        this._applyCamera();
+      };
+      const up = () => { this._vp.removeEventListener('pointermove', move); };
+      this._vp.addEventListener('pointermove', move);
+      this._vp.addEventListener('pointerup', up, { once: true });
+    });
+    this._vp.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const rect = this._vp.getBoundingClientRect();
+      const px = e.clientX - rect.left, py = e.clientY - rect.top;
+      const wx = (px - this.camera.x) / this.zoom, wy = (py - this.camera.y) / this.zoom;
+      this.zoom = Math.min(2, Math.max(0.4, this.zoom * (e.deltaY < 0 ? 1.12 : 0.9)));
+      this.camera.x = px - wx * this.zoom;
+      this.camera.y = py - wy * this.zoom;
+      this._applyCamera();
+    }, { passive: false });
+  }
+
+  _applyCamera() {
+    this._world.style.transform = `translate(${this.camera.x}px, ${this.camera.y}px) scale(${this.zoom})`;
+  }
+
+  _mount(obj) {
+    if (this._els.has(obj.id)) { this._paint(obj); return; }
+    const el = document.createElement('div');
+    el.className = 'bgp-piece';
+    el.dataset.id = obj.id;
+    el.addEventListener('pointerdown', (e) => this._pieceDrag(e, obj, el));
+    this._els.set(obj.id, el);
+    this._paint(obj);
+  }
+
+  _pieceDrag(e, obj, el) {
+    if (e.button !== 0) return;
+    e.stopPropagation();
+    el.setPointerCapture(e.pointerId);
+    const startWorld = this._screenToWorld(e.clientX, e.clientY);
+    const off = { x: obj.x - startWorld.x, y: obj.y - startWorld.y };
+    let dragged = false;
+    const move = (ev) => {
+      const w = this._screenToWorld(ev.clientX, ev.clientY);
+      const nx = w.x + off.x, ny = w.y + off.y;
+      if (Math.hypot(nx - obj.x, ny - obj.y) > 3) dragged = true;
+      if (!dragged) return;
+      obj.x = nx; obj.y = ny;
+      obj.z = this._z++;
+      el.classList.add('dragging');
+      this._transform(obj, el);
+    };
+    const up = () => {
+      el.removeEventListener('pointermove', move);
+      el.classList.remove('dragging');
+      if (dragged) { this.hooks.drop && this.hooks.drop(obj, this); }
+      else { this.hooks.use && this.hooks.use(obj, this); } // click = use
+    };
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerup', up, { once: true });
+  }
+
+  _screenToWorld(cx, cy) {
+    const rect = this._vp.getBoundingClientRect();
+    return { x: (cx - rect.left - this.camera.x) / this.zoom, y: (cy - rect.top - this.camera.y) / this.zoom };
+  }
+
+  _transform(obj, el) {
+    el.style.transform = `translate(${obj.x}px, ${obj.y}px) rotate(${obj.rot || 0}deg)`;
+    el.style.zIndex = obj.z;
+  }
+
+  _artFor(obj) {
+    const st = obj.state;
+    switch (obj.type) {
+      case 'card': return st.faceUp ? (ART[st.prop] || ART['card-back']) : ART['card-back'];
+      case 'deck': return ART['card-back'];
+      case 'die': return ART[DIE_ART[st.faces] || 'd6-iso'] || ART['d6-iso'];
+      case 'bag': return ART['chip'];
+      case 'board': return ART['hex-grid'] || '';
+      case 'token': return ART[st.art || 'meeple'] || ART['meeple'];
+      default: return '';
+    }
+  }
+
+  _badgeFor(obj) {
+    const st = obj.state;
+    if (obj.type === 'die' && st.value != null) return String(st.value);
+    if (obj.type === 'deck' && st.count != null) return String(st.count);
+    if (obj.type === 'bag' && st.count != null) return String(st.count);
+    if (obj.type === 'token' && st.label) return String(st.label);
+    return null;
+  }
+
+  _paint(obj) {
+    const el = this._els.get(obj.id);
+    if (!el) return;
+    const [w, h] = SIZES[obj.type] || SIZES.token;
+    el.style.width = `${w}px`;
+    if (obj.type !== 'die') el.style.height = '';
+    else el.style.height = `${h}px`;
+
+    const inHand = obj.type === 'card' && obj.state.inHand;
+    const secret = inHand && obj.owner !== this.view;
+
+    if (inHand && !secret && this.view) {
+      el.classList.add('in-hand');
+      if (el.parentElement !== this._hand) this._hand.appendChild(el);
+      el.style.transform = '';
+      el.style.position = 'relative';
+      el.style.left = el.style.top = '';
+      const idx = [...this._hand.children].indexOf(el);
+      const spread = this._hand.children.length;
+      el.style.rotate = `${((idx - (spread - 1) / 2) * 4).toFixed(1)}deg`;
+      el.style.marginLeft = idx === 0 ? '0' : '-34px';
+      el.style.zIndex = 10 + idx;
+    } else {
+      el.classList.remove('in-hand');
+      el.style.position = 'absolute';
+      el.style.rotate = '';
+      el.style.marginLeft = '';
+      if (secret) { el.style.display = 'none'; }
+      else {
+        el.style.display = '';
+        if (el.parentElement !== this._world) this._world.appendChild(el);
+        this._transform(obj, el);
+      }
+    }
+
+    if (secret) return; // never paint face-up content of hidden cards
+
+    const badge = this._badgeFor(obj);
+    el.innerHTML = this._artFor(obj) + (badge ? `<span class="bgp-badge">${String(badge)}</span>` : '');
+    const overrides = obj.type === 'token' && obj.state.color ? { '--primary': obj.state.color } : null;
+    applyTheme(el, overrides);
+    el.dataset.type = obj.type;
+  }
+}
+
+function registerTable() {
+  if (!customElements.get('bg-table')) customElements.define('bg-table', BgTable);
+}
+
+
 /* ── kit/index.js ── */
 /**
  * index.js — kit entry: registration + global theme switching.
@@ -1707,7 +2113,8 @@ function registerDeck() {
 
 
 
-const version = '0.1.0';
+
+const version = '0.2.0';
 
 function registerAll() {
   injectKitStyles();
@@ -1715,6 +2122,7 @@ function registerAll() {
   registerBoard();
   registerPawn();
   registerDeck();
+  registerTable();
 }
 
 /** Swap every kit element to a theme id, live (variable rewrite, no rebuild). */
@@ -1730,4 +2138,4 @@ if (typeof customElements !== 'undefined' && typeof window !== 'undefined') {
 }
 
 
-export { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, varsOf, applyTheme, KIT_CSS, injectKitStyles, BgDie, BgBoard, BgPawn, BgDeck, registerDie, registerBoard, registerPawn, registerDeck, registerAll, setThemeAll, version };
+export { Game, makeRng, randInt, shuffle, sfc32, hashSeed, HEX_DIRECTIONS, hexKey, hexEq, hexAdd, hexDistance, hexNeighbor, hexNeighbors, hexRange, hexToPixel, pixelToHex, hexRound, hexPath, MOVEMENTS, resolveMovement, ART, THEMES, varsOf, applyTheme, KIT_CSS, injectKitStyles, Deck, Bag, BgDie, BgBoard, BgPawn, BgDeck, BgTable, registerDie, registerBoard, registerPawn, registerDeck, registerTable, registerAll, setThemeAll, version };
