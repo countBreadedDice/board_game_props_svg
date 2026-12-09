@@ -271,9 +271,9 @@ ${navCats}
 ${registryBlock}
 
     <div class="toolbar">
-      <input id="q" placeholder="Search props…" size="22"/>
-      <select id="retheme"><option value="">Original themes</option>${themeOptions}</select>
-      <select id="remat">
+      <input id="q" placeholder="Search props…" size="22" aria-label="Search props"/>
+      <select id="retheme" aria-label="Re-theme all previews"><option value="">Original themes</option>${themeOptions}</select>
+      <select id="remat" aria-label="Dice material">
         <option value="">Dice: material default</option>
         ${Object.entries(materials || {}).map(([id, m]) => `<option value="${attr(id)}">${esc(m.name)}</option>`).join('')}
       </select>

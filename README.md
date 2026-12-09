@@ -156,8 +156,7 @@ scripts/
   lib/polyhedra.mjs     # Platonic solids + hinge unfolding + SAT overlap-checked net search
   lib/gallery.mjs       # self-contained gallery page
   dev/                  # net debugging tools (debug-net, check-d12, zoom-test)
-dist/                   # COMMITTED — the published library
-  svg/...  print/...  manifest.json  gallery/index.html
+dist/                   # BUILT (git-ignored) — library, manifest, gallery; deployed by CI
 .github/workflows/      # ci.yml (tests/build/validate) · pages.yml (deploy dist)
 .opencode/skills/
   svg-art-production/   # the reusable skill encoding this pipeline (validator + screenshot scripts)
