@@ -1,0 +1,4 @@
+# Normalize line endings: LF in the repo and in the working tree, on every OS.
+# dist/ is committed and checked by byte-sensitive tools, so generated SVG/JSON
+# must not flip between CRLF and LF depending on who builds it.
+* text=auto eol=lf

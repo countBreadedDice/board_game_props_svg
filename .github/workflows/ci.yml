@@ -17,8 +17,16 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: kaiju/go.mod
+          cache: false
       - run: npm ci
       - run: npm test
+      - run: go vet ./...
+        working-directory: kaiju
+      - run: go test ./...
+        working-directory: kaiju
       - run: npm run sheets
       - run: npm run check:svg
       - run: npm run check:a11y
