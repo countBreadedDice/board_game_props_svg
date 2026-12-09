@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--dark-fantasy bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--dark-fantasy bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 50 50">
+  <title>Turn Marker Arrow</title>
   <style>
     .arrow--dark-fantasy .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
     .arrow--dark-fantasy .sheen { fill: var(--on-primary); opacity: .25; }

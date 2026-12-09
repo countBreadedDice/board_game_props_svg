@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" class="d6-net--scifi bgg-die bgg-die--d6-net" data-category="dice" data-debug="off" data-title="d6 Net (print)" data-type="d6-net" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 60 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" class="d6-net--scifi bgg-die bgg-die--d6-net" data-category="dice" data-debug="off" data-title="d6 Net (print)" data-type="d6-net" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 60 80">
+  <title>d6 Net (print)</title>
   <style>
     .d6-net--scifi .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
     .d6-net--scifi .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.2 .9; }

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--bw-pnp bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--bw-pnp bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+  <title>Character Card</title>
   <style>
     .character--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
     .character--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }

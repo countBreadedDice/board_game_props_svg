@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--bw-pnp bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 100 100">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--bw-pnp bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 100 100">
+  <title>Meeple</title>
   <style>
     .meeple--bw-pnp .body { fill: var(--primary); }
     .meeple--bw-pnp .shade { fill: var(--ink); opacity: .15; }

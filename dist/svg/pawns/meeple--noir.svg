@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--noir bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 100 100">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--noir bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 100 100">
+  <title>Meeple</title>
   <style>
     .meeple--noir .body { fill: var(--primary); }
     .meeple--noir .shade { fill: var(--ink); opacity: .15; }

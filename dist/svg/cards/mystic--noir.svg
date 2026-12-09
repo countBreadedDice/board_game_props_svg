@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="120mm" class="mystic--noir bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 70 120">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="70mm" height="120mm" class="mystic--noir bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 70 120">
+  <title>Mystic Card (Tarot)</title>
   <style>
     .mystic--noir text { font-family: var(--font-body); fill: var(--ink); }
     .mystic--noir .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }

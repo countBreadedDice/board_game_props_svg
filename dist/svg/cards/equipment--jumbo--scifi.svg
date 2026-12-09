@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="equipment--jumbo--scifi bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 88 122">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="equipment--jumbo--scifi bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 88 122">
+  <title>Equipment Card · jumbo</title>
   <g class="bgp-scale" transform="scale(1.39683 1.38636)">
     <style>
       .equipment--jumbo--scifi text { font-family: var(--font-body); fill: var(--ink); }

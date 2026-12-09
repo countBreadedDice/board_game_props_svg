@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--bw-pnp bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--bw-pnp bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 63 88">
+  <title>Card Flip</title>
   <style>
     .card-flip--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
     .card-flip--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--on-primary); text-anchor: middle; }

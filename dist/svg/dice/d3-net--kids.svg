@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="68mm" class="d3-net--kids bgg-die bgg-die--d3-net" data-category="dice" data-debug="off" data-title="d3 Net (print)" data-type="d3-net" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 60 68">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="60mm" height="68mm" class="d3-net--kids bgg-die bgg-die--d3-net" data-category="dice" data-debug="off" data-title="d3 Net (print)" data-type="d3-net" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 60 68">
+  <title>d3 Net (print)</title>
   <style>
     .d3-net--kids .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
     .d3-net--kids .cap { fill: var(--secondary); stroke: var(--ink); stroke-width: .7; }

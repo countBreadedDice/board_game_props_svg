@@ -12,6 +12,8 @@
     "sheets": "node scripts/build.mjs && node scripts/impose.mjs",
     "kit": "node scripts/kit.mjs",
     "test": "node --test kit/rng.test.mjs kit/hex.test.mjs kit/engine.test.mjs kit/table-logic.test.mjs kit/session.test.mjs kit/session-server.test.mjs kit/package.test.mjs",
+    "check:svg": "node .opencode/skills/svg-art-production/scripts/check-svg.mjs dist",
+    "check:a11y": "node scripts/check-a11y.mjs dist",
     "kaiju:mesh": "node scripts/kaiju-mesh.mjs",
     "kaiju:export": "node scripts/kaiju-export.mjs",
     "clean": "node -e \"import('node:fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\""

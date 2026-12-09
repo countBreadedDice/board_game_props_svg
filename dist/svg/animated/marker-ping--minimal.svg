@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="marker-ping--minimal bgg-anim bgg-anim--marker-ping" data-category="animated" data-size="20mm" data-title="Turn Marker (ping)" data-type="marker-ping" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="marker-ping--minimal bgg-anim bgg-anim--marker-ping" data-category="animated" data-size="20mm" data-title="Turn Marker (ping)" data-type="marker-ping" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  <title>Turn Marker (ping)</title>
   <style>
     .marker-ping--minimal.bgg-anim--marker-ping .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
     .marker-ping--minimal.bgg-anim--marker-ping .sheen { fill: var(--on-primary); opacity: .25; }

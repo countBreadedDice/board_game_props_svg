@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="scene--minimal bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="scene--minimal bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  <title>Scene Card (Landscape)</title>
   <style>
     .scene--minimal text { font-family: var(--font-body); fill: var(--ink); }
     .scene--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; }

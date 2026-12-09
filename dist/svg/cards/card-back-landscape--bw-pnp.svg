@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="card-back-landscape--bw-pnp bgg-card bgg-card--back-landscape" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Card Back (Landscape)" data-type="card-back-landscape" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="card-back-landscape--bw-pnp bgg-card bgg-card--back-landscape" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Card Back (Landscape)" data-type="card-back-landscape" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 88 63">
+  <title>Card Back (Landscape)</title>
   <style>
     .card-back-landscape--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .card-back-landscape--bw-pnp .frame { fill: none; stroke: var(--gold); stroke-width: .5; }

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="building--bridge--kids bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 57 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="building--bridge--kids bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 57 80">
+  <title>Building Card · bridge</title>
   <g class="bgp-scale" transform="scale(.90476 .90909)">
     <style>
       .building--bridge--kids text { font-family: var(--font-body); fill: var(--ink); }

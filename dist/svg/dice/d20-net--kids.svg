@@ -2,9 +2,10 @@
 <!-- bgg · GENERATED · D20 net — unfolded by scripts/lib/polyhedra.mjs
      (spanning-tree hinge unfolding, overlap-checked). Edge 16 mm at 100% scale.
      Fold along dashed lines, overlap-free by construction. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 94.0" width="120.8mm" height="94.0mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 94.0" width="120.8mm" height="94.0mm"
      class="d20-net--kids bgg-die bgg-die--d20-net" data-category="dice" data-type="d20-net"
      data-title="D20 Net (print)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <title>D20 Net (print)</title>
   <style>
     .d20-net--kids .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
     .d20-net--kids .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.3 1; }

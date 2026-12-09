@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="action--bridge--noir bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 57 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="action--bridge--noir bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 57 80">
+  <title>Action Card · bridge</title>
   <g class="bgp-scale" transform="scale(.90476 .90909)">
     <style>
       .action--bridge--noir text { font-family: var(--font-body); fill: var(--ink); }

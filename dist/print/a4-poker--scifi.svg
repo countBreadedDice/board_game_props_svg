@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- bgg · GENERATED · A4 9-up poker sheet · theme: Sci-Fi Neon · 1 unit = 1 mm.
      Print at 100% (no "fit to page"), then cut along dashed trim outlines. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
      class="bgg-sheet" data-category="print" data-type="a4-cards"
      data-title="A4 Card Sheet" data-debug="off">
+  <title>A4 9-up poker card sheet · Sci-Fi Neon</title>
   <style>
     .page { fill:#ffffff; stroke:#cccccc; stroke-width:.4 }
     .trim { fill:none; stroke:#e0504a; stroke-width:.3; stroke-dasharray:2 1.2 }
@@ -13,7 +14,8 @@
   <rect class="page" x="0" y="0" width="210" height="297"/>
   <g id="cards">
   <g id="cell-0" data-asset="action--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.50" width="63" height="88" class="action--scifi bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.50" width="63" height="88" class="action--scifi bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Action Card</title>
   <style>
     .action--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .action--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -71,7 +73,8 @@
 
   </g>
   <g id="cell-1" data-asset="building--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.50" width="63" height="88" class="building--scifi bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.50" width="63" height="88" class="building--scifi bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Building Card</title>
   <style>
     .building--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .building--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -135,7 +138,8 @@
 
   </g>
   <g id="cell-2" data-asset="character--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.50" width="63" height="88" class="character--scifi bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.50" width="63" height="88" class="character--scifi bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Character Card</title>
   <style>
     .character--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .character--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
@@ -204,7 +208,8 @@
 
   </g>
   <g id="cell-3" data-asset="equipment--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.50" width="63" height="88" class="equipment--scifi bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.50" width="63" height="88" class="equipment--scifi bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Equipment Card</title>
   <style>
     .equipment--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .equipment--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -281,7 +286,8 @@
 
   </g>
   <g id="cell-4" data-asset="event--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.50" width="63" height="88" class="event--scifi bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.50" width="63" height="88" class="event--scifi bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Event Card</title>
   <style>
     .event--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .event--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -330,7 +336,8 @@
 
   </g>
   <g id="cell-5" data-asset="monster--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.50" width="63" height="88" class="monster--scifi bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.50" width="63" height="88" class="monster--scifi bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Monster Card</title>
   <style>
     .monster--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .monster--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -399,7 +406,8 @@
 
   </g>
   <g id="cell-6" data-asset="objective--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.50" width="63" height="88" class="objective--scifi bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.50" width="63" height="88" class="objective--scifi bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Objective Card</title>
   <style>
     .objective--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .objective--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -450,7 +458,8 @@
 
   </g>
   <g id="cell-7" data-asset="reference--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.50" width="63" height="88" class="reference--scifi bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.50" width="63" height="88" class="reference--scifi bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Reference Card</title>
   <style>
     .reference--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .reference--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -506,7 +515,8 @@
 
   </g>
   <g id="cell-8" data-asset="resource--scifi">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.50" width="63" height="88" class="resource--scifi bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.50" width="63" height="88" class="resource--scifi bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Resource Card</title>
   <style>
     .resource--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .resource--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }

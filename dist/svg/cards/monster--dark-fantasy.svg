@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="monster--dark-fantasy bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="monster--dark-fantasy bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Monster Card</title>
   <style>
     .monster--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .monster--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }

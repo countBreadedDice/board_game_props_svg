@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="star--noir bgg-token bgg-token--star" data-category="tokens" data-debug="off" data-size="20mm" data-title="Victory Star" data-type="star-marker" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="star--noir bgg-token bgg-token--star" data-category="tokens" data-debug="off" data-size="20mm" data-title="Victory Star" data-type="star-marker" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+  <title>Victory Star</title>
   <style>
     .star--noir .star { fill: var(--gold); stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; }
     .star--noir .glow { fill: var(--gold); opacity: .25; }

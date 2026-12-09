@@ -3,9 +3,10 @@
      scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
      light-dot flat shading via structural-black overlays). Theme-flips automatically:
      faces read the paper variable, values the ink variable. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d100-solid--scifi bgg-die bgg-die--d10-solid" data-category="dice" data-type="d10-solid"
      data-title="D10 (3D render)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <title>D100 (3D render, percentile)</title>
   <style>
     .d100-solid--scifi .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
     .d100-solid--scifi .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */

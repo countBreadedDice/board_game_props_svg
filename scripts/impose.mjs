@@ -14,6 +14,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { namespaceIds } from './lib/svg.mjs'
+import { withA11y } from './lib/a11y.mjs'
 import { loadThemes } from './lib/theme.mjs'
 import { buildGallery } from './lib/gallery.mjs'
 
@@ -122,7 +123,8 @@ ${marks.join('\n')}
   <text class="lbl" x="${marginX.toFixed(1)}" y="291.5">board-game-props · ${esc(theme.name)} · ${n}-up ${sheetDef.w}x${sheetDef.h} mm · print at 100% · cut along dashed trim</text>
 </svg>
 `
-    writeFileSync(join(DIST, rel), sheet)
+    const sheetWithTitle = withA11y(sheet, `A4 ${n}-up ${sheetDef.family} card sheet · ${theme.name}`)
+    writeFileSync(join(DIST, rel), sheetWithTitle)
     printAssets.push({
       id,
       category: 'print',
@@ -132,7 +134,7 @@ ${marks.join('\n')}
       size: 'A4',
       dims: `${PAGE.w} x ${PAGE.h} mm`,
       file: rel,
-      bytes: sheet.length,
+      bytes: sheetWithTitle.length,
       optimized: false,
       cells,
     })

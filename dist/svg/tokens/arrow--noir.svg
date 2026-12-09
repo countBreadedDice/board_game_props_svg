@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--noir bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--noir bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+  <title>Turn Marker Arrow</title>
   <style>
     .arrow--noir .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
     .arrow--noir .sheen { fill: var(--on-primary); opacity: .25; }

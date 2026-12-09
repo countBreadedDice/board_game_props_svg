@@ -2,9 +2,10 @@
 <!-- bgg · GENERATED · D10 net — unfolded by scripts/lib/polyhedra.mjs
      (spanning-tree hinge unfolding, overlap-checked). Edge 16 mm at 100% scale.
      Fold along dashed lines, overlap-free by construction. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 66.3" width="120.8mm" height="66.3mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 66.3" width="120.8mm" height="66.3mm"
      class="d100-net--scifi bgg-die bgg-die--d10-net" data-category="dice" data-type="d10-net"
      data-title="D10 Net (print)" data-debug="off" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif">
+  <title>D100 Net (percentile)</title>
   <style>
     .d100-net--scifi .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
     .d100-net--scifi .fold { stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: 1.3 1; }

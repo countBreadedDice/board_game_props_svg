@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin-spin--noir bgg-anim bgg-anim--coin-spin" data-category="animated" data-size="20mm" data-title="Gold Coin (spin)" data-type="coin-spin" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin-spin--noir bgg-anim bgg-anim--coin-spin" data-category="animated" data-size="20mm" data-title="Gold Coin (spin)" data-type="coin-spin" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+  <title>Gold Coin (spin)</title>
   <style>
     .coin-spin--noir.bgg-anim--coin-spin .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
     .coin-spin--noir.bgg-anim--coin-spin .inner { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 1.1 .8; opacity: .55; }

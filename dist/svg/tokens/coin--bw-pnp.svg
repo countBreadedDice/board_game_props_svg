@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin--bw-pnp bgg-token bgg-token--coin" data-category="tokens" data-debug="off" data-size="20mm" data-title="Gold Coin" data-type="coin" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin--bw-pnp bgg-token bgg-token--coin" data-category="tokens" data-debug="off" data-size="20mm" data-title="Gold Coin" data-type="coin" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 50 50">
+  <title>Gold Coin</title>
   <style>
     .coin--bw-pnp .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
     .coin--bw-pnp .inner { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 1.1 .8; opacity: .55; }

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-tumble--noir bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-tumble--noir bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+  <title>d6 (tumble spinner)</title>
   <style>
     .d6-tumble--noir.bgg-anim--d6-tumble .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
     /* structural-black overlays: shading must darken in every theme (ink would lighten dark themes) */

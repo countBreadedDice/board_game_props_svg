@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="gem-pulse--dark-fantasy bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 14 14">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="gem-pulse--dark-fantasy bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 14 14">
+  <title>Cost Gem (pulse)</title>
   <style>
     .gem-pulse--dark-fantasy.bgg-anim--gem-pulse .gem { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
     .gem-pulse--dark-fantasy.bgg-anim--gem-pulse .val { font-family: var(--font-display); font-weight: 700; font-size: 5.2px; fill: var(--on-primary); text-anchor: middle; }

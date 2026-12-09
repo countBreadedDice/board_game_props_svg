@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip-bob--kids bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 20 20">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip-bob--kids bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 20 20">
+  <title>Currency Chip (bobbing)</title>
   <style>
     .chip-bob--kids.bgg-anim--chip-bob .rim { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
     .chip-bob--kids.bgg-anim--chip-bob .face { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }

@@ -8,6 +8,9 @@ npm install        # optional: pulls in svgo for output optimization
 npm run build      # generate dist/svg + gallery
 npm run impose     # generate dist/print A4 sheets + refresh gallery
 npm run sheets     # both in one go
+npm test           # logic-layer unit tests
+npm run check:svg  # validate every emitted SVG (after a build)
+npm run check:a11y # every emitted SVG has role="img" + <title>
 ```
 
 Open `dist/gallery/index.html` — the **documentation-style showcase site**: hero with live-animated
@@ -302,6 +305,9 @@ personal preference; nets include fold-dashes for every hinge).
   namespaced (`id="gem--resource-minimal"`) purely to allow collision-free inlining; the semantic
   part stays readable.
 - Colors: always via `var(...)`; no hard-coded fills outside structural helpers (`#e91e63` guides).
+- Every emitted SVG carries `role="img"` plus a leading `<title>` for its accessible name. The build
+  stamps it from the catalog (`scripts/lib/a11y.mjs`), so `data-title` stays the single source of
+  truth; `npm run check:a11y` enforces it over `dist/`.
 
 ## Roadmap ideas
 
@@ -309,4 +315,4 @@ personal preference; nets include fold-dashes for every hinge).
 - d10/d10% (trapezohedron) nets; more pawn silhouettes (knight, token standees)
 - Board generators: square grid, race track, modular tile edges with connector system
 - A tiny `makeCard({theme, type, data})` JS API + React components generated via SVGR
-- CI that rebuilds gallery on every theme/template change (GitHub Pages = free hosting)
+- Package exports (`main`/`exports`/`files`) and a tagged release for the kit

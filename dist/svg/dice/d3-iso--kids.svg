@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--kids bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--kids bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 50 50">
+  <title>d3 (Rounded Prism)</title>
   <style>
     .d3-iso--kids .cap { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
     .d3-iso--kids .band-a { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }

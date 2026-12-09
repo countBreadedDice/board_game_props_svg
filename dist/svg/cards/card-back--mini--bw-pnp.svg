@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="card-back--mini--bw-pnp bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="mini" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 44 67">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="card-back--mini--bw-pnp bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="mini" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 44 67">
+  <title>Card Back · mini</title>
   <g class="bgp-scale" transform="scale(.69841 .76136)">
     <style>
       .card-back--mini--bw-pnp .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }

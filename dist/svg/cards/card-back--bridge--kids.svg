@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="card-back--bridge--kids bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 57 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="card-back--bridge--kids bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 57 80">
+  <title>Card Back · bridge</title>
   <g class="bgp-scale" transform="scale(.90476 .90909)">
     <style>
       .card-back--bridge--kids .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--noir bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--noir bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 50 50">
+  <title>d3 (Rounded Prism)</title>
   <style>
     .d3-iso--noir .cap { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
     .d3-iso--noir .band-a { fill: var(--mat-face, var(--secondary)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }

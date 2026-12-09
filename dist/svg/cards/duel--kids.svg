@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Duel Stat Card (Landscape)</title>
   <style>
     .duel--kids text { font-family: var(--font-body); fill: var(--ink); }
     .duel--kids .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }

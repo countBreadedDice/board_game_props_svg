@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- bgg · GENERATED · square grid 8x8, 7mm cells, 1 unit = 1 mm -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 62" width="62mm" height="62mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 62" width="62mm" height="62mm"
      class="square-grid-8x8--dark-fantasy bgg-board" data-category="boards" data-type="square-grid"
      data-title="Square Grid 8x8" data-debug="off" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif">
+  <title>Square Grid 8x8</title>
   <style>
     .square-grid-8x8--dark-fantasy .light { fill: var(--paper); }
     .square-grid-8x8--dark-fantasy .dark { fill: var(--secondary); }

@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- bgg · GENERATED · A4 8-up landscape sheet · theme: Kids Bright · 1 unit = 1 mm.
      Print at 100% (no "fit to page"), then cut along dashed trim outlines. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
      class="bgg-sheet" data-category="print" data-type="a4-cards"
      data-title="A4 Card Sheet" data-debug="off">
+  <title>A4 8-up landscape card sheet · Kids Bright</title>
   <style>
     .page { fill:#ffffff; stroke:#cccccc; stroke-width:.4 }
     .trim { fill:none; stroke:#e0504a; stroke-width:.3; stroke-dasharray:2 1.2 }
@@ -13,7 +14,8 @@
   <rect class="page" x="0" y="0" width="210" height="297"/>
   <g id="cards">
   <g id="cell-0" data-asset="banner--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="15.00" y="16.50" width="88" height="63" class="banner--kids bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="15.00" y="16.50" width="88" height="63" class="banner--kids bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Mission Banner (Landscape)</title>
   <style>
     .banner--kids text { font-family: var(--font-body); fill: var(--ink); }
     .banner--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); letter-spacing: .15px; text-anchor: middle; }
@@ -76,7 +78,8 @@
 
   </g>
   <g id="cell-1" data-asset="duel--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="107.00" y="16.50" width="88" height="63" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="107.00" y="16.50" width="88" height="63" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Duel Stat Card (Landscape)</title>
   <style>
     .duel--kids text { font-family: var(--font-body); fill: var(--ink); }
     .duel--kids .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }
@@ -146,7 +149,8 @@
 
   </g>
   <g id="cell-2" data-asset="scene--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="15.00" y="83.50" width="88" height="63" class="scene--kids bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="15.00" y="83.50" width="88" height="63" class="scene--kids bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Scene Card (Landscape)</title>
   <style>
     .scene--kids text { font-family: var(--font-body); fill: var(--ink); }
     .scene--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; }
@@ -210,7 +214,8 @@
 
   </g>
   <g id="cell-3" data-asset="banner--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="107.00" y="83.50" width="88" height="63" class="banner--kids bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="107.00" y="83.50" width="88" height="63" class="banner--kids bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Mission Banner (Landscape)</title>
   <style>
     .banner--kids text { font-family: var(--font-body); fill: var(--ink); }
     .banner--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); letter-spacing: .15px; text-anchor: middle; }
@@ -273,7 +278,8 @@
 
   </g>
   <g id="cell-4" data-asset="duel--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="15.00" y="150.50" width="88" height="63" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="15.00" y="150.50" width="88" height="63" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Duel Stat Card (Landscape)</title>
   <style>
     .duel--kids text { font-family: var(--font-body); fill: var(--ink); }
     .duel--kids .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }
@@ -343,7 +349,8 @@
 
   </g>
   <g id="cell-5" data-asset="scene--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="107.00" y="150.50" width="88" height="63" class="scene--kids bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="107.00" y="150.50" width="88" height="63" class="scene--kids bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Scene Card (Landscape)</title>
   <style>
     .scene--kids text { font-family: var(--font-body); fill: var(--ink); }
     .scene--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; }
@@ -407,7 +414,8 @@
 
   </g>
   <g id="cell-6" data-asset="banner--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="15.00" y="217.50" width="88" height="63" class="banner--kids bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="15.00" y="217.50" width="88" height="63" class="banner--kids bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Mission Banner (Landscape)</title>
   <style>
     .banner--kids text { font-family: var(--font-body); fill: var(--ink); }
     .banner--kids .title { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); letter-spacing: .15px; text-anchor: middle; }
@@ -470,7 +478,8 @@
 
   </g>
   <g id="cell-7" data-asset="duel--kids">
-<svg xmlns="http://www.w3.org/2000/svg" x="107.00" y="217.50" width="88" height="63" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="107.00" y="217.50" width="88" height="63" class="duel--kids bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif" viewBox="0 0 88 63">
+  <title>Duel Stat Card (Landscape)</title>
   <style>
     .duel--kids text { font-family: var(--font-body); fill: var(--ink); }
     .duel--kids .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }

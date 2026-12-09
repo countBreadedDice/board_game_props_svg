@@ -3,9 +3,10 @@
      scripts/lib/project3d.mjs (rotated Platonic verts, backface culling, painter sort,
      light-dot flat shading via structural-black overlays). Theme-flips automatically:
      faces read the paper variable, values the ink variable. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d20-solid--kids bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
      data-title="D20 (3D render)" data-debug="off" style="--paper:#fffdf2;--primary:#ff5d8f;--primary-2:#7b5ce6;--secondary:#ffe066;--ink:#2d2a32;--ink-soft:#8a8393;--on-primary:#ffffff;--gold:#ff9f1c;--font-display:'Trebuchet MS', 'Comic Sans MS', sans-serif;--font-body:Verdana, 'Segoe UI', sans-serif">
+  <title>D20 (3D render)</title>
   <style>
     .d20-solid--kids .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
     .d20-solid--kids .shade { fill: var(--mat-shade, #000000); } /* material shade or structural black: darkens in any theme */

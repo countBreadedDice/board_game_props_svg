@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="mini-card--bw-pnp bgg-card bgg-card--mini" data-category="cards" data-debug="off" data-size="mini" data-title="Mini Resource Card" data-type="mini-card" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 44 67">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="mini-card--bw-pnp bgg-card bgg-card--mini" data-category="cards" data-debug="off" data-size="mini" data-title="Mini Resource Card" data-type="mini-card" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 44 67">
+  <title>Mini Resource Card</title>
   <style>
     .mini-card--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }
     .mini-card--bw-pnp .title { font-family: var(--font-display); font-weight: 700; font-size: 3.2px; fill: var(--on-primary); text-anchor: middle; letter-spacing: .2px; }

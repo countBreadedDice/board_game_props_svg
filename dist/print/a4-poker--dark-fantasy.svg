@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- bgg · GENERATED · A4 9-up poker sheet · theme: Dark Fantasy · 1 unit = 1 mm.
      Print at 100% (no "fit to page"), then cut along dashed trim outlines. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"
      class="bgg-sheet" data-category="print" data-type="a4-cards"
      data-title="A4 Card Sheet" data-debug="off">
+  <title>A4 9-up poker card sheet · Dark Fantasy</title>
   <style>
     .page { fill:#ffffff; stroke:#cccccc; stroke-width:.4 }
     .trim { fill:none; stroke:#e0504a; stroke-width:.3; stroke-dasharray:2 1.2 }
@@ -13,7 +14,8 @@
   <rect class="page" x="0" y="0" width="210" height="297"/>
   <g id="cards">
   <g id="cell-0" data-asset="action--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.50" width="63" height="88" class="action--dark-fantasy bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="6.50" y="12.50" width="63" height="88" class="action--dark-fantasy bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Action Card</title>
   <style>
     .action--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .action--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -71,7 +73,8 @@
 
   </g>
   <g id="cell-1" data-asset="building--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.50" width="63" height="88" class="building--dark-fantasy bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="73.50" y="12.50" width="63" height="88" class="building--dark-fantasy bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Building Card</title>
   <style>
     .building--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .building--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -135,7 +138,8 @@
 
   </g>
   <g id="cell-2" data-asset="character--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.50" width="63" height="88" class="character--dark-fantasy bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="140.50" y="12.50" width="63" height="88" class="character--dark-fantasy bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Character Card</title>
   <style>
     .character--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .character--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
@@ -204,7 +208,8 @@
 
   </g>
   <g id="cell-3" data-asset="equipment--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.50" width="63" height="88" class="equipment--dark-fantasy bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="6.50" y="104.50" width="63" height="88" class="equipment--dark-fantasy bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Equipment Card</title>
   <style>
     .equipment--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .equipment--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -281,7 +286,8 @@
 
   </g>
   <g id="cell-4" data-asset="event--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.50" width="63" height="88" class="event--dark-fantasy bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="73.50" y="104.50" width="63" height="88" class="event--dark-fantasy bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Event Card</title>
   <style>
     .event--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .event--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -330,7 +336,8 @@
 
   </g>
   <g id="cell-5" data-asset="monster--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.50" width="63" height="88" class="monster--dark-fantasy bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="140.50" y="104.50" width="63" height="88" class="monster--dark-fantasy bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Monster Card</title>
   <style>
     .monster--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .monster--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -399,7 +406,8 @@
 
   </g>
   <g id="cell-6" data-asset="objective--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.50" width="63" height="88" class="objective--dark-fantasy bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="6.50" y="196.50" width="63" height="88" class="objective--dark-fantasy bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Objective Card</title>
   <style>
     .objective--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .objective--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -450,7 +458,8 @@
 
   </g>
   <g id="cell-7" data-asset="reference--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.50" width="63" height="88" class="reference--dark-fantasy bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="73.50" y="196.50" width="63" height="88" class="reference--dark-fantasy bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Reference Card</title>
   <style>
     .reference--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .reference--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
@@ -506,7 +515,8 @@
 
   </g>
   <g id="cell-8" data-asset="resource--dark-fantasy">
-<svg xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.50" width="63" height="88" class="resource--dark-fantasy bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" x="140.50" y="196.50" width="63" height="88" class="resource--dark-fantasy bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 63 88">
+  <title>Resource Card</title>
   <style>
     .resource--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }
     .resource--dark-fantasy .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }

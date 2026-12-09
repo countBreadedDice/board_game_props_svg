@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="event--bridge--dark-fantasy bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 57 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="event--bridge--dark-fantasy bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#241b12;--primary:#6b4a1f;--primary-2:#8a5f26;--secondary:#3a2c18;--ink:#e8dcc0;--ink-soft:#a89873;--on-primary:#f3e3b8;--gold:#c9a227;--font-display:Georgia, 'Palatino Linotype', serif;--font-body:Georgia, serif" viewBox="0 0 57 80">
+  <title>Event Card · bridge</title>
   <g class="bgp-scale" transform="scale(.90476 .90909)">
     <style>
       .event--bridge--dark-fantasy text { font-family: var(--font-body); fill: var(--ink); }

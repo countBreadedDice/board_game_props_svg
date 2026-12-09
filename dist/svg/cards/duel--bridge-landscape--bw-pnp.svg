@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="57mm" class="duel--bridge-landscape--bw-pnp bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="bridge-landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 80 57">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="80mm" height="57mm" class="duel--bridge-landscape--bw-pnp bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="bridge-landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 80 57">
+  <title>Duel Stat Card (Landscape) · bridge-landscape</title>
   <g class="bgp-scale" transform="scale(.90909 .90476)">
     <style>
       .duel--bridge-landscape--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }

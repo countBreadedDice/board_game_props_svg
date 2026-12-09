@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:02:59.875Z",
+  "generated": "2026-12-09T11:24:08.859Z",
   "count": 612,
   "assets": [
     {
@@ -14,7 +14,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/action--bw-pnp.svg",
-      "bytes": 3909,
+      "bytes": 3949,
       "optimized": true
     },
     {
@@ -29,7 +29,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/action--bridge--bw-pnp.svg",
-      "bytes": 4270,
+      "bytes": 4319,
       "optimized": true
     },
     {
@@ -44,7 +44,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/action--jumbo--bw-pnp.svg",
-      "bytes": 4246,
+      "bytes": 4294,
       "optimized": true
     },
     {
@@ -59,7 +59,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/action--dark-fantasy.svg",
-      "bytes": 4080,
+      "bytes": 4120,
       "optimized": true
     },
     {
@@ -74,7 +74,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/action--bridge--dark-fantasy.svg",
-      "bytes": 4441,
+      "bytes": 4490,
       "optimized": true
     },
     {
@@ -89,7 +89,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/action--jumbo--dark-fantasy.svg",
-      "bytes": 4417,
+      "bytes": 4465,
       "optimized": true
     },
     {
@@ -104,7 +104,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/action--kids.svg",
-      "bytes": 3889,
+      "bytes": 3929,
       "optimized": true
     },
     {
@@ -119,7 +119,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/action--bridge--kids.svg",
-      "bytes": 4250,
+      "bytes": 4299,
       "optimized": true
     },
     {
@@ -134,7 +134,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/action--jumbo--kids.svg",
-      "bytes": 4226,
+      "bytes": 4274,
       "optimized": true
     },
     {
@@ -149,7 +149,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/action--minimal.svg",
-      "bytes": 3963,
+      "bytes": 4003,
       "optimized": true
     },
     {
@@ -164,7 +164,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/action--bridge--minimal.svg",
-      "bytes": 4324,
+      "bytes": 4373,
       "optimized": true
     },
     {
@@ -179,7 +179,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/action--jumbo--minimal.svg",
-      "bytes": 4300,
+      "bytes": 4348,
       "optimized": true
     },
     {
@@ -194,7 +194,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/action--noir.svg",
-      "bytes": 3872,
+      "bytes": 3912,
       "optimized": true
     },
     {
@@ -209,7 +209,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/action--bridge--noir.svg",
-      "bytes": 4233,
+      "bytes": 4282,
       "optimized": true
     },
     {
@@ -224,7 +224,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/action--jumbo--noir.svg",
-      "bytes": 4209,
+      "bytes": 4257,
       "optimized": true
     },
     {
@@ -239,7 +239,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/action--scifi.svg",
-      "bytes": 3899,
+      "bytes": 3939,
       "optimized": true
     },
     {
@@ -254,7 +254,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/action--bridge--scifi.svg",
-      "bytes": 4260,
+      "bytes": 4309,
       "optimized": true
     },
     {
@@ -269,7 +269,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/action--jumbo--scifi.svg",
-      "bytes": 4236,
+      "bytes": 4284,
       "optimized": true
     },
     {
@@ -284,7 +284,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/banner--bw-pnp.svg",
-      "bytes": 4103,
+      "bytes": 4158,
       "optimized": true
     },
     {
@@ -299,7 +299,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/banner--bridge-landscape--bw-pnp.svg",
-      "bytes": 4664,
+      "bytes": 4738,
       "optimized": true
     },
     {
@@ -314,7 +314,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/banner--dark-fantasy.svg",
-      "bytes": 4244,
+      "bytes": 4299,
       "optimized": true
     },
     {
@@ -329,7 +329,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/banner--bridge-landscape--dark-fantasy.svg",
-      "bytes": 4805,
+      "bytes": 4879,
       "optimized": true
     },
     {
@@ -344,7 +344,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/banner--kids.svg",
-      "bytes": 4093,
+      "bytes": 4148,
       "optimized": true
     },
     {
@@ -359,7 +359,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/banner--bridge-landscape--kids.svg",
-      "bytes": 4654,
+      "bytes": 4728,
       "optimized": true
     },
     {
@@ -374,7 +374,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/banner--minimal.svg",
-      "bytes": 4152,
+      "bytes": 4207,
       "optimized": true
     },
     {
@@ -389,7 +389,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/banner--bridge-landscape--minimal.svg",
-      "bytes": 4713,
+      "bytes": 4787,
       "optimized": true
     },
     {
@@ -404,7 +404,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/banner--noir.svg",
-      "bytes": 4076,
+      "bytes": 4131,
       "optimized": true
     },
     {
@@ -419,7 +419,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/banner--bridge-landscape--noir.svg",
-      "bytes": 4637,
+      "bytes": 4711,
       "optimized": true
     },
     {
@@ -434,7 +434,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/banner--scifi.svg",
-      "bytes": 4098,
+      "bytes": 4153,
       "optimized": true
     },
     {
@@ -449,7 +449,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/banner--bridge-landscape--scifi.svg",
-      "bytes": 4659,
+      "bytes": 4733,
       "optimized": true
     },
     {
@@ -464,7 +464,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/building--bw-pnp.svg",
-      "bytes": 4332,
+      "bytes": 4374,
       "optimized": true
     },
     {
@@ -479,7 +479,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/building--bridge--bw-pnp.svg",
-      "bytes": 4711,
+      "bytes": 4762,
       "optimized": true
     },
     {
@@ -494,7 +494,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/building--jumbo--bw-pnp.svg",
-      "bytes": 4686,
+      "bytes": 4736,
       "optimized": true
     },
     {
@@ -509,7 +509,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/building--dark-fantasy.svg",
-      "bytes": 4509,
+      "bytes": 4551,
       "optimized": true
     },
     {
@@ -524,7 +524,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/building--bridge--dark-fantasy.svg",
-      "bytes": 4888,
+      "bytes": 4939,
       "optimized": true
     },
     {
@@ -539,7 +539,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/building--jumbo--dark-fantasy.svg",
-      "bytes": 4863,
+      "bytes": 4913,
       "optimized": true
     },
     {
@@ -554,7 +554,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/building--kids.svg",
-      "bytes": 4310,
+      "bytes": 4352,
       "optimized": true
     },
     {
@@ -569,7 +569,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/building--bridge--kids.svg",
-      "bytes": 4689,
+      "bytes": 4740,
       "optimized": true
     },
     {
@@ -584,7 +584,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/building--jumbo--kids.svg",
-      "bytes": 4664,
+      "bytes": 4714,
       "optimized": true
     },
     {
@@ -599,7 +599,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/building--minimal.svg",
-      "bytes": 4387,
+      "bytes": 4429,
       "optimized": true
     },
     {
@@ -614,7 +614,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/building--bridge--minimal.svg",
-      "bytes": 4766,
+      "bytes": 4817,
       "optimized": true
     },
     {
@@ -629,7 +629,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/building--jumbo--minimal.svg",
-      "bytes": 4741,
+      "bytes": 4791,
       "optimized": true
     },
     {
@@ -644,7 +644,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/building--noir.svg",
-      "bytes": 4293,
+      "bytes": 4335,
       "optimized": true
     },
     {
@@ -659,7 +659,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/building--bridge--noir.svg",
-      "bytes": 4672,
+      "bytes": 4723,
       "optimized": true
     },
     {
@@ -674,7 +674,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/building--jumbo--noir.svg",
-      "bytes": 4647,
+      "bytes": 4697,
       "optimized": true
     },
     {
@@ -689,7 +689,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/building--scifi.svg",
-      "bytes": 4321,
+      "bytes": 4363,
       "optimized": true
     },
     {
@@ -704,7 +704,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/building--bridge--scifi.svg",
-      "bytes": 4700,
+      "bytes": 4751,
       "optimized": true
     },
     {
@@ -719,7 +719,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/building--jumbo--scifi.svg",
-      "bytes": 4675,
+      "bytes": 4725,
       "optimized": true
     },
     {
@@ -734,7 +734,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/card-back-landscape--bw-pnp.svg",
-      "bytes": 2770,
+      "bytes": 2820,
       "optimized": true
     },
     {
@@ -749,7 +749,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/card-back-landscape--bridge-landscape--bw-pnp.svg",
-      "bytes": 3149,
+      "bytes": 3218,
       "optimized": true
     },
     {
@@ -764,7 +764,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/card-back-landscape--dark-fantasy.svg",
-      "bytes": 2863,
+      "bytes": 2913,
       "optimized": true
     },
     {
@@ -779,7 +779,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/card-back-landscape--bridge-landscape--dark-fantasy.svg",
-      "bytes": 3242,
+      "bytes": 3311,
       "optimized": true
     },
     {
@@ -794,7 +794,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/card-back-landscape--kids.svg",
-      "bytes": 2776,
+      "bytes": 2826,
       "optimized": true
     },
     {
@@ -809,7 +809,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/card-back-landscape--bridge-landscape--kids.svg",
-      "bytes": 3155,
+      "bytes": 3224,
       "optimized": true
     },
     {
@@ -824,7 +824,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/card-back-landscape--minimal.svg",
-      "bytes": 2811,
+      "bytes": 2861,
       "optimized": true
     },
     {
@@ -839,7 +839,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/card-back-landscape--bridge-landscape--minimal.svg",
-      "bytes": 3190,
+      "bytes": 3259,
       "optimized": true
     },
     {
@@ -854,7 +854,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/card-back-landscape--noir.svg",
-      "bytes": 2759,
+      "bytes": 2809,
       "optimized": true
     },
     {
@@ -869,7 +869,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/card-back-landscape--bridge-landscape--noir.svg",
-      "bytes": 3138,
+      "bytes": 3207,
       "optimized": true
     },
     {
@@ -884,7 +884,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/card-back-landscape--scifi.svg",
-      "bytes": 2773,
+      "bytes": 2823,
       "optimized": true
     },
     {
@@ -899,7 +899,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/card-back-landscape--bridge-landscape--scifi.svg",
-      "bytes": 3152,
+      "bytes": 3221,
       "optimized": true
     },
     {
@@ -914,7 +914,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/card-back--bw-pnp.svg",
-      "bytes": 2786,
+      "bytes": 2824,
       "optimized": true
     },
     {
@@ -929,7 +929,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/card-back--bridge--bw-pnp.svg",
-      "bytes": 3035,
+      "bytes": 3082,
       "optimized": true
     },
     {
@@ -944,7 +944,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/card-back--jumbo--bw-pnp.svg",
-      "bytes": 3022,
+      "bytes": 3068,
       "optimized": true
     },
     {
@@ -959,7 +959,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/card-back--mini--bw-pnp.svg",
-      "bytes": 3001,
+      "bytes": 3046,
       "optimized": true
     },
     {
@@ -974,7 +974,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/card-back--tarot--bw-pnp.svg",
-      "bytes": 3022,
+      "bytes": 3068,
       "optimized": true
     },
     {
@@ -989,7 +989,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/card-back--dark-fantasy.svg",
-      "bytes": 2891,
+      "bytes": 2929,
       "optimized": true
     },
     {
@@ -1004,7 +1004,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/card-back--bridge--dark-fantasy.svg",
-      "bytes": 3140,
+      "bytes": 3187,
       "optimized": true
     },
     {
@@ -1019,7 +1019,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/card-back--jumbo--dark-fantasy.svg",
-      "bytes": 3127,
+      "bytes": 3173,
       "optimized": true
     },
     {
@@ -1034,7 +1034,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/card-back--mini--dark-fantasy.svg",
-      "bytes": 3106,
+      "bytes": 3151,
       "optimized": true
     },
     {
@@ -1049,7 +1049,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/card-back--tarot--dark-fantasy.svg",
-      "bytes": 3127,
+      "bytes": 3173,
       "optimized": true
     },
     {
@@ -1064,7 +1064,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/card-back--kids.svg",
-      "bytes": 2788,
+      "bytes": 2826,
       "optimized": true
     },
     {
@@ -1079,7 +1079,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/card-back--bridge--kids.svg",
-      "bytes": 3037,
+      "bytes": 3084,
       "optimized": true
     },
     {
@@ -1094,7 +1094,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/card-back--jumbo--kids.svg",
-      "bytes": 3024,
+      "bytes": 3070,
       "optimized": true
     },
     {
@@ -1109,7 +1109,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/card-back--mini--kids.svg",
-      "bytes": 3003,
+      "bytes": 3048,
       "optimized": true
     },
     {
@@ -1124,7 +1124,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/card-back--tarot--kids.svg",
-      "bytes": 3024,
+      "bytes": 3070,
       "optimized": true
     },
     {
@@ -1139,7 +1139,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/card-back--minimal.svg",
-      "bytes": 2829,
+      "bytes": 2867,
       "optimized": true
     },
     {
@@ -1154,7 +1154,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/card-back--bridge--minimal.svg",
-      "bytes": 3078,
+      "bytes": 3125,
       "optimized": true
     },
     {
@@ -1169,7 +1169,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/card-back--jumbo--minimal.svg",
-      "bytes": 3065,
+      "bytes": 3111,
       "optimized": true
     },
     {
@@ -1184,7 +1184,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/card-back--mini--minimal.svg",
-      "bytes": 3044,
+      "bytes": 3089,
       "optimized": true
     },
     {
@@ -1199,7 +1199,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/card-back--tarot--minimal.svg",
-      "bytes": 3065,
+      "bytes": 3111,
       "optimized": true
     },
     {
@@ -1214,7 +1214,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/card-back--noir.svg",
-      "bytes": 2771,
+      "bytes": 2809,
       "optimized": true
     },
     {
@@ -1229,7 +1229,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/card-back--bridge--noir.svg",
-      "bytes": 3020,
+      "bytes": 3067,
       "optimized": true
     },
     {
@@ -1244,7 +1244,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/card-back--jumbo--noir.svg",
-      "bytes": 3007,
+      "bytes": 3053,
       "optimized": true
     },
     {
@@ -1259,7 +1259,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/card-back--mini--noir.svg",
-      "bytes": 2986,
+      "bytes": 3031,
       "optimized": true
     },
     {
@@ -1274,7 +1274,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/card-back--tarot--noir.svg",
-      "bytes": 3007,
+      "bytes": 3053,
       "optimized": true
     },
     {
@@ -1289,7 +1289,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/card-back--scifi.svg",
-      "bytes": 2787,
+      "bytes": 2825,
       "optimized": true
     },
     {
@@ -1304,7 +1304,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/card-back--bridge--scifi.svg",
-      "bytes": 3036,
+      "bytes": 3083,
       "optimized": true
     },
     {
@@ -1319,7 +1319,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/card-back--jumbo--scifi.svg",
-      "bytes": 3023,
+      "bytes": 3069,
       "optimized": true
     },
     {
@@ -1334,7 +1334,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/card-back--mini--scifi.svg",
-      "bytes": 3002,
+      "bytes": 3047,
       "optimized": true
     },
     {
@@ -1349,7 +1349,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/card-back--tarot--scifi.svg",
-      "bytes": 3023,
+      "bytes": 3069,
       "optimized": true
     },
     {
@@ -1364,7 +1364,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/character--bw-pnp.svg",
-      "bytes": 4722,
+      "bytes": 4765,
       "optimized": true
     },
     {
@@ -1379,7 +1379,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/character--bridge--bw-pnp.svg",
-      "bytes": 5115,
+      "bytes": 5167,
       "optimized": true
     },
     {
@@ -1394,7 +1394,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/character--jumbo--bw-pnp.svg",
-      "bytes": 5089,
+      "bytes": 5140,
       "optimized": true
     },
     {
@@ -1409,7 +1409,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/character--dark-fantasy.svg",
-      "bytes": 4905,
+      "bytes": 4948,
       "optimized": true
     },
     {
@@ -1424,7 +1424,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/character--bridge--dark-fantasy.svg",
-      "bytes": 5298,
+      "bytes": 5350,
       "optimized": true
     },
     {
@@ -1439,7 +1439,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/character--jumbo--dark-fantasy.svg",
-      "bytes": 5272,
+      "bytes": 5323,
       "optimized": true
     },
     {
@@ -1454,7 +1454,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/character--kids.svg",
-      "bytes": 4698,
+      "bytes": 4741,
       "optimized": true
     },
     {
@@ -1469,7 +1469,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/character--bridge--kids.svg",
-      "bytes": 5091,
+      "bytes": 5143,
       "optimized": true
     },
     {
@@ -1484,7 +1484,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/character--jumbo--kids.svg",
-      "bytes": 5065,
+      "bytes": 5116,
       "optimized": true
     },
     {
@@ -1499,7 +1499,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/character--minimal.svg",
-      "bytes": 4778,
+      "bytes": 4821,
       "optimized": true
     },
     {
@@ -1514,7 +1514,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/character--bridge--minimal.svg",
-      "bytes": 5171,
+      "bytes": 5223,
       "optimized": true
     },
     {
@@ -1529,7 +1529,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/character--jumbo--minimal.svg",
-      "bytes": 5145,
+      "bytes": 5196,
       "optimized": true
     },
     {
@@ -1544,7 +1544,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/character--noir.svg",
-      "bytes": 4681,
+      "bytes": 4724,
       "optimized": true
     },
     {
@@ -1559,7 +1559,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/character--bridge--noir.svg",
-      "bytes": 5074,
+      "bytes": 5126,
       "optimized": true
     },
     {
@@ -1574,7 +1574,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/character--jumbo--noir.svg",
-      "bytes": 5048,
+      "bytes": 5099,
       "optimized": true
     },
     {
@@ -1589,7 +1589,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/character--scifi.svg",
-      "bytes": 4710,
+      "bytes": 4753,
       "optimized": true
     },
     {
@@ -1604,7 +1604,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/character--bridge--scifi.svg",
-      "bytes": 5103,
+      "bytes": 5155,
       "optimized": true
     },
     {
@@ -1619,7 +1619,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/character--jumbo--scifi.svg",
-      "bytes": 5077,
+      "bytes": 5128,
       "optimized": true
     },
     {
@@ -1634,7 +1634,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/duel--bw-pnp.svg",
-      "bytes": 4274,
+      "bytes": 4329,
       "optimized": true
     },
     {
@@ -1649,7 +1649,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/duel--bridge-landscape--bw-pnp.svg",
-      "bytes": 4879,
+      "bytes": 4953,
       "optimized": true
     },
     {
@@ -1664,7 +1664,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/duel--dark-fantasy.svg",
-      "bytes": 4427,
+      "bytes": 4482,
       "optimized": true
     },
     {
@@ -1679,7 +1679,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/duel--bridge-landscape--dark-fantasy.svg",
-      "bytes": 5032,
+      "bytes": 5106,
       "optimized": true
     },
     {
@@ -1694,7 +1694,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/duel--kids.svg",
-      "bytes": 4260,
+      "bytes": 4315,
       "optimized": true
     },
     {
@@ -1709,7 +1709,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/duel--bridge-landscape--kids.svg",
-      "bytes": 4865,
+      "bytes": 4939,
       "optimized": true
     },
     {
@@ -1724,7 +1724,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/duel--minimal.svg",
-      "bytes": 4325,
+      "bytes": 4380,
       "optimized": true
     },
     {
@@ -1739,7 +1739,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/duel--bridge-landscape--minimal.svg",
-      "bytes": 4930,
+      "bytes": 5004,
       "optimized": true
     },
     {
@@ -1754,7 +1754,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/duel--noir.svg",
-      "bytes": 4243,
+      "bytes": 4298,
       "optimized": true
     },
     {
@@ -1769,7 +1769,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/duel--bridge-landscape--noir.svg",
-      "bytes": 4848,
+      "bytes": 4922,
       "optimized": true
     },
     {
@@ -1784,7 +1784,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/duel--scifi.svg",
-      "bytes": 4267,
+      "bytes": 4322,
       "optimized": true
     },
     {
@@ -1799,7 +1799,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/duel--bridge-landscape--scifi.svg",
-      "bytes": 4872,
+      "bytes": 4946,
       "optimized": true
     },
     {
@@ -1814,7 +1814,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/equipment--bw-pnp.svg",
-      "bytes": 5346,
+      "bytes": 5389,
       "optimized": true
     },
     {
@@ -1829,7 +1829,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/equipment--bridge--bw-pnp.svg",
-      "bytes": 5791,
+      "bytes": 5843,
       "optimized": true
     },
     {
@@ -1844,7 +1844,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/equipment--jumbo--bw-pnp.svg",
-      "bytes": 5760,
+      "bytes": 5811,
       "optimized": true
     },
     {
@@ -1859,7 +1859,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/equipment--dark-fantasy.svg",
-      "bytes": 5559,
+      "bytes": 5602,
       "optimized": true
     },
     {
@@ -1874,7 +1874,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/equipment--bridge--dark-fantasy.svg",
-      "bytes": 6004,
+      "bytes": 6056,
       "optimized": true
     },
     {
@@ -1889,7 +1889,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/equipment--jumbo--dark-fantasy.svg",
-      "bytes": 5973,
+      "bytes": 6024,
       "optimized": true
     },
     {
@@ -1904,7 +1904,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/equipment--kids.svg",
-      "bytes": 5312,
+      "bytes": 5355,
       "optimized": true
     },
     {
@@ -1919,7 +1919,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/equipment--bridge--kids.svg",
-      "bytes": 5757,
+      "bytes": 5809,
       "optimized": true
     },
     {
@@ -1934,7 +1934,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/equipment--jumbo--kids.svg",
-      "bytes": 5726,
+      "bytes": 5777,
       "optimized": true
     },
     {
@@ -1949,7 +1949,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/equipment--minimal.svg",
-      "bytes": 5407,
+      "bytes": 5450,
       "optimized": true
     },
     {
@@ -1964,7 +1964,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/equipment--bridge--minimal.svg",
-      "bytes": 5852,
+      "bytes": 5904,
       "optimized": true
     },
     {
@@ -1979,7 +1979,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/equipment--jumbo--minimal.svg",
-      "bytes": 5821,
+      "bytes": 5872,
       "optimized": true
     },
     {
@@ -1994,7 +1994,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/equipment--noir.svg",
-      "bytes": 5295,
+      "bytes": 5338,
       "optimized": true
     },
     {
@@ -2009,7 +2009,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/equipment--bridge--noir.svg",
-      "bytes": 5740,
+      "bytes": 5792,
       "optimized": true
     },
     {
@@ -2024,7 +2024,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/equipment--jumbo--noir.svg",
-      "bytes": 5709,
+      "bytes": 5760,
       "optimized": true
     },
     {
@@ -2039,7 +2039,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/equipment--scifi.svg",
-      "bytes": 5329,
+      "bytes": 5372,
       "optimized": true
     },
     {
@@ -2054,7 +2054,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/equipment--bridge--scifi.svg",
-      "bytes": 5774,
+      "bytes": 5826,
       "optimized": true
     },
     {
@@ -2069,7 +2069,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/equipment--jumbo--scifi.svg",
-      "bytes": 5743,
+      "bytes": 5794,
       "optimized": true
     },
     {
@@ -2084,7 +2084,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/event--bw-pnp.svg",
-      "bytes": 3286,
+      "bytes": 3325,
       "optimized": true
     },
     {
@@ -2099,7 +2099,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/event--bridge--bw-pnp.svg",
-      "bytes": 3593,
+      "bytes": 3641,
       "optimized": true
     },
     {
@@ -2114,7 +2114,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/event--jumbo--bw-pnp.svg",
-      "bytes": 3574,
+      "bytes": 3621,
       "optimized": true
     },
     {
@@ -2129,7 +2129,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/event--dark-fantasy.svg",
-      "bytes": 3427,
+      "bytes": 3466,
       "optimized": true
     },
     {
@@ -2144,7 +2144,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/event--bridge--dark-fantasy.svg",
-      "bytes": 3734,
+      "bytes": 3782,
       "optimized": true
     },
     {
@@ -2159,7 +2159,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/event--jumbo--dark-fantasy.svg",
-      "bytes": 3715,
+      "bytes": 3762,
       "optimized": true
     },
     {
@@ -2174,7 +2174,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/event--kids.svg",
-      "bytes": 3276,
+      "bytes": 3315,
       "optimized": true
     },
     {
@@ -2189,7 +2189,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/event--bridge--kids.svg",
-      "bytes": 3583,
+      "bytes": 3631,
       "optimized": true
     },
     {
@@ -2204,7 +2204,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/event--jumbo--kids.svg",
-      "bytes": 3564,
+      "bytes": 3611,
       "optimized": true
     },
     {
@@ -2219,7 +2219,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/event--minimal.svg",
-      "bytes": 3335,
+      "bytes": 3374,
       "optimized": true
     },
     {
@@ -2234,7 +2234,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/event--bridge--minimal.svg",
-      "bytes": 3642,
+      "bytes": 3690,
       "optimized": true
     },
     {
@@ -2249,7 +2249,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/event--jumbo--minimal.svg",
-      "bytes": 3623,
+      "bytes": 3670,
       "optimized": true
     },
     {
@@ -2264,7 +2264,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/event--noir.svg",
-      "bytes": 3259,
+      "bytes": 3298,
       "optimized": true
     },
     {
@@ -2279,7 +2279,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/event--bridge--noir.svg",
-      "bytes": 3566,
+      "bytes": 3614,
       "optimized": true
     },
     {
@@ -2294,7 +2294,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/event--jumbo--noir.svg",
-      "bytes": 3547,
+      "bytes": 3594,
       "optimized": true
     },
     {
@@ -2309,7 +2309,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/event--scifi.svg",
-      "bytes": 3281,
+      "bytes": 3320,
       "optimized": true
     },
     {
@@ -2324,7 +2324,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/event--bridge--scifi.svg",
-      "bytes": 3588,
+      "bytes": 3636,
       "optimized": true
     },
     {
@@ -2339,7 +2339,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/event--jumbo--scifi.svg",
-      "bytes": 3569,
+      "bytes": 3616,
       "optimized": true
     },
     {
@@ -2354,7 +2354,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/mini-card--bw-pnp.svg",
-      "bytes": 2577,
+      "bytes": 2624,
       "optimized": true
     },
     {
@@ -2369,7 +2369,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/mini-card--dark-fantasy.svg",
-      "bytes": 2676,
+      "bytes": 2723,
       "optimized": true
     },
     {
@@ -2384,7 +2384,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/mini-card--kids.svg",
-      "bytes": 2581,
+      "bytes": 2628,
       "optimized": true
     },
     {
@@ -2399,7 +2399,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/mini-card--minimal.svg",
-      "bytes": 2619,
+      "bytes": 2666,
       "optimized": true
     },
     {
@@ -2414,7 +2414,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/mini-card--noir.svg",
-      "bytes": 2564,
+      "bytes": 2611,
       "optimized": true
     },
     {
@@ -2429,7 +2429,7 @@
       "size": "mini",
       "dims": "44 x 67 mm",
       "file": "svg/cards/mini-card--scifi.svg",
-      "bytes": 2579,
+      "bytes": 2626,
       "optimized": true
     },
     {
@@ -2444,7 +2444,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/monster--bw-pnp.svg",
-      "bytes": 4540,
+      "bytes": 4581,
       "optimized": true
     },
     {
@@ -2459,7 +2459,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/monster--bridge--bw-pnp.svg",
-      "bytes": 4913,
+      "bytes": 4963,
       "optimized": true
     },
     {
@@ -2474,7 +2474,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/monster--jumbo--bw-pnp.svg",
-      "bytes": 4890,
+      "bytes": 4939,
       "optimized": true
     },
     {
@@ -2489,7 +2489,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/monster--dark-fantasy.svg",
-      "bytes": 4705,
+      "bytes": 4746,
       "optimized": true
     },
     {
@@ -2504,7 +2504,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/monster--bridge--dark-fantasy.svg",
-      "bytes": 5078,
+      "bytes": 5128,
       "optimized": true
     },
     {
@@ -2519,7 +2519,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/monster--jumbo--dark-fantasy.svg",
-      "bytes": 5055,
+      "bytes": 5104,
       "optimized": true
     },
     {
@@ -2534,7 +2534,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/monster--kids.svg",
-      "bytes": 4522,
+      "bytes": 4563,
       "optimized": true
     },
     {
@@ -2549,7 +2549,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/monster--bridge--kids.svg",
-      "bytes": 4895,
+      "bytes": 4945,
       "optimized": true
     },
     {
@@ -2564,7 +2564,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/monster--jumbo--kids.svg",
-      "bytes": 4872,
+      "bytes": 4921,
       "optimized": true
     },
     {
@@ -2579,7 +2579,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/monster--minimal.svg",
-      "bytes": 4593,
+      "bytes": 4634,
       "optimized": true
     },
     {
@@ -2594,7 +2594,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/monster--bridge--minimal.svg",
-      "bytes": 4966,
+      "bytes": 5016,
       "optimized": true
     },
     {
@@ -2609,7 +2609,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/monster--jumbo--minimal.svg",
-      "bytes": 4943,
+      "bytes": 4992,
       "optimized": true
     },
     {
@@ -2624,7 +2624,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/monster--noir.svg",
-      "bytes": 4505,
+      "bytes": 4546,
       "optimized": true
     },
     {
@@ -2639,7 +2639,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/monster--bridge--noir.svg",
-      "bytes": 4878,
+      "bytes": 4928,
       "optimized": true
     },
     {
@@ -2654,7 +2654,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/monster--jumbo--noir.svg",
-      "bytes": 4855,
+      "bytes": 4904,
       "optimized": true
     },
     {
@@ -2669,7 +2669,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/monster--scifi.svg",
-      "bytes": 4531,
+      "bytes": 4572,
       "optimized": true
     },
     {
@@ -2684,7 +2684,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/monster--bridge--scifi.svg",
-      "bytes": 4904,
+      "bytes": 4954,
       "optimized": true
     },
     {
@@ -2699,7 +2699,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/monster--jumbo--scifi.svg",
-      "bytes": 4881,
+      "bytes": 4930,
       "optimized": true
     },
     {
@@ -2714,7 +2714,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/mystic--bw-pnp.svg",
-      "bytes": 3072,
+      "bytes": 3120,
       "optimized": true
     },
     {
@@ -2729,7 +2729,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/mystic--dark-fantasy.svg",
-      "bytes": 3201,
+      "bytes": 3249,
       "optimized": true
     },
     {
@@ -2744,7 +2744,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/mystic--kids.svg",
-      "bytes": 3066,
+      "bytes": 3114,
       "optimized": true
     },
     {
@@ -2759,7 +2759,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/mystic--minimal.svg",
-      "bytes": 3119,
+      "bytes": 3167,
       "optimized": true
     },
     {
@@ -2774,7 +2774,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/mystic--noir.svg",
-      "bytes": 3049,
+      "bytes": 3097,
       "optimized": true
     },
     {
@@ -2789,7 +2789,7 @@
       "size": "tarot",
       "dims": "70 x 120 mm",
       "file": "svg/cards/mystic--scifi.svg",
-      "bytes": 3069,
+      "bytes": 3117,
       "optimized": true
     },
     {
@@ -2804,7 +2804,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/objective--bw-pnp.svg",
-      "bytes": 3637,
+      "bytes": 3680,
       "optimized": true
     },
     {
@@ -2819,7 +2819,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/objective--bridge--bw-pnp.svg",
-      "bytes": 3938,
+      "bytes": 3990,
       "optimized": true
     },
     {
@@ -2834,7 +2834,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/objective--jumbo--bw-pnp.svg",
-      "bytes": 3920,
+      "bytes": 3971,
       "optimized": true
     },
     {
@@ -2849,7 +2849,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/objective--dark-fantasy.svg",
-      "bytes": 3772,
+      "bytes": 3815,
       "optimized": true
     },
     {
@@ -2864,7 +2864,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/objective--bridge--dark-fantasy.svg",
-      "bytes": 4073,
+      "bytes": 4125,
       "optimized": true
     },
     {
@@ -2879,7 +2879,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/objective--jumbo--dark-fantasy.svg",
-      "bytes": 4055,
+      "bytes": 4106,
       "optimized": true
     },
     {
@@ -2894,7 +2894,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/objective--kids.svg",
-      "bytes": 3629,
+      "bytes": 3672,
       "optimized": true
     },
     {
@@ -2909,7 +2909,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/objective--bridge--kids.svg",
-      "bytes": 3930,
+      "bytes": 3982,
       "optimized": true
     },
     {
@@ -2924,7 +2924,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/objective--jumbo--kids.svg",
-      "bytes": 3912,
+      "bytes": 3963,
       "optimized": true
     },
     {
@@ -2939,7 +2939,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/objective--minimal.svg",
-      "bytes": 3685,
+      "bytes": 3728,
       "optimized": true
     },
     {
@@ -2954,7 +2954,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/objective--bridge--minimal.svg",
-      "bytes": 3986,
+      "bytes": 4038,
       "optimized": true
     },
     {
@@ -2969,7 +2969,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/objective--jumbo--minimal.svg",
-      "bytes": 3968,
+      "bytes": 4019,
       "optimized": true
     },
     {
@@ -2984,7 +2984,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/objective--noir.svg",
-      "bytes": 3612,
+      "bytes": 3655,
       "optimized": true
     },
     {
@@ -2999,7 +2999,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/objective--bridge--noir.svg",
-      "bytes": 3913,
+      "bytes": 3965,
       "optimized": true
     },
     {
@@ -3014,7 +3014,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/objective--jumbo--noir.svg",
-      "bytes": 3895,
+      "bytes": 3946,
       "optimized": true
     },
     {
@@ -3029,7 +3029,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/objective--scifi.svg",
-      "bytes": 3633,
+      "bytes": 3676,
       "optimized": true
     },
     {
@@ -3044,7 +3044,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/objective--bridge--scifi.svg",
-      "bytes": 3934,
+      "bytes": 3986,
       "optimized": true
     },
     {
@@ -3059,7 +3059,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/objective--jumbo--scifi.svg",
-      "bytes": 3916,
+      "bytes": 3967,
       "optimized": true
     },
     {
@@ -3074,7 +3074,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/reference--bw-pnp.svg",
-      "bytes": 3914,
+      "bytes": 3957,
       "optimized": true
     },
     {
@@ -3089,7 +3089,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/reference--bridge--bw-pnp.svg",
-      "bytes": 4211,
+      "bytes": 4263,
       "optimized": true
     },
     {
@@ -3104,7 +3104,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/reference--jumbo--bw-pnp.svg",
-      "bytes": 4195,
+      "bytes": 4246,
       "optimized": true
     },
     {
@@ -3119,7 +3119,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/reference--dark-fantasy.svg",
-      "bytes": 4037,
+      "bytes": 4080,
       "optimized": true
     },
     {
@@ -3134,7 +3134,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/reference--bridge--dark-fantasy.svg",
-      "bytes": 4334,
+      "bytes": 4386,
       "optimized": true
     },
     {
@@ -3149,7 +3149,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/reference--jumbo--dark-fantasy.svg",
-      "bytes": 4318,
+      "bytes": 4369,
       "optimized": true
     },
     {
@@ -3164,7 +3164,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/reference--kids.svg",
-      "bytes": 3910,
+      "bytes": 3953,
       "optimized": true
     },
     {
@@ -3179,7 +3179,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/reference--bridge--kids.svg",
-      "bytes": 4207,
+      "bytes": 4259,
       "optimized": true
     },
     {
@@ -3194,7 +3194,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/reference--jumbo--kids.svg",
-      "bytes": 4191,
+      "bytes": 4242,
       "optimized": true
     },
     {
@@ -3209,7 +3209,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/reference--minimal.svg",
-      "bytes": 3960,
+      "bytes": 4003,
       "optimized": true
     },
     {
@@ -3224,7 +3224,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/reference--bridge--minimal.svg",
-      "bytes": 4257,
+      "bytes": 4309,
       "optimized": true
     },
     {
@@ -3239,7 +3239,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/reference--jumbo--minimal.svg",
-      "bytes": 4241,
+      "bytes": 4292,
       "optimized": true
     },
     {
@@ -3254,7 +3254,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/reference--noir.svg",
-      "bytes": 3893,
+      "bytes": 3936,
       "optimized": true
     },
     {
@@ -3269,7 +3269,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/reference--bridge--noir.svg",
-      "bytes": 4190,
+      "bytes": 4242,
       "optimized": true
     },
     {
@@ -3284,7 +3284,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/reference--jumbo--noir.svg",
-      "bytes": 4174,
+      "bytes": 4225,
       "optimized": true
     },
     {
@@ -3299,7 +3299,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/reference--scifi.svg",
-      "bytes": 3912,
+      "bytes": 3955,
       "optimized": true
     },
     {
@@ -3314,7 +3314,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/reference--bridge--scifi.svg",
-      "bytes": 4209,
+      "bytes": 4261,
       "optimized": true
     },
     {
@@ -3329,7 +3329,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/reference--jumbo--scifi.svg",
-      "bytes": 4193,
+      "bytes": 4244,
       "optimized": true
     },
     {
@@ -3344,7 +3344,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/resource--bw-pnp.svg",
-      "bytes": 4059,
+      "bytes": 4101,
       "optimized": true
     },
     {
@@ -3359,7 +3359,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/resource--bridge--bw-pnp.svg",
-      "bytes": 4428,
+      "bytes": 4479,
       "optimized": true
     },
     {
@@ -3374,7 +3374,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/resource--jumbo--bw-pnp.svg",
-      "bytes": 4403,
+      "bytes": 4453,
       "optimized": true
     },
     {
@@ -3389,7 +3389,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/resource--dark-fantasy.svg",
-      "bytes": 4236,
+      "bytes": 4278,
       "optimized": true
     },
     {
@@ -3404,7 +3404,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/resource--bridge--dark-fantasy.svg",
-      "bytes": 4605,
+      "bytes": 4656,
       "optimized": true
     },
     {
@@ -3419,7 +3419,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/resource--jumbo--dark-fantasy.svg",
-      "bytes": 4580,
+      "bytes": 4630,
       "optimized": true
     },
     {
@@ -3434,7 +3434,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/resource--kids.svg",
-      "bytes": 4037,
+      "bytes": 4079,
       "optimized": true
     },
     {
@@ -3449,7 +3449,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/resource--bridge--kids.svg",
-      "bytes": 4406,
+      "bytes": 4457,
       "optimized": true
     },
     {
@@ -3464,7 +3464,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/resource--jumbo--kids.svg",
-      "bytes": 4381,
+      "bytes": 4431,
       "optimized": true
     },
     {
@@ -3479,7 +3479,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/resource--minimal.svg",
-      "bytes": 4114,
+      "bytes": 4156,
       "optimized": true
     },
     {
@@ -3494,7 +3494,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/resource--bridge--minimal.svg",
-      "bytes": 4483,
+      "bytes": 4534,
       "optimized": true
     },
     {
@@ -3509,7 +3509,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/resource--jumbo--minimal.svg",
-      "bytes": 4458,
+      "bytes": 4508,
       "optimized": true
     },
     {
@@ -3524,7 +3524,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/resource--noir.svg",
-      "bytes": 4020,
+      "bytes": 4062,
       "optimized": true
     },
     {
@@ -3539,7 +3539,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/resource--bridge--noir.svg",
-      "bytes": 4389,
+      "bytes": 4440,
       "optimized": true
     },
     {
@@ -3554,7 +3554,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/resource--jumbo--noir.svg",
-      "bytes": 4364,
+      "bytes": 4414,
       "optimized": true
     },
     {
@@ -3569,7 +3569,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/resource--scifi.svg",
-      "bytes": 4048,
+      "bytes": 4090,
       "optimized": true
     },
     {
@@ -3584,7 +3584,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/resource--bridge--scifi.svg",
-      "bytes": 4417,
+      "bytes": 4468,
       "optimized": true
     },
     {
@@ -3599,7 +3599,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/resource--jumbo--scifi.svg",
-      "bytes": 4392,
+      "bytes": 4442,
       "optimized": true
     },
     {
@@ -3614,7 +3614,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/rules--bw-pnp.svg",
-      "bytes": 4013,
+      "bytes": 4052,
       "optimized": true
     },
     {
@@ -3629,7 +3629,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/rules--bridge--bw-pnp.svg",
-      "bytes": 4314,
+      "bytes": 4362,
       "optimized": true
     },
     {
@@ -3644,7 +3644,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/rules--jumbo--bw-pnp.svg",
-      "bytes": 4299,
+      "bytes": 4346,
       "optimized": true
     },
     {
@@ -3659,7 +3659,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/rules--dark-fantasy.svg",
-      "bytes": 4130,
+      "bytes": 4169,
       "optimized": true
     },
     {
@@ -3674,7 +3674,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/rules--bridge--dark-fantasy.svg",
-      "bytes": 4431,
+      "bytes": 4479,
       "optimized": true
     },
     {
@@ -3689,7 +3689,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/rules--jumbo--dark-fantasy.svg",
-      "bytes": 4416,
+      "bytes": 4463,
       "optimized": true
     },
     {
@@ -3704,7 +3704,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/rules--kids.svg",
-      "bytes": 4011,
+      "bytes": 4050,
       "optimized": true
     },
     {
@@ -3719,7 +3719,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/rules--bridge--kids.svg",
-      "bytes": 4312,
+      "bytes": 4360,
       "optimized": true
     },
     {
@@ -3734,7 +3734,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/rules--jumbo--kids.svg",
-      "bytes": 4297,
+      "bytes": 4344,
       "optimized": true
     },
     {
@@ -3749,7 +3749,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/rules--minimal.svg",
-      "bytes": 4058,
+      "bytes": 4097,
       "optimized": true
     },
     {
@@ -3764,7 +3764,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/rules--bridge--minimal.svg",
-      "bytes": 4359,
+      "bytes": 4407,
       "optimized": true
     },
     {
@@ -3779,7 +3779,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/rules--jumbo--minimal.svg",
-      "bytes": 4344,
+      "bytes": 4391,
       "optimized": true
     },
     {
@@ -3794,7 +3794,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/rules--noir.svg",
-      "bytes": 3994,
+      "bytes": 4033,
       "optimized": true
     },
     {
@@ -3809,7 +3809,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/rules--bridge--noir.svg",
-      "bytes": 4295,
+      "bytes": 4343,
       "optimized": true
     },
     {
@@ -3824,7 +3824,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/rules--jumbo--noir.svg",
-      "bytes": 4280,
+      "bytes": 4327,
       "optimized": true
     },
     {
@@ -3839,7 +3839,7 @@
       "size": "poker",
       "dims": "63 x 88 mm",
       "file": "svg/cards/rules--scifi.svg",
-      "bytes": 4012,
+      "bytes": 4051,
       "optimized": true
     },
     {
@@ -3854,7 +3854,7 @@
       "size": "bridge",
       "dims": "57 x 80 mm",
       "file": "svg/cards/rules--bridge--scifi.svg",
-      "bytes": 4313,
+      "bytes": 4361,
       "optimized": true
     },
     {
@@ -3869,7 +3869,7 @@
       "size": "jumbo",
       "dims": "88 x 122 mm",
       "file": "svg/cards/rules--jumbo--scifi.svg",
-      "bytes": 4298,
+      "bytes": 4345,
       "optimized": true
     },
     {
@@ -3884,7 +3884,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/scene--bw-pnp.svg",
-      "bytes": 3951,
+      "bytes": 4002,
       "optimized": true
     },
     {
@@ -3899,7 +3899,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/scene--bridge-landscape--bw-pnp.svg",
-      "bytes": 4566,
+      "bytes": 4636,
       "optimized": true
     },
     {
@@ -3914,7 +3914,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/scene--dark-fantasy.svg",
-      "bytes": 4110,
+      "bytes": 4161,
       "optimized": true
     },
     {
@@ -3929,7 +3929,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/scene--bridge-landscape--dark-fantasy.svg",
-      "bytes": 4725,
+      "bytes": 4795,
       "optimized": true
     },
     {
@@ -3944,7 +3944,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/scene--kids.svg",
-      "bytes": 3935,
+      "bytes": 3986,
       "optimized": true
     },
     {
@@ -3959,7 +3959,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/scene--bridge-landscape--kids.svg",
-      "bytes": 4550,
+      "bytes": 4620,
       "optimized": true
     },
     {
@@ -3974,7 +3974,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/scene--minimal.svg",
-      "bytes": 4003,
+      "bytes": 4054,
       "optimized": true
     },
     {
@@ -3989,7 +3989,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/scene--bridge-landscape--minimal.svg",
-      "bytes": 4618,
+      "bytes": 4688,
       "optimized": true
     },
     {
@@ -4004,7 +4004,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/scene--noir.svg",
-      "bytes": 3918,
+      "bytes": 3969,
       "optimized": true
     },
     {
@@ -4019,7 +4019,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/scene--bridge-landscape--noir.svg",
-      "bytes": 4533,
+      "bytes": 4603,
       "optimized": true
     },
     {
@@ -4034,7 +4034,7 @@
       "size": "landscape",
       "dims": "88 x 63 mm",
       "file": "svg/cards/scene--scifi.svg",
-      "bytes": 3943,
+      "bytes": 3994,
       "optimized": true
     },
     {
@@ -4049,7 +4049,7 @@
       "size": "bridge-landscape",
       "dims": "80 x 57 mm",
       "file": "svg/cards/scene--bridge-landscape--scifi.svg",
-      "bytes": 4558,
+      "bytes": 4628,
       "optimized": true
     },
     {
@@ -4064,7 +4064,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d2-iso--bw-pnp.svg",
-      "bytes": 1416,
+      "bytes": 1457,
       "optimized": true
     },
     {
@@ -4079,7 +4079,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d2-iso--dark-fantasy.svg",
-      "bytes": 1467,
+      "bytes": 1508,
       "optimized": true
     },
     {
@@ -4094,7 +4094,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d2-iso--kids.svg",
-      "bytes": 1436,
+      "bytes": 1477,
       "optimized": true
     },
     {
@@ -4109,7 +4109,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d2-iso--minimal.svg",
-      "bytes": 1450,
+      "bytes": 1491,
       "optimized": true
     },
     {
@@ -4124,7 +4124,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d2-iso--noir.svg",
-      "bytes": 1419,
+      "bytes": 1460,
       "optimized": true
     },
     {
@@ -4139,7 +4139,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d2-iso--scifi.svg",
-      "bytes": 1426,
+      "bytes": 1467,
       "optimized": true
     },
     {
@@ -4154,7 +4154,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d3-iso--bw-pnp.svg",
-      "bytes": 1608,
+      "bytes": 1655,
       "optimized": true
     },
     {
@@ -4169,7 +4169,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d3-iso--dark-fantasy.svg",
-      "bytes": 1665,
+      "bytes": 1712,
       "optimized": true
     },
     {
@@ -4184,7 +4184,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d3-iso--kids.svg",
-      "bytes": 1626,
+      "bytes": 1673,
       "optimized": true
     },
     {
@@ -4199,7 +4199,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d3-iso--minimal.svg",
-      "bytes": 1643,
+      "bytes": 1690,
       "optimized": true
     },
     {
@@ -4214,7 +4214,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d3-iso--noir.svg",
-      "bytes": 1609,
+      "bytes": 1656,
       "optimized": true
     },
     {
@@ -4229,7 +4229,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d3-iso--scifi.svg",
-      "bytes": 1617,
+      "bytes": 1664,
       "optimized": true
     },
     {
@@ -4244,7 +4244,7 @@
       "size": "60x68mm",
       "dims": "60 x 68 mm",
       "file": "svg/dice/d3-net--bw-pnp.svg",
-      "bytes": 1761,
+      "bytes": 1804,
       "optimized": true
     },
     {
@@ -4259,7 +4259,7 @@
       "size": "60x68mm",
       "dims": "60 x 68 mm",
       "file": "svg/dice/d3-net--dark-fantasy.svg",
-      "bytes": 1824,
+      "bytes": 1867,
       "optimized": true
     },
     {
@@ -4274,7 +4274,7 @@
       "size": "60x68mm",
       "dims": "60 x 68 mm",
       "file": "svg/dice/d3-net--kids.svg",
-      "bytes": 1777,
+      "bytes": 1820,
       "optimized": true
     },
     {
@@ -4289,7 +4289,7 @@
       "size": "60x68mm",
       "dims": "60 x 68 mm",
       "file": "svg/dice/d3-net--minimal.svg",
-      "bytes": 1797,
+      "bytes": 1840,
       "optimized": true
     },
     {
@@ -4304,7 +4304,7 @@
       "size": "60x68mm",
       "dims": "60 x 68 mm",
       "file": "svg/dice/d3-net--noir.svg",
-      "bytes": 1760,
+      "bytes": 1803,
       "optimized": true
     },
     {
@@ -4319,7 +4319,7 @@
       "size": "60x68mm",
       "dims": "60 x 68 mm",
       "file": "svg/dice/d3-net--scifi.svg",
-      "bytes": 1769,
+      "bytes": 1812,
       "optimized": true
     },
     {
@@ -4334,7 +4334,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--bw-pnp.svg",
-      "bytes": 1754,
+      "bytes": 1797,
       "optimized": true
     },
     {
@@ -4349,7 +4349,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--dark-fantasy.svg",
-      "bytes": 1817,
+      "bytes": 1860,
       "optimized": true
     },
     {
@@ -4364,7 +4364,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--kids.svg",
-      "bytes": 1770,
+      "bytes": 1813,
       "optimized": true
     },
     {
@@ -4379,7 +4379,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--minimal.svg",
-      "bytes": 1790,
+      "bytes": 1833,
       "optimized": true
     },
     {
@@ -4394,7 +4394,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--noir.svg",
-      "bytes": 1753,
+      "bytes": 1796,
       "optimized": true
     },
     {
@@ -4409,7 +4409,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d4-iso--scifi.svg",
-      "bytes": 1762,
+      "bytes": 1805,
       "optimized": true
     },
     {
@@ -4424,7 +4424,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--bw-pnp.svg",
-      "bytes": 3158,
+      "bytes": 3201,
       "optimized": true
     },
     {
@@ -4439,7 +4439,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--dark-fantasy.svg",
-      "bytes": 3335,
+      "bytes": 3378,
       "optimized": true
     },
     {
@@ -4454,7 +4454,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--kids.svg",
-      "bytes": 3136,
+      "bytes": 3179,
       "optimized": true
     },
     {
@@ -4469,7 +4469,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--minimal.svg",
-      "bytes": 3213,
+      "bytes": 3256,
       "optimized": true
     },
     {
@@ -4484,7 +4484,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--noir.svg",
-      "bytes": 3119,
+      "bytes": 3162,
       "optimized": true
     },
     {
@@ -4499,7 +4499,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d6-iso--scifi.svg",
-      "bytes": 3147,
+      "bytes": 3190,
       "optimized": true
     },
     {
@@ -4514,7 +4514,7 @@
       "size": "60x80mm",
       "dims": "60 x 80 mm",
       "file": "svg/dice/d6-net--bw-pnp.svg",
-      "bytes": 3529,
+      "bytes": 3572,
       "optimized": true
     },
     {
@@ -4529,7 +4529,7 @@
       "size": "60x80mm",
       "dims": "60 x 80 mm",
       "file": "svg/dice/d6-net--dark-fantasy.svg",
-      "bytes": 3754,
+      "bytes": 3797,
       "optimized": true
     },
     {
@@ -4544,7 +4544,7 @@
       "size": "60x80mm",
       "dims": "60 x 80 mm",
       "file": "svg/dice/d6-net--kids.svg",
-      "bytes": 3491,
+      "bytes": 3534,
       "optimized": true
     },
     {
@@ -4559,7 +4559,7 @@
       "size": "60x80mm",
       "dims": "60 x 80 mm",
       "file": "svg/dice/d6-net--minimal.svg",
-      "bytes": 3592,
+      "bytes": 3635,
       "optimized": true
     },
     {
@@ -4574,7 +4574,7 @@
       "size": "60x80mm",
       "dims": "60 x 80 mm",
       "file": "svg/dice/d6-net--noir.svg",
-      "bytes": 3474,
+      "bytes": 3517,
       "optimized": true
     },
     {
@@ -4589,7 +4589,7 @@
       "size": "60x80mm",
       "dims": "60 x 80 mm",
       "file": "svg/dice/d6-net--scifi.svg",
-      "bytes": 3510,
+      "bytes": 3553,
       "optimized": true
     },
     {
@@ -4604,7 +4604,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--bw-pnp.svg",
-      "bytes": 1997,
+      "bytes": 2040,
       "optimized": true
     },
     {
@@ -4619,7 +4619,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--dark-fantasy.svg",
-      "bytes": 2066,
+      "bytes": 2109,
       "optimized": true
     },
     {
@@ -4634,7 +4634,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--kids.svg",
-      "bytes": 2011,
+      "bytes": 2054,
       "optimized": true
     },
     {
@@ -4649,7 +4649,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--minimal.svg",
-      "bytes": 2034,
+      "bytes": 2077,
       "optimized": true
     },
     {
@@ -4664,7 +4664,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--noir.svg",
-      "bytes": 1994,
+      "bytes": 2037,
       "optimized": true
     },
     {
@@ -4679,7 +4679,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/dice/d8-iso--scifi.svg",
-      "bytes": 2004,
+      "bytes": 2047,
       "optimized": true
     },
     {
@@ -4694,7 +4694,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-1--bw-pnp.svg",
-      "bytes": 855,
+      "bytes": 894,
       "optimized": true
     },
     {
@@ -4709,7 +4709,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-1--dark-fantasy.svg",
-      "bytes": 900,
+      "bytes": 939,
       "optimized": true
     },
     {
@@ -4724,7 +4724,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-1--kids.svg",
-      "bytes": 877,
+      "bytes": 916,
       "optimized": true
     },
     {
@@ -4739,7 +4739,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-1--minimal.svg",
-      "bytes": 888,
+      "bytes": 927,
       "optimized": true
     },
     {
@@ -4754,7 +4754,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-1--noir.svg",
-      "bytes": 860,
+      "bytes": 899,
       "optimized": true
     },
     {
@@ -4769,7 +4769,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-1--scifi.svg",
-      "bytes": 866,
+      "bytes": 905,
       "optimized": true
     },
     {
@@ -4784,7 +4784,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-2--bw-pnp.svg",
-      "bytes": 921,
+      "bytes": 960,
       "optimized": true
     },
     {
@@ -4799,7 +4799,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-2--dark-fantasy.svg",
-      "bytes": 972,
+      "bytes": 1011,
       "optimized": true
     },
     {
@@ -4814,7 +4814,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-2--kids.svg",
-      "bytes": 941,
+      "bytes": 980,
       "optimized": true
     },
     {
@@ -4829,7 +4829,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-2--minimal.svg",
-      "bytes": 955,
+      "bytes": 994,
       "optimized": true
     },
     {
@@ -4844,7 +4844,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-2--noir.svg",
-      "bytes": 924,
+      "bytes": 963,
       "optimized": true
     },
     {
@@ -4859,7 +4859,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-2--scifi.svg",
-      "bytes": 931,
+      "bytes": 970,
       "optimized": true
     },
     {
@@ -4874,7 +4874,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-3--bw-pnp.svg",
-      "bytes": 987,
+      "bytes": 1026,
       "optimized": true
     },
     {
@@ -4889,7 +4889,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-3--dark-fantasy.svg",
-      "bytes": 1044,
+      "bytes": 1083,
       "optimized": true
     },
     {
@@ -4904,7 +4904,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-3--kids.svg",
-      "bytes": 1005,
+      "bytes": 1044,
       "optimized": true
     },
     {
@@ -4919,7 +4919,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-3--minimal.svg",
-      "bytes": 1022,
+      "bytes": 1061,
       "optimized": true
     },
     {
@@ -4934,7 +4934,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-3--noir.svg",
-      "bytes": 988,
+      "bytes": 1027,
       "optimized": true
     },
     {
@@ -4949,7 +4949,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-3--scifi.svg",
-      "bytes": 996,
+      "bytes": 1035,
       "optimized": true
     },
     {
@@ -4964,7 +4964,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-4--bw-pnp.svg",
-      "bytes": 1053,
+      "bytes": 1092,
       "optimized": true
     },
     {
@@ -4979,7 +4979,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-4--dark-fantasy.svg",
-      "bytes": 1116,
+      "bytes": 1155,
       "optimized": true
     },
     {
@@ -4994,7 +4994,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-4--kids.svg",
-      "bytes": 1069,
+      "bytes": 1108,
       "optimized": true
     },
     {
@@ -5009,7 +5009,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-4--minimal.svg",
-      "bytes": 1089,
+      "bytes": 1128,
       "optimized": true
     },
     {
@@ -5024,7 +5024,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-4--noir.svg",
-      "bytes": 1052,
+      "bytes": 1091,
       "optimized": true
     },
     {
@@ -5039,7 +5039,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-4--scifi.svg",
-      "bytes": 1061,
+      "bytes": 1100,
       "optimized": true
     },
     {
@@ -5054,7 +5054,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-5--bw-pnp.svg",
-      "bytes": 1119,
+      "bytes": 1158,
       "optimized": true
     },
     {
@@ -5069,7 +5069,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-5--dark-fantasy.svg",
-      "bytes": 1188,
+      "bytes": 1227,
       "optimized": true
     },
     {
@@ -5084,7 +5084,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-5--kids.svg",
-      "bytes": 1133,
+      "bytes": 1172,
       "optimized": true
     },
     {
@@ -5099,7 +5099,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-5--minimal.svg",
-      "bytes": 1156,
+      "bytes": 1195,
       "optimized": true
     },
     {
@@ -5114,7 +5114,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-5--noir.svg",
-      "bytes": 1116,
+      "bytes": 1155,
       "optimized": true
     },
     {
@@ -5129,7 +5129,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-5--scifi.svg",
-      "bytes": 1126,
+      "bytes": 1165,
       "optimized": true
     },
     {
@@ -5144,7 +5144,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-6--bw-pnp.svg",
-      "bytes": 1185,
+      "bytes": 1224,
       "optimized": true
     },
     {
@@ -5159,7 +5159,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-6--dark-fantasy.svg",
-      "bytes": 1260,
+      "bytes": 1299,
       "optimized": true
     },
     {
@@ -5174,7 +5174,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-6--kids.svg",
-      "bytes": 1197,
+      "bytes": 1236,
       "optimized": true
     },
     {
@@ -5189,7 +5189,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-6--minimal.svg",
-      "bytes": 1223,
+      "bytes": 1262,
       "optimized": true
     },
     {
@@ -5204,7 +5204,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-6--noir.svg",
-      "bytes": 1180,
+      "bytes": 1219,
       "optimized": true
     },
     {
@@ -5219,7 +5219,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/dice/face-6--scifi.svg",
-      "bytes": 1191,
+      "bytes": 1230,
       "optimized": true
     },
     {
@@ -5234,7 +5234,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/knight--bw-pnp.svg",
-      "bytes": 1169,
+      "bytes": 1209,
       "optimized": true
     },
     {
@@ -5249,7 +5249,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/knight--dark-fantasy.svg",
-      "bytes": 1214,
+      "bytes": 1254,
       "optimized": true
     },
     {
@@ -5264,7 +5264,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/knight--kids.svg",
-      "bytes": 1191,
+      "bytes": 1231,
       "optimized": true
     },
     {
@@ -5279,7 +5279,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/knight--minimal.svg",
-      "bytes": 1202,
+      "bytes": 1242,
       "optimized": true
     },
     {
@@ -5294,7 +5294,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/knight--noir.svg",
-      "bytes": 1174,
+      "bytes": 1214,
       "optimized": true
     },
     {
@@ -5309,7 +5309,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/knight--scifi.svg",
-      "bytes": 1180,
+      "bytes": 1220,
       "optimized": true
     },
     {
@@ -5324,7 +5324,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/meeple--bw-pnp.svg",
-      "bytes": 1258,
+      "bytes": 1293,
       "optimized": true
     },
     {
@@ -5339,7 +5339,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/meeple--dark-fantasy.svg",
-      "bytes": 1321,
+      "bytes": 1356,
       "optimized": true
     },
     {
@@ -5354,7 +5354,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/meeple--kids.svg",
-      "bytes": 1274,
+      "bytes": 1309,
       "optimized": true
     },
     {
@@ -5369,7 +5369,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/meeple--minimal.svg",
-      "bytes": 1294,
+      "bytes": 1329,
       "optimized": true
     },
     {
@@ -5384,7 +5384,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/meeple--noir.svg",
-      "bytes": 1257,
+      "bytes": 1292,
       "optimized": true
     },
     {
@@ -5399,7 +5399,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/meeple--scifi.svg",
-      "bytes": 1266,
+      "bytes": 1301,
       "optimized": true
     },
     {
@@ -5414,7 +5414,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/rabbit--bw-pnp.svg",
-      "bytes": 1335,
+      "bytes": 1375,
       "optimized": true
     },
     {
@@ -5429,7 +5429,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/rabbit--dark-fantasy.svg",
-      "bytes": 1410,
+      "bytes": 1450,
       "optimized": true
     },
     {
@@ -5444,7 +5444,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/rabbit--kids.svg",
-      "bytes": 1347,
+      "bytes": 1387,
       "optimized": true
     },
     {
@@ -5459,7 +5459,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/rabbit--minimal.svg",
-      "bytes": 1373,
+      "bytes": 1413,
       "optimized": true
     },
     {
@@ -5474,7 +5474,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/rabbit--noir.svg",
-      "bytes": 1330,
+      "bytes": 1370,
       "optimized": true
     },
     {
@@ -5489,7 +5489,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/rabbit--scifi.svg",
-      "bytes": 1341,
+      "bytes": 1381,
       "optimized": true
     },
     {
@@ -5504,7 +5504,7 @@
       "size": "20mm",
       "dims": "20 x 28 mm",
       "file": "svg/pawns/standee--bw-pnp.svg",
-      "bytes": 1314,
+      "bytes": 1372,
       "optimized": true
     },
     {
@@ -5519,7 +5519,7 @@
       "size": "20mm",
       "dims": "20 x 28 mm",
       "file": "svg/pawns/standee--dark-fantasy.svg",
-      "bytes": 1365,
+      "bytes": 1423,
       "optimized": true
     },
     {
@@ -5534,7 +5534,7 @@
       "size": "20mm",
       "dims": "20 x 28 mm",
       "file": "svg/pawns/standee--kids.svg",
-      "bytes": 1334,
+      "bytes": 1392,
       "optimized": true
     },
     {
@@ -5549,7 +5549,7 @@
       "size": "20mm",
       "dims": "20 x 28 mm",
       "file": "svg/pawns/standee--minimal.svg",
-      "bytes": 1348,
+      "bytes": 1406,
       "optimized": true
     },
     {
@@ -5564,7 +5564,7 @@
       "size": "20mm",
       "dims": "20 x 28 mm",
       "file": "svg/pawns/standee--noir.svg",
-      "bytes": 1317,
+      "bytes": 1375,
       "optimized": true
     },
     {
@@ -5579,7 +5579,7 @@
       "size": "20mm",
       "dims": "20 x 28 mm",
       "file": "svg/pawns/standee--scifi.svg",
-      "bytes": 1324,
+      "bytes": 1382,
       "optimized": true
     },
     {
@@ -5594,7 +5594,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/wizard--bw-pnp.svg",
-      "bytes": 1404,
+      "bytes": 1444,
       "optimized": true
     },
     {
@@ -5609,7 +5609,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/wizard--dark-fantasy.svg",
-      "bytes": 1479,
+      "bytes": 1519,
       "optimized": true
     },
     {
@@ -5624,7 +5624,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/wizard--kids.svg",
-      "bytes": 1416,
+      "bytes": 1456,
       "optimized": true
     },
     {
@@ -5639,7 +5639,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/wizard--minimal.svg",
-      "bytes": 1442,
+      "bytes": 1482,
       "optimized": true
     },
     {
@@ -5654,7 +5654,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/wizard--noir.svg",
-      "bytes": 1399,
+      "bytes": 1439,
       "optimized": true
     },
     {
@@ -5669,7 +5669,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/pawns/wizard--scifi.svg",
-      "bytes": 1410,
+      "bytes": 1450,
       "optimized": true
     },
     {
@@ -5684,7 +5684,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/arrow--bw-pnp.svg",
-      "bytes": 982,
+      "bytes": 1028,
       "optimized": true
     },
     {
@@ -5699,7 +5699,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/arrow--dark-fantasy.svg",
-      "bytes": 1021,
+      "bytes": 1067,
       "optimized": true
     },
     {
@@ -5714,7 +5714,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/arrow--kids.svg",
-      "bytes": 1006,
+      "bytes": 1052,
       "optimized": true
     },
     {
@@ -5729,7 +5729,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/arrow--minimal.svg",
-      "bytes": 1014,
+      "bytes": 1060,
       "optimized": true
     },
     {
@@ -5744,7 +5744,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/arrow--noir.svg",
-      "bytes": 989,
+      "bytes": 1035,
       "optimized": true
     },
     {
@@ -5759,7 +5759,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/arrow--scifi.svg",
-      "bytes": 994,
+      "bytes": 1040,
       "optimized": true
     },
     {
@@ -5774,7 +5774,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--bw-pnp.svg",
-      "bytes": 1236,
+      "bytes": 1278,
       "optimized": true
     },
     {
@@ -5789,7 +5789,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--dark-fantasy.svg",
-      "bytes": 1287,
+      "bytes": 1329,
       "optimized": true
     },
     {
@@ -5804,7 +5804,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--kids.svg",
-      "bytes": 1256,
+      "bytes": 1298,
       "optimized": true
     },
     {
@@ -5819,7 +5819,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--minimal.svg",
-      "bytes": 1270,
+      "bytes": 1312,
       "optimized": true
     },
     {
@@ -5834,7 +5834,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--noir.svg",
-      "bytes": 1239,
+      "bytes": 1281,
       "optimized": true
     },
     {
@@ -5849,7 +5849,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/chip--scifi.svg",
-      "bytes": 1246,
+      "bytes": 1288,
       "optimized": true
     },
     {
@@ -5864,7 +5864,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/coin--bw-pnp.svg",
-      "bytes": 1156,
+      "bytes": 1194,
       "optimized": true
     },
     {
@@ -5879,7 +5879,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/coin--dark-fantasy.svg",
-      "bytes": 1201,
+      "bytes": 1239,
       "optimized": true
     },
     {
@@ -5894,7 +5894,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/coin--kids.svg",
-      "bytes": 1178,
+      "bytes": 1216,
       "optimized": true
     },
     {
@@ -5909,7 +5909,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/coin--minimal.svg",
-      "bytes": 1189,
+      "bytes": 1227,
       "optimized": true
     },
     {
@@ -5924,7 +5924,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/coin--noir.svg",
-      "bytes": 1161,
+      "bytes": 1199,
       "optimized": true
     },
     {
@@ -5939,7 +5939,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/coin--scifi.svg",
-      "bytes": 1167,
+      "bytes": 1205,
       "optimized": true
     },
     {
@@ -5954,7 +5954,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/cube--bw-pnp.svg",
-      "bytes": 1178,
+      "bytes": 1220,
       "optimized": true
     },
     {
@@ -5969,7 +5969,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/cube--dark-fantasy.svg",
-      "bytes": 1223,
+      "bytes": 1265,
       "optimized": true
     },
     {
@@ -5984,7 +5984,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/cube--kids.svg",
-      "bytes": 1200,
+      "bytes": 1242,
       "optimized": true
     },
     {
@@ -5999,7 +5999,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/cube--minimal.svg",
-      "bytes": 1211,
+      "bytes": 1253,
       "optimized": true
     },
     {
@@ -6014,7 +6014,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/cube--noir.svg",
-      "bytes": 1183,
+      "bytes": 1225,
       "optimized": true
     },
     {
@@ -6029,7 +6029,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/cube--scifi.svg",
-      "bytes": 1189,
+      "bytes": 1231,
       "optimized": true
     },
     {
@@ -6044,7 +6044,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/star--bw-pnp.svg",
-      "bytes": 994,
+      "bytes": 1035,
       "optimized": true
     },
     {
@@ -6059,7 +6059,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/star--dark-fantasy.svg",
-      "bytes": 1033,
+      "bytes": 1074,
       "optimized": true
     },
     {
@@ -6074,7 +6074,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/star--kids.svg",
-      "bytes": 1018,
+      "bytes": 1059,
       "optimized": true
     },
     {
@@ -6089,7 +6089,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/star--minimal.svg",
-      "bytes": 1026,
+      "bytes": 1067,
       "optimized": true
     },
     {
@@ -6104,7 +6104,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/star--noir.svg",
-      "bytes": 1001,
+      "bytes": 1042,
       "optimized": true
     },
     {
@@ -6119,7 +6119,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/tokens/star--scifi.svg",
-      "bytes": 1006,
+      "bytes": 1047,
       "optimized": true
     },
     {
@@ -6134,7 +6134,7 @@
       "size": "poker-half",
       "dims": "31.5 x 44 mm",
       "file": "svg/animated/card-flip--bw-pnp.svg",
-      "bytes": 4187,
+      "bytes": 4225,
       "optimized": true
     },
     {
@@ -6149,7 +6149,7 @@
       "size": "poker-half",
       "dims": "31.5 x 44 mm",
       "file": "svg/animated/card-flip--dark-fantasy.svg",
-      "bytes": 4334,
+      "bytes": 4372,
       "optimized": true
     },
     {
@@ -6164,7 +6164,7 @@
       "size": "poker-half",
       "dims": "31.5 x 44 mm",
       "file": "svg/animated/card-flip--kids.svg",
-      "bytes": 4175,
+      "bytes": 4213,
       "optimized": true
     },
     {
@@ -6179,7 +6179,7 @@
       "size": "poker-half",
       "dims": "31.5 x 44 mm",
       "file": "svg/animated/card-flip--minimal.svg",
-      "bytes": 4237,
+      "bytes": 4275,
       "optimized": true
     },
     {
@@ -6194,7 +6194,7 @@
       "size": "poker-half",
       "dims": "31.5 x 44 mm",
       "file": "svg/animated/card-flip--noir.svg",
-      "bytes": 4158,
+      "bytes": 4196,
       "optimized": true
     },
     {
@@ -6209,7 +6209,7 @@
       "size": "poker-half",
       "dims": "31.5 x 44 mm",
       "file": "svg/animated/card-flip--scifi.svg",
-      "bytes": 4181,
+      "bytes": 4219,
       "optimized": true
     },
     {
@@ -6224,7 +6224,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/chip-bob--bw-pnp.svg",
-      "bytes": 2364,
+      "bytes": 2416,
       "optimized": true
     },
     {
@@ -6239,7 +6239,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/chip-bob--dark-fantasy.svg",
-      "bytes": 2451,
+      "bytes": 2503,
       "optimized": true
     },
     {
@@ -6254,7 +6254,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/chip-bob--kids.svg",
-      "bytes": 2372,
+      "bytes": 2424,
       "optimized": true
     },
     {
@@ -6269,7 +6269,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/chip-bob--minimal.svg",
-      "bytes": 2404,
+      "bytes": 2456,
       "optimized": true
     },
     {
@@ -6284,7 +6284,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/chip-bob--noir.svg",
-      "bytes": 2355,
+      "bytes": 2407,
       "optimized": true
     },
     {
@@ -6299,7 +6299,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/chip-bob--scifi.svg",
-      "bytes": 2368,
+      "bytes": 2420,
       "optimized": true
     },
     {
@@ -6314,7 +6314,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/coin-spin--bw-pnp.svg",
-      "bytes": 2362,
+      "bytes": 2407,
       "optimized": true
     },
     {
@@ -6329,7 +6329,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/coin-spin--dark-fantasy.svg",
-      "bytes": 2443,
+      "bytes": 2488,
       "optimized": true
     },
     {
@@ -6344,7 +6344,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/coin-spin--kids.svg",
-      "bytes": 2372,
+      "bytes": 2417,
       "optimized": true
     },
     {
@@ -6359,7 +6359,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/coin-spin--minimal.svg",
-      "bytes": 2401,
+      "bytes": 2446,
       "optimized": true
     },
     {
@@ -6374,7 +6374,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/coin-spin--noir.svg",
-      "bytes": 2355,
+      "bytes": 2400,
       "optimized": true
     },
     {
@@ -6389,7 +6389,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/coin-spin--scifi.svg",
-      "bytes": 2367,
+      "bytes": 2412,
       "optimized": true
     },
     {
@@ -6404,7 +6404,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--bw-pnp.svg",
-      "bytes": 4610,
+      "bytes": 4658,
       "optimized": true
     },
     {
@@ -6419,7 +6419,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--dark-fantasy.svg",
-      "bytes": 4823,
+      "bytes": 4871,
       "optimized": true
     },
     {
@@ -6434,7 +6434,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--kids.svg",
-      "bytes": 4576,
+      "bytes": 4624,
       "optimized": true
     },
     {
@@ -6449,7 +6449,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--minimal.svg",
-      "bytes": 4671,
+      "bytes": 4719,
       "optimized": true
     },
     {
@@ -6464,7 +6464,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--noir.svg",
-      "bytes": 4559,
+      "bytes": 4607,
       "optimized": true
     },
     {
@@ -6479,7 +6479,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/animated/d6-tumble--scifi.svg",
-      "bytes": 4593,
+      "bytes": 4641,
       "optimized": true
     },
     {
@@ -6494,7 +6494,7 @@
       "size": "14mm",
       "dims": "14 x 14 mm",
       "file": "svg/animated/gem-pulse--bw-pnp.svg",
-      "bytes": 2252,
+      "bytes": 2297,
       "optimized": true
     },
     {
@@ -6509,7 +6509,7 @@
       "size": "14mm",
       "dims": "14 x 14 mm",
       "file": "svg/animated/gem-pulse--dark-fantasy.svg",
-      "bytes": 2339,
+      "bytes": 2384,
       "optimized": true
     },
     {
@@ -6524,7 +6524,7 @@
       "size": "14mm",
       "dims": "14 x 14 mm",
       "file": "svg/animated/gem-pulse--kids.svg",
-      "bytes": 2260,
+      "bytes": 2305,
       "optimized": true
     },
     {
@@ -6539,7 +6539,7 @@
       "size": "14mm",
       "dims": "14 x 14 mm",
       "file": "svg/animated/gem-pulse--minimal.svg",
-      "bytes": 2292,
+      "bytes": 2337,
       "optimized": true
     },
     {
@@ -6554,7 +6554,7 @@
       "size": "14mm",
       "dims": "14 x 14 mm",
       "file": "svg/animated/gem-pulse--noir.svg",
-      "bytes": 2243,
+      "bytes": 2288,
       "optimized": true
     },
     {
@@ -6569,7 +6569,7 @@
       "size": "14mm",
       "dims": "14 x 14 mm",
       "file": "svg/animated/gem-pulse--scifi.svg",
-      "bytes": 2256,
+      "bytes": 2301,
       "optimized": true
     },
     {
@@ -6584,7 +6584,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/marker-ping--bw-pnp.svg",
-      "bytes": 2410,
+      "bytes": 2457,
       "optimized": true
     },
     {
@@ -6599,7 +6599,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/marker-ping--dark-fantasy.svg",
-      "bytes": 2503,
+      "bytes": 2550,
       "optimized": true
     },
     {
@@ -6614,7 +6614,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/marker-ping--kids.svg",
-      "bytes": 2416,
+      "bytes": 2463,
       "optimized": true
     },
     {
@@ -6629,7 +6629,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/marker-ping--minimal.svg",
-      "bytes": 2451,
+      "bytes": 2498,
       "optimized": true
     },
     {
@@ -6644,7 +6644,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/marker-ping--noir.svg",
-      "bytes": 2399,
+      "bytes": 2446,
       "optimized": true
     },
     {
@@ -6659,7 +6659,7 @@
       "size": "20mm",
       "dims": "20 x 20 mm",
       "file": "svg/animated/marker-ping--scifi.svg",
-      "bytes": 2413,
+      "bytes": 2460,
       "optimized": true
     },
     {
@@ -6674,7 +6674,7 @@
       "size": "100x80mm",
       "dims": "100 x 80 mm",
       "file": "svg/boards/dice-tray--bw-pnp.svg",
-      "bytes": 1695,
+      "bytes": 1733,
       "optimized": true
     },
     {
@@ -6689,7 +6689,7 @@
       "size": "100x80mm",
       "dims": "100 x 80 mm",
       "file": "svg/boards/dice-tray--dark-fantasy.svg",
-      "bytes": 1758,
+      "bytes": 1796,
       "optimized": true
     },
     {
@@ -6704,7 +6704,7 @@
       "size": "100x80mm",
       "dims": "100 x 80 mm",
       "file": "svg/boards/dice-tray--kids.svg",
-      "bytes": 1711,
+      "bytes": 1749,
       "optimized": true
     },
     {
@@ -6719,7 +6719,7 @@
       "size": "100x80mm",
       "dims": "100 x 80 mm",
       "file": "svg/boards/dice-tray--minimal.svg",
-      "bytes": 1731,
+      "bytes": 1769,
       "optimized": true
     },
     {
@@ -6734,7 +6734,7 @@
       "size": "100x80mm",
       "dims": "100 x 80 mm",
       "file": "svg/boards/dice-tray--noir.svg",
-      "bytes": 1694,
+      "bytes": 1732,
       "optimized": true
     },
     {
@@ -6749,7 +6749,7 @@
       "size": "100x80mm",
       "dims": "100 x 80 mm",
       "file": "svg/boards/dice-tray--scifi.svg",
-      "bytes": 1703,
+      "bytes": 1741,
       "optimized": true
     },
     {
@@ -6764,7 +6764,7 @@
       "size": "",
       "dims": "118.9 x 54.0 mm",
       "file": "svg/dice/d4-net--bw-pnp.svg",
-      "bytes": 2076,
+      "bytes": 2309,
       "optimized": false
     },
     {
@@ -6779,7 +6779,7 @@
       "size": "",
       "dims": "118.9 x 54.0 mm",
       "file": "svg/dice/d4-net--dark-fantasy.svg",
-      "bytes": 2085,
+      "bytes": 2390,
       "optimized": false
     },
     {
@@ -6794,7 +6794,7 @@
       "size": "",
       "dims": "118.9 x 54.0 mm",
       "file": "svg/dice/d4-net--kids.svg",
-      "bytes": 2110,
+      "bytes": 2319,
       "optimized": false
     },
     {
@@ -6809,7 +6809,7 @@
       "size": "",
       "dims": "118.9 x 54.0 mm",
       "file": "svg/dice/d4-net--minimal.svg",
-      "bytes": 2103,
+      "bytes": 2348,
       "optimized": false
     },
     {
@@ -6824,7 +6824,7 @@
       "size": "",
       "dims": "118.9 x 54.0 mm",
       "file": "svg/dice/d4-net--noir.svg",
-      "bytes": 2093,
+      "bytes": 2302,
       "optimized": false
     },
     {
@@ -6839,7 +6839,7 @@
       "size": "",
       "dims": "118.9 x 54.0 mm",
       "file": "svg/dice/d4-net--scifi.svg",
-      "bytes": 2093,
+      "bytes": 2314,
       "optimized": false
     },
     {
@@ -6854,7 +6854,7 @@
       "size": "",
       "dims": "118.9 x 68.0 mm",
       "file": "svg/dice/d8-net--bw-pnp.svg",
-      "bytes": 2891,
+      "bytes": 3188,
       "optimized": false
     },
     {
@@ -6869,7 +6869,7 @@
       "size": "",
       "dims": "118.9 x 68.0 mm",
       "file": "svg/dice/d8-net--dark-fantasy.svg",
-      "bytes": 2900,
+      "bytes": 3293,
       "optimized": false
     },
     {
@@ -6884,7 +6884,7 @@
       "size": "",
       "dims": "118.9 x 68.0 mm",
       "file": "svg/dice/d8-net--kids.svg",
-      "bytes": 2925,
+      "bytes": 3190,
       "optimized": false
     },
     {
@@ -6899,7 +6899,7 @@
       "size": "",
       "dims": "118.9 x 68.0 mm",
       "file": "svg/dice/d8-net--minimal.svg",
-      "bytes": 2918,
+      "bytes": 3231,
       "optimized": false
     },
     {
@@ -6914,7 +6914,7 @@
       "size": "",
       "dims": "118.9 x 68.0 mm",
       "file": "svg/dice/d8-net--noir.svg",
-      "bytes": 2908,
+      "bytes": 3173,
       "optimized": false
     },
     {
@@ -6929,7 +6929,7 @@
       "size": "",
       "dims": "118.9 x 68.0 mm",
       "file": "svg/dice/d8-net--scifi.svg",
-      "bytes": 2908,
+      "bytes": 3189,
       "optimized": false
     },
     {
@@ -6944,7 +6944,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d10-net--bw-pnp.svg",
-      "bytes": 3427,
+      "bytes": 3775,
       "optimized": false
     },
     {
@@ -6959,7 +6959,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d10-net--dark-fantasy.svg",
-      "bytes": 3436,
+      "bytes": 3892,
       "optimized": false
     },
     {
@@ -6974,7 +6974,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d10-net--kids.svg",
-      "bytes": 3461,
+      "bytes": 3773,
       "optimized": false
     },
     {
@@ -6989,7 +6989,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d10-net--minimal.svg",
-      "bytes": 3454,
+      "bytes": 3820,
       "optimized": false
     },
     {
@@ -7004,7 +7004,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d10-net--noir.svg",
-      "bytes": 3444,
+      "bytes": 3756,
       "optimized": false
     },
     {
@@ -7019,7 +7019,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d10-net--scifi.svg",
-      "bytes": 3444,
+      "bytes": 3774,
       "optimized": false
     },
     {
@@ -7034,7 +7034,7 @@
       "size": "",
       "dims": "120.8 x 90.2 mm",
       "file": "svg/dice/d12-net--bw-pnp.svg",
-      "bytes": 4013,
+      "bytes": 4395,
       "optimized": false
     },
     {
@@ -7049,7 +7049,7 @@
       "size": "",
       "dims": "120.8 x 90.2 mm",
       "file": "svg/dice/d12-net--dark-fantasy.svg",
-      "bytes": 4022,
+      "bytes": 4524,
       "optimized": false
     },
     {
@@ -7064,7 +7064,7 @@
       "size": "",
       "dims": "120.8 x 90.2 mm",
       "file": "svg/dice/d12-net--kids.svg",
-      "bytes": 4047,
+      "bytes": 4389,
       "optimized": false
     },
     {
@@ -7079,7 +7079,7 @@
       "size": "",
       "dims": "120.8 x 90.2 mm",
       "file": "svg/dice/d12-net--minimal.svg",
-      "bytes": 4040,
+      "bytes": 4442,
       "optimized": false
     },
     {
@@ -7094,7 +7094,7 @@
       "size": "",
       "dims": "120.8 x 90.2 mm",
       "file": "svg/dice/d12-net--noir.svg",
-      "bytes": 4030,
+      "bytes": 4372,
       "optimized": false
     },
     {
@@ -7109,7 +7109,7 @@
       "size": "",
       "dims": "120.8 x 90.2 mm",
       "file": "svg/dice/d12-net--scifi.svg",
-      "bytes": 4030,
+      "bytes": 4392,
       "optimized": false
     },
     {
@@ -7124,7 +7124,7 @@
       "size": "",
       "dims": "120.8 x 94.0 mm",
       "file": "svg/dice/d20-net--bw-pnp.svg",
-      "bytes": 5378,
+      "bytes": 5896,
       "optimized": false
     },
     {
@@ -7139,7 +7139,7 @@
       "size": "",
       "dims": "120.8 x 94.0 mm",
       "file": "svg/dice/d20-net--dark-fantasy.svg",
-      "bytes": 5387,
+      "bytes": 6073,
       "optimized": false
     },
     {
@@ -7154,7 +7154,7 @@
       "size": "",
       "dims": "120.8 x 94.0 mm",
       "file": "svg/dice/d20-net--kids.svg",
-      "bytes": 5412,
+      "bytes": 5874,
       "optimized": false
     },
     {
@@ -7169,7 +7169,7 @@
       "size": "",
       "dims": "120.8 x 94.0 mm",
       "file": "svg/dice/d20-net--minimal.svg",
-      "bytes": 5405,
+      "bytes": 5951,
       "optimized": false
     },
     {
@@ -7184,7 +7184,7 @@
       "size": "",
       "dims": "120.8 x 94.0 mm",
       "file": "svg/dice/d20-net--noir.svg",
-      "bytes": 5395,
+      "bytes": 5857,
       "optimized": false
     },
     {
@@ -7199,7 +7199,7 @@
       "size": "",
       "dims": "120.8 x 94.0 mm",
       "file": "svg/dice/d20-net--scifi.svg",
-      "bytes": 5395,
+      "bytes": 5885,
       "optimized": false
     },
     {
@@ -7214,7 +7214,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d100-net--bw-pnp.svg",
-      "bytes": 3445,
+      "bytes": 3817,
       "optimized": false
     },
     {
@@ -7229,7 +7229,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d100-net--dark-fantasy.svg",
-      "bytes": 3454,
+      "bytes": 3934,
       "optimized": false
     },
     {
@@ -7244,7 +7244,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d100-net--kids.svg",
-      "bytes": 3479,
+      "bytes": 3815,
       "optimized": false
     },
     {
@@ -7259,7 +7259,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d100-net--minimal.svg",
-      "bytes": 3472,
+      "bytes": 3862,
       "optimized": false
     },
     {
@@ -7274,7 +7274,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d100-net--noir.svg",
-      "bytes": 3462,
+      "bytes": 3798,
       "optimized": false
     },
     {
@@ -7289,7 +7289,7 @@
       "size": "",
       "dims": "120.8 x 66.3 mm",
       "file": "svg/dice/d100-net--scifi.svg",
-      "bytes": 3462,
+      "bytes": 3816,
       "optimized": false
     },
     {
@@ -7304,7 +7304,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--bw-pnp.svg",
-      "bytes": 2113,
+      "bytes": 2278,
       "optimized": false
     },
     {
@@ -7319,7 +7319,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--dark-fantasy.svg",
-      "bytes": 2122,
+      "bytes": 2329,
       "optimized": false
     },
     {
@@ -7334,7 +7334,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--kids.svg",
-      "bytes": 2147,
+      "bytes": 2298,
       "optimized": false
     },
     {
@@ -7349,7 +7349,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--minimal.svg",
-      "bytes": 2140,
+      "bytes": 2312,
       "optimized": false
     },
     {
@@ -7364,7 +7364,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--noir.svg",
-      "bytes": 2130,
+      "bytes": 2281,
       "optimized": false
     },
     {
@@ -7379,7 +7379,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d4-solid--scifi.svg",
-      "bytes": 2130,
+      "bytes": 2288,
       "optimized": false
     },
     {
@@ -7394,7 +7394,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--bw-pnp.svg",
-      "bytes": 2284,
+      "bytes": 2449,
       "optimized": false
     },
     {
@@ -7409,7 +7409,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--dark-fantasy.svg",
-      "bytes": 2293,
+      "bytes": 2500,
       "optimized": false
     },
     {
@@ -7424,7 +7424,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--kids.svg",
-      "bytes": 2318,
+      "bytes": 2469,
       "optimized": false
     },
     {
@@ -7439,7 +7439,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--minimal.svg",
-      "bytes": 2311,
+      "bytes": 2483,
       "optimized": false
     },
     {
@@ -7454,7 +7454,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--noir.svg",
-      "bytes": 2301,
+      "bytes": 2452,
       "optimized": false
     },
     {
@@ -7469,7 +7469,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d8-solid--scifi.svg",
-      "bytes": 2301,
+      "bytes": 2459,
       "optimized": false
     },
     {
@@ -7484,7 +7484,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d10-solid--bw-pnp.svg",
-      "bytes": 2866,
+      "bytes": 3039,
       "optimized": false
     },
     {
@@ -7499,7 +7499,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d10-solid--dark-fantasy.svg",
-      "bytes": 2875,
+      "bytes": 3090,
       "optimized": false
     },
     {
@@ -7514,7 +7514,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d10-solid--kids.svg",
-      "bytes": 2900,
+      "bytes": 3059,
       "optimized": false
     },
     {
@@ -7529,7 +7529,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d10-solid--minimal.svg",
-      "bytes": 2893,
+      "bytes": 3073,
       "optimized": false
     },
     {
@@ -7544,7 +7544,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d10-solid--noir.svg",
-      "bytes": 2883,
+      "bytes": 3042,
       "optimized": false
     },
     {
@@ -7559,7 +7559,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d10-solid--scifi.svg",
-      "bytes": 2883,
+      "bytes": 3049,
       "optimized": false
     },
     {
@@ -7574,7 +7574,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--bw-pnp.svg",
-      "bytes": 2769,
+      "bytes": 2942,
       "optimized": false
     },
     {
@@ -7589,7 +7589,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--dark-fantasy.svg",
-      "bytes": 2778,
+      "bytes": 2993,
       "optimized": false
     },
     {
@@ -7604,7 +7604,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--kids.svg",
-      "bytes": 2803,
+      "bytes": 2962,
       "optimized": false
     },
     {
@@ -7619,7 +7619,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--minimal.svg",
-      "bytes": 2796,
+      "bytes": 2976,
       "optimized": false
     },
     {
@@ -7634,7 +7634,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--noir.svg",
-      "bytes": 2786,
+      "bytes": 2945,
       "optimized": false
     },
     {
@@ -7649,7 +7649,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d12-solid--scifi.svg",
-      "bytes": 2786,
+      "bytes": 2952,
       "optimized": false
     },
     {
@@ -7664,7 +7664,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--bw-pnp.svg",
-      "bytes": 3370,
+      "bytes": 3543,
       "optimized": false
     },
     {
@@ -7679,7 +7679,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--dark-fantasy.svg",
-      "bytes": 3379,
+      "bytes": 3594,
       "optimized": false
     },
     {
@@ -7694,7 +7694,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--kids.svg",
-      "bytes": 3404,
+      "bytes": 3563,
       "optimized": false
     },
     {
@@ -7709,7 +7709,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--minimal.svg",
-      "bytes": 3397,
+      "bytes": 3577,
       "optimized": false
     },
     {
@@ -7724,7 +7724,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--noir.svg",
-      "bytes": 3387,
+      "bytes": 3546,
       "optimized": false
     },
     {
@@ -7739,7 +7739,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d20-solid--scifi.svg",
-      "bytes": 3387,
+      "bytes": 3553,
       "optimized": false
     },
     {
@@ -7754,7 +7754,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d100-solid--bw-pnp.svg",
-      "bytes": 2870,
+      "bytes": 3063,
       "optimized": false
     },
     {
@@ -7769,7 +7769,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d100-solid--dark-fantasy.svg",
-      "bytes": 2879,
+      "bytes": 3114,
       "optimized": false
     },
     {
@@ -7784,7 +7784,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d100-solid--kids.svg",
-      "bytes": 2904,
+      "bytes": 3083,
       "optimized": false
     },
     {
@@ -7799,7 +7799,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d100-solid--minimal.svg",
-      "bytes": 2897,
+      "bytes": 3097,
       "optimized": false
     },
     {
@@ -7814,7 +7814,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d100-solid--noir.svg",
-      "bytes": 2887,
+      "bytes": 3066,
       "optimized": false
     },
     {
@@ -7829,7 +7829,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/dice/d100-solid--scifi.svg",
-      "bytes": 2887,
+      "bytes": 3073,
       "optimized": false
     },
     {
@@ -7844,7 +7844,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d6-iso--bone.svg",
-      "bytes": 3287,
+      "bytes": 3329,
       "optimized": true,
       "material": "bone"
     },
@@ -7860,7 +7860,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d6-iso--brass.svg",
-      "bytes": 3315,
+      "bytes": 3364,
       "optimized": true,
       "material": "brass"
     },
@@ -7876,7 +7876,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d6-iso--jade.svg",
-      "bytes": 3287,
+      "bytes": 3335,
       "optimized": true,
       "material": "jade"
     },
@@ -7892,7 +7892,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d6-iso--obsidian.svg",
-      "bytes": 3399,
+      "bytes": 3445,
       "optimized": true,
       "material": "obsidian"
     },
@@ -7908,7 +7908,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d6-iso--pearl.svg",
-      "bytes": 3315,
+      "bytes": 3364,
       "optimized": true,
       "material": "pearl"
     },
@@ -7924,7 +7924,7 @@
       "size": "25x25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d6-iso--ruby.svg",
-      "bytes": 3287,
+      "bytes": 3335,
       "optimized": true,
       "material": "ruby"
     },
@@ -7940,7 +7940,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d4-iso--bone.svg",
-      "bytes": 1921,
+      "bytes": 1963,
       "optimized": true,
       "material": "bone"
     },
@@ -7956,7 +7956,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d4-iso--brass.svg",
-      "bytes": 1930,
+      "bytes": 1979,
       "optimized": true,
       "material": "brass"
     },
@@ -7972,7 +7972,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d4-iso--jade.svg",
-      "bytes": 1921,
+      "bytes": 1969,
       "optimized": true,
       "material": "jade"
     },
@@ -7988,7 +7988,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d4-iso--obsidian.svg",
-      "bytes": 1957,
+      "bytes": 2003,
       "optimized": true,
       "material": "obsidian"
     },
@@ -8004,7 +8004,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d4-iso--pearl.svg",
-      "bytes": 1930,
+      "bytes": 1979,
       "optimized": true,
       "material": "pearl"
     },
@@ -8020,7 +8020,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d4-iso--ruby.svg",
-      "bytes": 1921,
+      "bytes": 1969,
       "optimized": true,
       "material": "ruby"
     },
@@ -8036,7 +8036,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d8-iso--bone.svg",
-      "bytes": 2162,
+      "bytes": 2204,
       "optimized": true,
       "material": "bone"
     },
@@ -8052,7 +8052,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d8-iso--brass.svg",
-      "bytes": 2172,
+      "bytes": 2221,
       "optimized": true,
       "material": "brass"
     },
@@ -8068,7 +8068,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d8-iso--jade.svg",
-      "bytes": 2162,
+      "bytes": 2210,
       "optimized": true,
       "material": "jade"
     },
@@ -8084,7 +8084,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d8-iso--obsidian.svg",
-      "bytes": 2202,
+      "bytes": 2248,
       "optimized": true,
       "material": "obsidian"
     },
@@ -8100,7 +8100,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d8-iso--pearl.svg",
-      "bytes": 2172,
+      "bytes": 2221,
       "optimized": true,
       "material": "pearl"
     },
@@ -8116,7 +8116,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d8-iso--ruby.svg",
-      "bytes": 2162,
+      "bytes": 2210,
       "optimized": true,
       "material": "ruby"
     },
@@ -8132,7 +8132,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d2-iso--bone.svg",
-      "bytes": 1587,
+      "bytes": 1629,
       "optimized": true,
       "material": "bone"
     },
@@ -8148,7 +8148,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d2-iso--brass.svg",
-      "bytes": 1594,
+      "bytes": 1643,
       "optimized": true,
       "material": "brass"
     },
@@ -8164,7 +8164,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d2-iso--jade.svg",
-      "bytes": 1587,
+      "bytes": 1635,
       "optimized": true,
       "material": "jade"
     },
@@ -8180,7 +8180,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d2-iso--obsidian.svg",
-      "bytes": 1615,
+      "bytes": 1661,
       "optimized": true,
       "material": "obsidian"
     },
@@ -8196,7 +8196,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d2-iso--pearl.svg",
-      "bytes": 1594,
+      "bytes": 1643,
       "optimized": true,
       "material": "pearl"
     },
@@ -8212,7 +8212,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d2-iso--ruby.svg",
-      "bytes": 1587,
+      "bytes": 1635,
       "optimized": true,
       "material": "ruby"
     },
@@ -8228,7 +8228,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d3-iso--bone.svg",
-      "bytes": 1777,
+      "bytes": 1819,
       "optimized": true,
       "material": "bone"
     },
@@ -8244,7 +8244,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d3-iso--brass.svg",
-      "bytes": 1785,
+      "bytes": 1834,
       "optimized": true,
       "material": "brass"
     },
@@ -8260,7 +8260,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d3-iso--jade.svg",
-      "bytes": 1777,
+      "bytes": 1825,
       "optimized": true,
       "material": "jade"
     },
@@ -8276,7 +8276,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d3-iso--obsidian.svg",
-      "bytes": 1809,
+      "bytes": 1855,
       "optimized": true,
       "material": "obsidian"
     },
@@ -8292,7 +8292,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d3-iso--pearl.svg",
-      "bytes": 1785,
+      "bytes": 1834,
       "optimized": true,
       "material": "pearl"
     },
@@ -8308,7 +8308,7 @@
       "size": "25mm",
       "dims": "25 x 25 mm",
       "file": "svg/materials/d3-iso--ruby.svg",
-      "bytes": 1777,
+      "bytes": 1825,
       "optimized": true,
       "material": "ruby"
     },
@@ -8324,7 +8324,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d10-solid--bone.svg",
-      "bytes": 3051,
+      "bytes": 3205,
       "optimized": false,
       "material": "bone"
     },
@@ -8340,7 +8340,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d10-solid--brass.svg",
-      "bytes": 3051,
+      "bytes": 3219,
       "optimized": false,
       "material": "brass"
     },
@@ -8356,7 +8356,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d10-solid--jade.svg",
-      "bytes": 3051,
+      "bytes": 3211,
       "optimized": false,
       "material": "jade"
     },
@@ -8372,7 +8372,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d10-solid--obsidian.svg",
-      "bytes": 3051,
+      "bytes": 3237,
       "optimized": false,
       "material": "obsidian"
     },
@@ -8388,7 +8388,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d10-solid--pearl.svg",
-      "bytes": 3051,
+      "bytes": 3219,
       "optimized": false,
       "material": "pearl"
     },
@@ -8404,7 +8404,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d10-solid--ruby.svg",
-      "bytes": 3051,
+      "bytes": 3211,
       "optimized": false,
       "material": "ruby"
     },
@@ -8420,7 +8420,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d20-solid--bone.svg",
-      "bytes": 3555,
+      "bytes": 3709,
       "optimized": false,
       "material": "bone"
     },
@@ -8436,7 +8436,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d20-solid--brass.svg",
-      "bytes": 3555,
+      "bytes": 3723,
       "optimized": false,
       "material": "brass"
     },
@@ -8452,7 +8452,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d20-solid--jade.svg",
-      "bytes": 3555,
+      "bytes": 3715,
       "optimized": false,
       "material": "jade"
     },
@@ -8468,7 +8468,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d20-solid--obsidian.svg",
-      "bytes": 3555,
+      "bytes": 3741,
       "optimized": false,
       "material": "obsidian"
     },
@@ -8484,7 +8484,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d20-solid--pearl.svg",
-      "bytes": 3555,
+      "bytes": 3723,
       "optimized": false,
       "material": "pearl"
     },
@@ -8500,7 +8500,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d20-solid--ruby.svg",
-      "bytes": 3555,
+      "bytes": 3715,
       "optimized": false,
       "material": "ruby"
     },
@@ -8516,7 +8516,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d12-solid--bone.svg",
-      "bytes": 2954,
+      "bytes": 3108,
       "optimized": false,
       "material": "bone"
     },
@@ -8532,7 +8532,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d12-solid--brass.svg",
-      "bytes": 2954,
+      "bytes": 3122,
       "optimized": false,
       "material": "brass"
     },
@@ -8548,7 +8548,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d12-solid--jade.svg",
-      "bytes": 2954,
+      "bytes": 3114,
       "optimized": false,
       "material": "jade"
     },
@@ -8564,7 +8564,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d12-solid--obsidian.svg",
-      "bytes": 2954,
+      "bytes": 3140,
       "optimized": false,
       "material": "obsidian"
     },
@@ -8580,7 +8580,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d12-solid--pearl.svg",
-      "bytes": 2954,
+      "bytes": 3122,
       "optimized": false,
       "material": "pearl"
     },
@@ -8596,7 +8596,7 @@
       "size": "",
       "dims": "34 x 39 mm",
       "file": "svg/materials/d12-solid--ruby.svg",
-      "bytes": 2954,
+      "bytes": 3114,
       "optimized": false,
       "material": "ruby"
     },
@@ -8612,7 +8612,7 @@
       "size": "",
       "dims": "70.5 x 64.3 mm",
       "file": "svg/boards/hex-grid-8x6--bw-pnp.svg",
-      "bytes": 4678,
+      "bytes": 5924,
       "optimized": false
     },
     {
@@ -8627,7 +8627,7 @@
       "size": "",
       "dims": "70.5 x 64.3 mm",
       "file": "svg/boards/hex-grid-8x6--dark-fantasy.svg",
-      "bytes": 4687,
+      "bytes": 6263,
       "optimized": false
     },
     {
@@ -8642,7 +8642,7 @@
       "size": "",
       "dims": "70.5 x 64.3 mm",
       "file": "svg/boards/hex-grid-8x6--kids.svg",
-      "bytes": 4712,
+      "bytes": 5848,
       "optimized": false
     },
     {
@@ -8657,7 +8657,7 @@
       "size": "",
       "dims": "70.5 x 64.3 mm",
       "file": "svg/boards/hex-grid-8x6--minimal.svg",
-      "bytes": 4705,
+      "bytes": 6006,
       "optimized": false
     },
     {
@@ -8672,7 +8672,7 @@
       "size": "",
       "dims": "70.5 x 64.3 mm",
       "file": "svg/boards/hex-grid-8x6--noir.svg",
-      "bytes": 4695,
+      "bytes": 5831,
       "optimized": false
     },
     {
@@ -8687,7 +8687,7 @@
       "size": "",
       "dims": "70.5 x 64.3 mm",
       "file": "svg/boards/hex-grid-8x6--scifi.svg",
-      "bytes": 4695,
+      "bytes": 5886,
       "optimized": false
     },
     {
@@ -8702,7 +8702,7 @@
       "size": "",
       "dims": "62 x 62 mm",
       "file": "svg/boards/square-grid-8x8--bw-pnp.svg",
-      "bytes": 5034,
+      "bytes": 5200,
       "optimized": false
     },
     {
@@ -8717,7 +8717,7 @@
       "size": "",
       "dims": "62 x 62 mm",
       "file": "svg/boards/square-grid-8x8--dark-fantasy.svg",
-      "bytes": 5043,
+      "bytes": 5239,
       "optimized": false
     },
     {
@@ -8732,7 +8732,7 @@
       "size": "",
       "dims": "62 x 62 mm",
       "file": "svg/boards/square-grid-8x8--kids.svg",
-      "bytes": 5068,
+      "bytes": 5224,
       "optimized": false
     },
     {
@@ -8747,7 +8747,7 @@
       "size": "",
       "dims": "62 x 62 mm",
       "file": "svg/boards/square-grid-8x8--minimal.svg",
-      "bytes": 5061,
+      "bytes": 5232,
       "optimized": false
     },
     {
@@ -8762,7 +8762,7 @@
       "size": "",
       "dims": "62 x 62 mm",
       "file": "svg/boards/square-grid-8x8--noir.svg",
-      "bytes": 5051,
+      "bytes": 5207,
       "optimized": false
     },
     {
@@ -8777,7 +8777,7 @@
       "size": "",
       "dims": "62 x 62 mm",
       "file": "svg/boards/square-grid-8x8--scifi.svg",
-      "bytes": 5051,
+      "bytes": 5212,
       "optimized": false
     },
     {
@@ -8792,7 +8792,7 @@
       "size": "",
       "dims": "119.0 x 83.0 mm",
       "file": "svg/boards/race-track-28--bw-pnp.svg",
-      "bytes": 5624,
+      "bytes": 5870,
       "optimized": false
     },
     {
@@ -8807,7 +8807,7 @@
       "size": "",
       "dims": "119.0 x 83.0 mm",
       "file": "svg/boards/race-track-28--dark-fantasy.svg",
-      "bytes": 5633,
+      "bytes": 5933,
       "optimized": false
     },
     {
@@ -8822,7 +8822,7 @@
       "size": "",
       "dims": "119.0 x 83.0 mm",
       "file": "svg/boards/race-track-28--kids.svg",
-      "bytes": 5658,
+      "bytes": 5886,
       "optimized": false
     },
     {
@@ -8837,7 +8837,7 @@
       "size": "",
       "dims": "119.0 x 83.0 mm",
       "file": "svg/boards/race-track-28--minimal.svg",
-      "bytes": 5651,
+      "bytes": 5906,
       "optimized": false
     },
     {
@@ -8852,7 +8852,7 @@
       "size": "",
       "dims": "119.0 x 83.0 mm",
       "file": "svg/boards/race-track-28--noir.svg",
-      "bytes": 5641,
+      "bytes": 5869,
       "optimized": false
     },
     {
@@ -8867,7 +8867,7 @@
       "size": "",
       "dims": "119.0 x 83.0 mm",
       "file": "svg/boards/race-track-28--scifi.svg",
-      "bytes": 5641,
+      "bytes": 5878,
       "optimized": false
     },
     {
@@ -8882,7 +8882,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-poker--bw-pnp.svg",
-      "bytes": 45797,
+      "bytes": 46249,
       "optimized": false,
       "cells": [
         {
@@ -8944,7 +8944,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-landscape--bw-pnp.svg",
-      "bytes": 40254,
+      "bytes": 40766,
       "optimized": false,
       "cells": [
         {
@@ -9001,7 +9001,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-mini--bw-pnp.svg",
-      "bytes": 54461,
+      "bytes": 55289,
       "optimized": false,
       "cells": [
         {
@@ -9098,7 +9098,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-tarot--bw-pnp.svg",
-      "bytes": 16383,
+      "bytes": 16651,
       "optimized": false,
       "cells": [
         {
@@ -9135,7 +9135,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-poker--dark-fantasy.svg",
-      "bytes": 47320,
+      "bytes": 47764,
       "optimized": false,
       "cells": [
         {
@@ -9197,7 +9197,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-landscape--dark-fantasy.svg",
-      "bytes": 41486,
+      "bytes": 41990,
       "optimized": false,
       "cells": [
         {
@@ -9254,7 +9254,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-mini--dark-fantasy.svg",
-      "bytes": 56125,
+      "bytes": 56945,
       "optimized": false,
       "cells": [
         {
@@ -9351,7 +9351,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-tarot--dark-fantasy.svg",
-      "bytes": 16907,
+      "bytes": 17167,
       "optimized": false,
       "cells": [
         {
@@ -9388,7 +9388,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-poker--kids.svg",
-      "bytes": 45599,
+      "bytes": 46042,
       "optimized": false,
       "cells": [
         {
@@ -9450,7 +9450,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-landscape--kids.svg",
-      "bytes": 40116,
+      "bytes": 40619,
       "optimized": false,
       "cells": [
         {
@@ -9507,7 +9507,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-mini--kids.svg",
-      "bytes": 54475,
+      "bytes": 55294,
       "optimized": false,
       "cells": [
         {
@@ -9604,7 +9604,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-tarot--kids.svg",
-      "bytes": 16333,
+      "bytes": 16592,
       "optimized": false,
       "cells": [
         {
@@ -9641,7 +9641,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-poker--minimal.svg",
-      "bytes": 46269,
+      "bytes": 46714,
       "optimized": false,
       "cells": [
         {
@@ -9703,7 +9703,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-landscape--minimal.svg",
-      "bytes": 40652,
+      "bytes": 41157,
       "optimized": false,
       "cells": [
         {
@@ -9760,7 +9760,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-mini--minimal.svg",
-      "bytes": 55135,
+      "bytes": 55956,
       "optimized": false,
       "cells": [
         {
@@ -9857,7 +9857,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-tarot--minimal.svg",
-      "bytes": 16561,
+      "bytes": 16822,
       "optimized": false,
       "cells": [
         {
@@ -9894,7 +9894,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-poker--noir.svg",
-      "bytes": 45448,
+      "bytes": 45892,
       "optimized": false,
       "cells": [
         {
@@ -9956,7 +9956,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-landscape--noir.svg",
-      "bytes": 39982,
+      "bytes": 40486,
       "optimized": false,
       "cells": [
         {
@@ -10013,7 +10013,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-mini--noir.svg",
-      "bytes": 54205,
+      "bytes": 55025,
       "optimized": false,
       "cells": [
         {
@@ -10110,7 +10110,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-tarot--noir.svg",
-      "bytes": 16267,
+      "bytes": 16527,
       "optimized": false,
       "cells": [
         {
@@ -10147,7 +10147,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-poker--scifi.svg",
-      "bytes": 45689,
+      "bytes": 46132,
       "optimized": false,
       "cells": [
         {
@@ -10209,7 +10209,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-landscape--scifi.svg",
-      "bytes": 40176,
+      "bytes": 40679,
       "optimized": false,
       "cells": [
         {
@@ -10266,7 +10266,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-mini--scifi.svg",
-      "bytes": 54459,
+      "bytes": 55278,
       "optimized": false,
       "cells": [
         {
@@ -10363,7 +10363,7 @@
       "size": "A4",
       "dims": "210 x 297 mm",
       "file": "print/a4-tarot--scifi.svg",
-      "bytes": 16349,
+      "bytes": 16608,
       "optimized": false,
       "cells": [
         {

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--scifi bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--scifi bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 63 88">
+  <title>Card Flip</title>
   <style>
     .card-flip--scifi text { font-family: var(--font-body); fill: var(--ink); }
     .card-flip--scifi .title { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--on-primary); text-anchor: middle; }

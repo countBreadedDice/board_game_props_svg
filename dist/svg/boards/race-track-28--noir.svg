@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- bgg · GENERATED · race track ring of 28 cells on an ellipse, 7mm steps -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 119.00 83.00" width="119.0mm" height="83.0mm"
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 119.00 83.00" width="119.0mm" height="83.0mm"
      class="race-track-28--noir bgg-board" data-category="boards" data-type="race-track"
      data-title="Race Track 28" data-debug="off" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace">
+  <title>Race Track 28</title>
   <style>
     .race-track-28--noir .tcell { stroke: var(--ink); stroke-width: .5; }
     .race-track-28--noir .plain { fill: var(--paper); }

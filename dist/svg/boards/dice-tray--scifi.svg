@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" class="dice-tray--scifi bgg-board bgg-board--tray" data-category="boards" data-size="100x80mm" data-title="Dice Tray" data-type="dice-tray" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 100 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" class="dice-tray--scifi bgg-board bgg-board--tray" data-category="boards" data-size="100x80mm" data-title="Dice Tray" data-type="dice-tray" style="--paper:#0d1526;--primary:#152447;--primary-2:#20335f;--secondary:#12203c;--ink:#a8dcff;--ink-soft:#5f7fa6;--on-primary:#d9f4ff;--gold:#00e5ff;--font-display:Bahnschrift, 'Segoe UI', sans-serif;--font-body:'Segoe UI', sans-serif" viewBox="0 0 100 80">
+  <title>Dice Tray</title>
   <style>
     .dice-tray--scifi .rim { fill: var(--primary-2); stroke: var(--ink); stroke-width: 1.4; }
     .dice-tray--scifi .rimgrain { fill: none; stroke: var(--gold); stroke-width: .4; opacity: .35; }

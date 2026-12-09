@@ -4,6 +4,8 @@ import { loadMaterials } from './theme.mjs'
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const attr = (s) => esc(s).replace(/"/g, '&quot;')
+/** Inlined previews are decorative: the visible caption already names the asset. */
+const decorative = (svg) => svg.replace(/<svg\b/, '<svg aria-hidden="true" focusable="false"')
 
 const CATEGORY_META = {
   cards:    { title: 'Cards',       lead: 'Portrait types (resource, action, character, equipment, event, objective, monster, building, reference, rules, back) across the poker/bridge/jumbo size family; landscape types (scene, duel, mission banner, back) at 88×63 and 80×57; native tarot and mini layouts.' },
@@ -31,7 +33,7 @@ export function buildGallery(distDir, manifest, themes) {
   const baseUrl = registry?.homepage || '.'
 
   const tilesFor = (cat) => manifest.filter((a) => a.category === cat).map((a) => {
-    const svg = readFileSync(join(distDir, a.file), 'utf8').replace(/^<\?xml[^?]*\?>\s*/m, '')
+    const svg = decorative(readFileSync(join(distDir, a.file), 'utf8').replace(/^<\?xml[^?]*\?>\s*/m, ''))
     const name = a.category === 'print' ? null : a.id.replace(/--[^-]+$/, '')
     const search = attr((a.title + ' ' + a.theme.name + ' ' + a.type).toLowerCase())
     return `        <figure class="tile" data-cat="${a.category}" data-theme="${attr(a.theme.id)}" data-search="${search}">
@@ -63,7 +65,7 @@ ${tilesFor(c)}
     .map((c) => `          <a href="#${c}" data-nav="${c}">${CATEGORY_META[c].title}</a>`).join('\n')
 
   const heroSvg = (f) => existsSync(join(distDir, f))
-    ? readFileSync(join(distDir, f), 'utf8').replace(/^<\?xml[^?]*\?>\s*/m, '') : ''
+    ? decorative(readFileSync(join(distDir, f), 'utf8').replace(/^<\?xml[^?]*\?>\s*/m, '')) : ''
   const themeOptions = themes.map((t) =>
     `            <option value="${attr(t.id)}">${esc(t.name)}</option>`).join('\n')
 
@@ -374,6 +376,8 @@ ${sections}
     var act = b.getAttribute('data-act');
     if (act === 'copy') {
       var svg = b.closest('.tile').querySelector('.preview svg');
+      // previews are aria-hidden for the page; the copied asset must not be
+      if (svg) { svg = svg.cloneNode(true); svg.removeAttribute('aria-hidden'); svg.removeAttribute('focusable'); }
       copy(svg ? svg.outerHTML : '', 'SVG copied to clipboard');
     } else if (act === 'install') {
       copy('npx shadcn@latest add ' + BASE + '/r/' + b.getAttribute('data-item') + '.json', 'Install command copied');

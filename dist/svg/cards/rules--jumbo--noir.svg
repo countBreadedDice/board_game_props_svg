@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="rules--jumbo--noir bgg-card bgg-card--rules" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Rules Card" data-type="rules" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 88 122">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="122mm" class="rules--jumbo--noir bgg-card bgg-card--rules" data-category="cards" data-debug="off" data-size="jumbo" data-sizes="poker bridge jumbo" data-title="Rules Card" data-type="rules" style="--paper:#18181d;--primary:#2a2b33;--primary-2:#3c3d49;--secondary:#232329;--ink:#d8d8de;--ink-soft:#7d7e89;--on-primary:#eaeaf0;--gold:#b3162b;--font-display:Georgia, 'Times New Roman', serif;--font-body:'Courier New', monospace" viewBox="0 0 88 122">
+  <title>Rules Card · jumbo</title>
   <g class="bgp-scale" transform="scale(1.39683 1.38636)">
     <style>
       .rules--jumbo--noir text { font-family: var(--font-body); fill: var(--ink); }

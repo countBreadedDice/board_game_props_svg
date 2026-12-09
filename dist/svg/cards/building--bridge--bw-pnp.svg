@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="building--bridge--bw-pnp bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 57 80">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="57mm" height="80mm" class="building--bridge--bw-pnp bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="bridge" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#ffffff;--primary:#000000;--primary-2:#1a1a1a;--secondary:#f0f0f0;--ink:#000000;--ink-soft:#4d4d4d;--on-primary:#ffffff;--gold:#000000;--font-display:Georgia, serif;--font-body:Verdana, Arial, sans-serif" viewBox="0 0 57 80">
+  <title>Building Card · bridge</title>
   <g class="bgp-scale" transform="scale(.90476 .90909)">
     <style>
       .building--bridge--bw-pnp text { font-family: var(--font-body); fill: var(--ink); }

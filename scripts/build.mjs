@@ -21,6 +21,7 @@ import { generateKit } from './kit.mjs'
 import { polyNetSvg } from './lib/polyhedra.mjs'
 import { solidRenderSvg, RENDER_POSES } from './lib/project3d.mjs'
 import { buildGallery } from './lib/gallery.mjs'
+import { withA11y } from './lib/a11y.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
@@ -212,6 +213,22 @@ for (const [slug, title, gen] of boardGenerators) {
     })
   }
 }
+
+// Accessibility stamp, applied uniformly to every emitted asset (templates,
+// nets, 3D renders, materials, boards): role="img" + <title> from the catalog.
+const assetById = new Map(manifest.map((a) => [a.id, a]))
+const stampA11y = (dir) => {
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const p = join(dir, entry.name)
+    if (entry.isDirectory()) { stampA11y(p); continue }
+    if (!entry.name.endsWith('.svg')) continue
+    const asset = assetById.get(basename(entry.name, '.svg'))
+    const out = withA11y(readFileSync(p, 'utf8'), asset ? asset.title : basename(entry.name, '.svg'))
+    writeFileSync(p, out)
+    if (asset) asset.bytes = out.length
+  }
+}
+stampA11y(join(DIST, 'svg'))
 
 writeFileSync(
   join(DIST, 'manifest.json'),
