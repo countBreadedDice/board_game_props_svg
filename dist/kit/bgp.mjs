@@ -465,6 +465,10 @@ class Bag {
  */
 
 
+/** Journal length between state checkpoints. Scrubbing to n replays at most
+ *  this many actions instead of the whole journal. */
+const CHECKPOINT_EVERY = 25;
+
 class Session {
   constructor({ name, rules, players, seed, game }) {
     if (!rules || typeof rules.apply !== 'function') {
@@ -483,6 +487,11 @@ class Session {
       session: this,
       random: () => this.game.random(),
     });
+    // Derived cache only: the seed + journal remain the source of truth, so
+    // checkpoints never appear in serialize(). Unseeded sessions cannot resume.
+    this._checkpoints = new Map();
+    this._record = true;
+    if (this.game.seed) this._checkpoint(0);
   }
 
   /** Current seat (the game engine's turn pointer) acts. */
@@ -496,6 +505,9 @@ class Session {
     this.state = next;
     this.journal.push({ seq: this.journal.length, seat, action });
     if (this.rules.winner && this.rules.winner(this.state) != null) this.over = true;
+    if (this._record && this.game.seed && this.journal.length % CHECKPOINT_EVERY === 0) {
+      this._checkpoint();
+    }
     for (const f of this.listeners) { try { f(this.state, action); } catch { /* isolated */ } }
     return this.state;
   }
@@ -517,14 +529,50 @@ class Session {
 
   subscribe(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); }
 
+  /** Store a resumable point at `index` (default: the journal head).
+   *  Derived cache only; if the state cannot be cloned, checkpointing turns
+   *  itself off and stateAt falls back to a full replay. */
+  _checkpoint(index = this.journal.length) {
+    try {
+      this._checkpoints.set(index, {
+        state: this.snapshot(),
+        game: structuredClone(this.game.toJSON()),
+        over: this.over,
+      });
+    } catch {
+      this._checkpoints.clear();
+      this._record = false;
+    }
+  }
+
   /** Rebuild the session state as of journal entry n (0 = initial).
-   *  The scrubber's primitive: any prefix of the journal is the whole truth. */
+   *  The scrubber's primitive: any prefix of the journal is the whole truth.
+   *  Resumes from the nearest checkpoint, so at most CHECKPOINT_EVERY actions
+   *  are replayed regardless of journal length. */
   stateAt(n) {
     if (!this.game.seed) throw new Error('stateAt requires a seeded session');
-    const s = new Session({
-      name: this.name, rules: this.rules, seed: this.game.seed, players: this.players,
-    });
-    for (let i = 0; i < Math.min(n, this.journal.length); i++) s.act(this.journal[i].action);
+    const target = Math.max(0, Math.min(n, this.journal.length));
+    let base = 0;
+    for (const idx of this._checkpoints.keys()) if (idx <= target && idx > base) base = idx;
+    const cp = this._checkpoints.get(base);
+    if (!cp) { // no checkpoint available: replay the prefix from scratch
+      const s = new Session({ name: this.name, rules: this.rules, seed: this.game.seed, players: this.players });
+      for (let i = 0; i < target; i++) s.act(this.journal[i].action);
+      return s;
+    }
+    const s = Object.create(Session.prototype);
+    s.name = this.name;
+    s.rules = this.rules;
+    s.game = Game.fromJSON(cp.game);
+    s.players = s.game.players;
+    s.state = structuredClone(cp.state);
+    s.journal = this.journal.slice(0, base).map((e) => ({ ...e, action: { ...e.action } }));
+    s.over = cp.over;
+    s.listeners = new Set();
+    s._checkpoints = new Map([...this._checkpoints].filter(([i]) => i <= target));
+    s._record = false; // replay must not grow the cache
+    for (let i = base; i < target; i++) s.act(this.journal[i].action);
+    s._record = true;
     return s;
   }
 
@@ -3281,6 +3329,17 @@ bg-table .bgp-handbar { display:flex; justify-content:center; align-items:flex-e
 bg-table .bgp-handbar:empty { display:none; }
 bg-table .bgp-piece.in-hand { cursor:pointer; }
 bg-table .bgp-piece.in-hand svg { filter:drop-shadow(0 4px 9px rgba(0,0,0,.45)); }
+
+/* Keyboard focus is always visible, on any background. */
+bg-die:focus-visible, bg-pawn:focus-visible, bg-deck:focus-visible,
+bg-table .bgp-piece:focus-visible, bg-table .bgp-viewport:focus-visible {
+  outline: 3px solid #7c3aed; outline-offset: 3px; border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  bg-die.rolling > svg, bg-die .bgp-readout { animation: none; }
+  bg-pawn, bg-deck .bgp-card { transition: none; }
+}
 `;
 
 function injectKitStyles(doc) {
@@ -3501,9 +3560,13 @@ class BgPawn extends HTMLElement {
   connectedCallback() {
     if (!this.innerHTML.trim()) this.innerHTML = ART['meeple'] || '';
     this.classList.add('bgp-pawn');
+    this.tabIndex = 0;
+    this.setAttribute('role', 'button');
     if (!this.cell) this.cell = { q: 0, r: 0 };
     this.paint();
     this._bindDrag();
+    this._bindKeys();
+    this._updateAria();
     requestAnimationFrame(() => this.place());
   }
 
@@ -3537,6 +3600,53 @@ class BgPawn extends HTMLElement {
     this._key = `${q},${r}`;
     b.occupy(this.cell, this);
     this.place();
+    this._updateAria();
+  }
+
+  _updateAria() {
+    if (this.cell) this.setAttribute('aria-label', `Pawn at ${this.cell.q},${this.cell.r}`);
+  }
+
+  /** Keyboard twin of dragging: arrows move to the best legal cell in that
+   *  screen direction, Enter/Space takes the first legal target. */
+  _bindKeys() {
+    if (this._keysBound) return;
+    this._keysBound = true;
+    const DIRS = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] };
+    this.addEventListener('keydown', (e) => {
+      if (this._locked || !this.board) return;
+      if (DIRS[e.key]) {
+        e.preventDefault();
+        const target = this._targetIn(DIRS[e.key]);
+        if (target) this._moveTo(target);
+      } else if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const targets = this.legalTargets();
+        if (targets.length) this._moveTo(targets[0]);
+      }
+    });
+  }
+
+  _targetIn([dx, dy]) {
+    const b = this.board;
+    const from = b.cssFor ? b.cssFor(this.cell) : { x: 0, y: 0 };
+    let best = null, bestDist = Infinity;
+    for (const c of this.legalTargets()) {
+      const p = b.cssFor ? b.cssFor(c) : { x: c.q, y: c.r };
+      const vx = p.x - from.x, vy = p.y - from.y;
+      const dist = Math.hypot(vx, vy);
+      const aligned = dist ? (vx * dx + vy * dy) / dist : 0; // projection onto the pressed direction
+      if (aligned > 0.3 && dist < bestDist) { bestDist = dist; best = c; }
+    }
+    return best;
+  }
+
+  _moveTo(target) {
+    const from = { ...this.cell };
+    this.setCell(target.q, target.r);
+    this.dispatchEvent(new CustomEvent('bg-move', {
+      bubbles: true, composed: true, detail: { from, to: target },
+    }));
   }
 
   dispose() {
@@ -3850,7 +3960,15 @@ class BgTable extends HTMLElement {
     const el = document.createElement('div');
     el.className = 'bgp-piece';
     el.dataset.id = obj.id;
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
     el.addEventListener('pointerdown', (e) => this._pieceDrag(e, obj, el));
+    // keyboard twin of "click = use": Enter/Space perform the same hook
+    el.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      if (this.hooks.use) this.hooks.use(obj, this);
+    });
     this._els.set(obj.id, el);
     this._paint(obj);
   }
@@ -3915,9 +4033,28 @@ class BgTable extends HTMLElement {
     return null;
   }
 
+  /** Accessible name for a piece; hidden cards never leak their contents. */
+  _labelFor(obj) {
+    const st = obj.state;
+    if (obj.type === 'card' && st.inHand && obj.owner !== this.view) return 'Hidden card';
+    switch (obj.type) {
+      case 'card': {
+        const what = `Card ${st.prop || ''}${st.faceUp ? (st.value != null ? ` ${st.value}` : '') : ' (face down)'}`.trim();
+        return st.inHand && obj.owner ? `${what} in ${obj.owner}'s hand` : what;
+      }
+      case 'deck': return `Deck${st.count != null ? `, ${st.count} cards` : ''}`;
+      case 'die': return `Die d${st.faces || 6}${st.value != null ? ` showing ${st.value}` : ''}`;
+      case 'bag': return `Bag${st.count != null ? `, ${st.count}` : ''}`;
+      case 'token': return `Token ${st.label || st.art || ''}`.trim();
+      case 'board': return 'Game board';
+      default: return obj.type;
+    }
+  }
+
   _paint(obj) {
     const el = this._els.get(obj.id);
     if (!el) return;
+    el.setAttribute('aria-label', this._labelFor(obj));
     const [w, h] = SIZES[obj.type] || SIZES.token;
     el.style.width = `${w}px`;
     if (obj.type !== 'die') el.style.height = '';

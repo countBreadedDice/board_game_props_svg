@@ -17,7 +17,7 @@
   main { max-width:1120px; margin:22px auto 60px; padding:0 22px; display:grid; grid-template-columns:minmax(0,1fr) 330px; gap:20px; align-items:start; }
   @media (max-width:960px){ main{ grid-template-columns:1fr; } }
   .panel { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:16px; }
-  .panel h3 { margin:0 0 8px; font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
+  .panel h2 { margin:0 0 8px; font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
   .score { display:flex; justify-content:space-between; align-items:center; padding:7px 0; border-bottom:1px dashed var(--border); }
   .score b { font-size:17px; }
   #status { margin-top:10px; color:var(--muted); min-height:20px; }
@@ -26,6 +26,8 @@
   textarea { width:100%; font:11px/1.5 ui-monospace,monospace; background:var(--bg); color:var(--fg); border:1px solid var(--border); border-radius:8px; padding:8px; }
   .hint { color:var(--muted); font-size:12px; margin-top:8px; }
   .rule { color:var(--muted); font-size:13px; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
 </style>
 </head>
 <body>
@@ -33,37 +35,39 @@
   <h1>Ember Duel</h1>
   <span class="tag">Session kernel · rules-as-data · deterministic replay</span>
   <span class="grow"></span>
-  <select id="mode">
-    <option value="you">You vs Bot</option>
-    <option value="bots">Bot vs Bot</option>
-  </select>
+  <label>Mode
+    <select id="mode">
+      <option value="you">You vs Bot</option>
+      <option value="bots">Bot vs Bot</option>
+    </select>
+  </label>
   <button id="newbtn" class="primary">New match</button>
   <button id="replaybtn">Replay</button>
 </header>
 
 <main>
-  <bg-table id="t" height="520"></bg-table>
+  <bg-table id="t" height="520" role="region" aria-label="Ember Duel table" aria-describedby="rules-text"></bg-table>
 
   <aside style="display:flex;flex-direction:column;gap:14px">
     <div class="panel">
-      <h3>Match — first to 2 tricks</h3>
+      <h2>Match — first to 2 tricks</h2>
       <div class="score"><span style="color:#ff6b5d">● Red <span id="redhand" class="hint"></span></span><b id="redscore">0</b></div>
       <div class="score"><span style="color:#5d9bff">● Blue <span id="bluehand" class="hint"></span></span><b id="bluescore">0</b></div>
-      <div id="status">—</div>
-      <div id="banner"></div>
+      <div id="status" aria-live="polite">—</div>
+      <div id="banner" role="status"></div>
     </div>
     <div class="panel">
-      <h3>Rules <span class="hint" style="text-transform:none;letter-spacing:0">(pure data object — 60 lines)</span></h3>
-      <p class="rule">8 ember cards, 4 dealt each. Both secretly play one per trick; higher card takes it, first to two tricks wins the match. Blue is a bot that always plays its highest card. Seeded ⇒ replayable.</p>
+      <h2>Rules <span class="hint" style="text-transform:none;letter-spacing:0">(pure data object — 60 lines)</span></h2>
+      <p class="rule" id="rules-text">8 ember cards, 4 dealt each. Both secretly play one per trick; higher card takes it, first to two tricks wins the match. Blue is a bot that always plays its highest card. Seeded ⇒ replayable.</p>
     </div>
     <div class="panel">
-      <h3>Action journal</h3>
-      <div class="journal" id="journal"></div>
+      <h2>Action journal</h2>
+      <div class="journal" id="journal" role="log" aria-label="Action journal"></div>
       <div style="display:flex;gap:8px;margin-top:8px">
         <button id="exportbtn">Export record</button>
         <button id="loadbtn">Load + fast replay</button>
       </div>
-      <textarea id="record" rows="5" style="margin-top:8px" placeholder="match record JSON appears here — copy it anywhere; same seed + journal ⇒ identical match"></textarea>
+      <textarea id="record" rows="5" aria-label="Match record JSON" style="margin-top:8px" placeholder="match record JSON appears here — copy it anywhere; same seed + journal ⇒ identical match"></textarea>
     </div>
   </aside>
 </main>

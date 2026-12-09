@@ -8,14 +8,15 @@ npm install        # optional: pulls in svgo for output optimization
 npm run build      # generate dist/svg + gallery
 npm run impose     # generate dist/print A4 sheets + refresh gallery
 npm run sheets     # both in one go
-npm test           # logic-layer unit tests
+npm test           # logic + DOM-layer unit tests
 npm run check:svg  # validate every emitted SVG (after a build)
 npm run check:a11y # every emitted SVG has role="img" + <title>
+npm run check:html # static a11y audit of the demo pages
 ```
 
 Open `dist/gallery/index.html` — the **documentation-style showcase site**: hero with live-animated
 props, sidebar docs (Theming, Registry), every asset in themed tiles with *Copy SVG / download /
-install* actions, a **live re-theme switcher** (one attribute swap restyles all 108 inline previews —
+install* actions, a **live re-theme switcher** (one attribute swap restyles all 612 inline previews —
 the architecture demonstrating itself), motion toggle, dark mode, and search. No server needed.
 
 ## Use as a package
@@ -33,7 +34,7 @@ import { registerAll, Game } from 'board-game-props'   // → dist/kit/bgp.mjs (
 ## Install with shadcn
 
 `npm run build` also emits a **shadcn-compatible component registry** (`dist/registry.json` +
-`dist/r/*.json` — one JSX component per prop, 17 total). Serve `dist/` (GitHub Pages works) and:
+`dist/r/*.json` — one JSX component per prop, 90 total). Serve `dist/` (GitHub Pages works) and:
 
 ```bash
 npx shadcn@latest add https://<your-site>/registry.json          # browse & pick
@@ -49,87 +50,22 @@ import { BgpChipBob } from "@/components/bgp/chip-bob"
 ```
 
 > The registry base URL is generated from `BGP_SITE_BASE` (env var, defaults to
-> `https://countBreadedDice.github.io/board_game_props_svg`). Enable GitHub Pages on `main`
-> with `/dist` as source… or keep `dist/gallery` reachable at that path, then components,
-> previews and `npx shadcn add` all work off the same static folder with zero build infra.
+> `https://countBreadedDice.github.io/board_game_props_svg`). GitHub Pages deploys `dist/`
+> via `.github/workflows/pages.yml` (set Settings → Pages → Source to GitHub Actions once),
+> so components, previews and `npx shadcn add` all work off one static folder with zero
+> build infra.
 
-## Tabletop engine — zones, contracts, time-travel
+## Engine & interactive kit
 
-The engine core is now a genuine board/card-game specialization:
+The SVG files stay static; behavior lives in a separate layer on top: Web Components
+(`<bg-die>`, `<bg-board>`, `<bg-pawn>`, `<bg-deck>`, `<bg-table>`), a seeded game engine, a
+session kernel with rules-as-data + deterministic replay, and a scriptable tabletop with
+hidden information.
 
-- **Zones** (`kit/zones.js`): named piles with declarative visibility —
-  `public / owner / secret / revealed`. `viewForSeat(zones, seat)` masks invisible
-  contents to `null` **while preserving counts** — hidden information is a data
-  transform on the authority side, not renderer etiquette. The duel page and the
-  `view` command in the JSONL protocol both use exactly this function.
-- **The game contract** (`kit/package.js` + `games/<id>/game.json`): a validated
-  manifest — schemaVersion, players range, zone topology, action vocabulary.
-  Unknown schema versions are refused, not half-understood. Ember Duel is now a
-  proper package (`games/ember-duel/`, v2 on zones).
-- **Time travel** (`Session.stateAt(n)`): any journal prefix rebuilt from seed is
-  the full truth — try it at **`dist/scrub/index.html`**: build a match, drag the
-  timeline, flip between seat views and watch hidden information reshape the zones;
-  "Verify replay" runs the determinism proof interactively.
-
-## Interactive kit — logic attached to the props
-
-The library is three layers; behavior never lives inside the SVG files:
-
-```
-Layer 3  engine         kit/engine.js — Game: turns, seeded RNG, action log, dispatch/subscribe
-Layer 2  behavior       kit/*.js — Web Components: <bg-die> <bg-board> <bg-pawn> <bg-deck>
-Layer 1  presentation   everything above — themed SVG art (static, printable, editable)
-```
-
-- **Dice randomness**: `die.roll({ game })` — the value is decided synchronously from the
-  (seeded!) engine, the tumble animation is cosmetic → replays/AI/network can trust numbers.
-- **Pawn movement**: `movement="step1|range2|rangeN|walkN|any"` or a plain
-  `(from, to, ctx) => bool` policy. `walkN` is **terrain-aware pathfinding** (Dijkstra over
-  hexes: hazards cost 2, enemy pawns block, budget = N). Dragging highlights legal cells,
-  illegal drops spring back; `pawn.setMovement(fn)` swaps policy at runtime;
-  `color="red|blue|green|amber|violet|teal|#hex"` tints the meeple via a variable override.
-- **Board**: runtime hex grid in axial coords (odd-q offset), occupancy tracking, terrain
-  costs (`costOf`), `bg-move` events.
-- **Deck**: seeded shuffle/draw over the card art, `bg-draw` / `bg-shuffle` events.
-
-Playground: **`dist/play/index.html`** — opens straight from disk. Dice table, draggable
-pawns, draw cards, type a seed and watch identical replay in the event log, switch all six
-themes live (the same variable-swap trick, applied to components instead of files) — and a
-full mini-game proving every layer together: **Race to the Edge** (two colored pawns spend
-rolled movement points along hazard-costed paths; first to the right column wins; same seed
-replays the same race).
-
-## Session kernel — the specialization layer for board & card games
-
-`kit/session.js` is what a generic game engine never gives you: **rules as data, an
-action journal, and deterministic replay** — the exact properties real board/card games
-need for AI opponents, "watch the replay", dispute resolution, and eventual netplay
-(same seed + same journal ⇒ provably identical final state; enforced by tests, and
-refused for unseeded games — you cannot cheat a fair die into a save file).
-
-```js
-const session = new BGP.Session({ rules: EmberDuel, seed: 'ember-42', players: ['Red','Blue'] });
-session.act({ type: 'play', card: 8 });   // validated; illegal actions throw BEFORE journaling
-session.botTick();                         // rules.bot(state, seat, ctx) -> action
-const record = session.serialize();        // { seed, journal } — a complete match
-BGP.Session.replay(record, EmberDuel);     // identical final state, provably
-```
-
-A shipped example game lives beside the kernel: **`kit/ember-duel.js`** (~60 lines of pure
-data — `initial` / `apply` / `bot` / `winner`, zero DOM knowledge). Play it at
-**`dist/duel/index.html`** — human vs bot or bot vs bot autoplay, hidden hands on the
-tabletop, live action journal, animated replay, export/load of match records.
-
-This is also the honest answer to "use engine X": general-purpose engines (Kaiju, Phaser,
-Unity, godot) provide scenes/physics/rendering — none provide zones, hidden information,
-seeded journals, or replay semantics, because *that* is the board-game specialization.
-We own it in ~100 lines, and it stays portable: the same rules object could drive a native
-renderer someday while the journal remains the source of truth.
-
-```
-npm test        # 15 unit tests for rng/hex/engine (node --test, zero deps)
-npm run kit     # regenerate dist/kit/bgp.js (classic) + bgp.mjs (ESM) + playroom
-```
+- **Play with it** (open from disk, no server): `dist/play/index.html`,
+  `dist/duel/index.html`, `dist/table/index.html`, `dist/scrub/index.html`
+- **Read the architecture**: [docs/engine.md](./docs/engine.md)
+- **Kaiju/Go bridge**: [docs/kaiju-integration.md](./docs/kaiju-integration.md)
 
 ```html
 <script src="kit/bgp.js"></script>            <!-- auto-registers; exposes window.BGP -->
@@ -141,43 +77,9 @@ npm run kit     # regenerate dist/kit/bgp.js (classic) + bgp.mjs (ESM) + playroo
 </script>
 ```
 
-## Tabletop engine — build games, not just props
-
-`kit/table.js` adds the layer that makes this an engine in the Tabletop-Simulator sense
-(2D, object-model-first): `<bg-table>` is a felt surface where **everything is a scriptable
-object** — drag anything anywhere, click to *use* it (flip, roll, draw), wheel-zoom + pan,
-fanned hand bar with **hidden information** (cards show face-up only to the seated owner),
-and the entire table **serializes to one JSON** alongside the seeded engine (rng position
-included — `Game.toJSON`/`fromJSON` resumes a game at the exact random position).
-
-The table contains zero rules. A game is host code: object definitions + hooks.
-The worked example is **`dist/table/index.html` — "Push to 20"** (pure push-your-luck:
-draw → play prop cards (same card twice = bust), die/bag add directly, PASS banks; first
-to 20 wins) in roughly 100 lines of definition, plus a `?auto` scripted replay hook and
-Save/Load snapshot buttons.
-
-```js
-const t = document.querySelector('bg-table');
-t.spawn({ type: 'deck', x: 90, y: 80, state: { count: deck.size } });
-t.spawn({ type: 'die', x: 90, y: 250, state: { faces: 20 } });
-t.hooks = { use(obj) { /* your rules: this is the "Lua" layer */ } };
-t.setView('Red');                       // sit a player: reveals only Red's hand
-localStorage.table = JSON.stringify({ table: t.serialize(), game: game.toJSON() });
-```
-
-Pure-logic modules (all headless-testable): `kit/deck.js` (draw/discard/reshuffle),
-`kit/bag.js` (weighted, with/without replacement), `kit/engine.js` (+snapshot/resume).
-
-**Honesty about scope:** TTS also has 3D rigid-body physics, live multiplayer and a workshop.
-The architecture here is deliberately compatible with all three later — the serializable
-snapshot + event log model is what netcode would sync, the registry is a workshop-shaped
-content pipeline, and physics could be an alternate renderer — but none of that is built.
-What exists is a complete, scriptable, stateful tabletop *engine core* in ~600 lines of
-dependency-free JS.
-
 ## What's in the library
 
-**~500 SVG assets · 6 themes · 83 registry components · 4 print-sheet families.**
+**588 SVG props · 6 themes · 90 registry components · 4 print-sheet families** (24 A4 sheets).
 
 | Category | Props |
 |---|---|
@@ -239,23 +141,24 @@ tokens/
   base.json             # mm presets: card sizes (poker/bridge/tarot/mini), print spec
   themes/*.json         # 6 palettes + fonts → CSS custom properties
 src/                    # EDITABLE TEMPLATES (one per prop)
-  cards/                #   resource, action, character, equipment, card-back (poker 63×88)
-  dice/                 #   d6 isometric + d6 flat net
-  pawns/                #   meeple (primitive-composed — head/arms/base all editable)
-  tokens/               #   currency chip
-  animated/             #   chip-bob, d6-tumble, gem-pulse (see the svg-art-production skill)
+  cards/ dice/ pawns/ tokens/ animated/ boards/
+kit/                    # interactive layer: engine, session kernel, tabletop, Web Components + tests
+games/                  # game packages (game.json manifests beside their rules)
+docs/                   # engine.md (engine narrative) · kaiju-integration.md (Go bridge)
 scripts/
   build.mjs             # pipeline: templates → themed assets → nets → boards → registry → manifest → site
   registry.mjs          # shadcn registry: dist/registry.json + dist/r/*.json (JSX, themeVars prop)
   impose.mjs            # A4 9-up print sheets (style-scoped nested svg instances)
   lib/theme.mjs         # theme loading → CSS var strings
   lib/svg.mjs           # placeholder injection, id namespacing, svgo (optional)
+  lib/a11y.mjs          # role="img" + <title> stamp for every emitted SVG
   lib/boards.mjs        # hex board generator
   lib/polyhedra.mjs     # Platonic solids + hinge unfolding + SAT overlap-checked net search
   lib/gallery.mjs       # self-contained gallery page
   dev/                  # net debugging tools (debug-net, check-d12, zoom-test)
 dist/                   # COMMITTED — the published library
   svg/...  print/...  manifest.json  gallery/index.html
+.github/workflows/      # ci.yml (tests/build/validate) · pages.yml (deploy dist)
 .opencode/skills/
   svg-art-production/   # the reusable skill encoding this pipeline (validator + screenshot scripts)
 ```
@@ -323,8 +226,7 @@ personal preference; nets include fold-dashes for every hinge).
 
 ## Roadmap ideas
 
-- More card sizes (bridge, tarot, mini) — needs one layout pass per template, then it themes free
-- d10/d10% (trapezohedron) nets; more pawn silhouettes (knight, token standees)
-- Board generators: square grid, race track, modular tile edges with connector system
+- More pawn silhouettes and native card layouts as the library grows
+- Board generators: modular tile edges with a connector system
 - A tiny `makeCard({theme, type, data})` JS API + React components generated via SVGR
-- Package exports (`main`/`exports`/`files`) and a tagged release for the kit
+- Publish the tagged package (`v0.2.0`) to npm

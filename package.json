@@ -41,6 +41,7 @@
     "test": "node --test kit/rng.test.mjs kit/hex.test.mjs kit/engine.test.mjs kit/table-logic.test.mjs kit/session.test.mjs kit/session-server.test.mjs kit/package.test.mjs kit/dom-ui.test.mjs",
     "check:svg": "node .opencode/skills/svg-art-production/scripts/check-svg.mjs dist",
     "check:a11y": "node scripts/check-a11y.mjs dist",
+    "check:html": "node scripts/check-html-a11y.mjs kit/play.html kit/table.html kit/duel.html kit/scrub.html",
     "kaiju:mesh": "node scripts/kaiju-mesh.mjs",
     "kaiju:export": "node scripts/kaiju-export.mjs",
     "clean": "node -e \"import('node:fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\""

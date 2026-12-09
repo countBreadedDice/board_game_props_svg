@@ -54,6 +54,7 @@ test('bg-table: a hand is face-up only for its owner', () => {
   t.setView('Blue')
   assert.equal(el.style.display, 'none', 'another seat must not see the card')
   assert.equal(el.innerHTML, '', 'hidden cards must not keep face-up markup in the DOM')
+  assert.equal(el.getAttribute('aria-label'), 'Hidden card')
 
   t.setView(null)
   assert.equal(el.style.display, 'none', 'no seated player means no visible hands')
@@ -130,6 +131,47 @@ test('bg-pawn: setCell occupies the board and movement policy filters targets', 
   pawn.setCell(0, 1)
   assert.equal(occupied.has('0,0'), false, 'moving releases the previous cell')
   assert.equal(occupied.get('0,1'), pawn)
+})
+
+test('bg-table: Enter on a focused piece performs the use hook', () => {
+  const t = mount(BgTable)
+  const used = []
+  t.hooks = { use: (o) => used.push(o.id) }
+  t.spawn({ id: 'deck', type: 'deck', state: { count: 8 } })
+  const el = t._els.get('deck')
+
+  assert.equal(el.getAttribute('role'), 'button')
+  assert.equal(el.tabIndex, 0)
+  assert.match(el.getAttribute('aria-label'), /Deck, 8 cards/)
+
+  el.dispatchEvent({ type: 'keydown', key: 'Enter', preventDefault() {} })
+  assert.deepEqual(used, ['deck'])
+})
+
+test('bg-pawn: arrow keys move to the nearest legal cell', () => {
+  const board = document.createElement('bg-board')
+  const cells = [{ q: 0, r: 0 }, { q: 1, r: 0 }, { q: 1, r: -1 }, { q: 2, r: 0 }]
+  Object.assign(board, {
+    cellList: () => cells,
+    ownerAt: () => null,
+    cssFor: (c) => ({ x: c.q * 10, y: c.r * 10 }),
+    occupy: () => {},
+    release: () => {},
+  })
+  document.body.appendChild(board)
+
+  const pawn = new BgPawn()
+  pawn.setAttribute('movement', 'range2')
+  board.appendChild(pawn)
+  pawn.connectedCallback()
+  pawn.setCell(0, 0)
+
+  const moves = []
+  pawn.addEventListener('bg-move', (e) => moves.push(e.detail))
+  pawn.dispatchEvent({ type: 'keydown', key: 'ArrowRight', preventDefault() {} })
+
+  assert.deepEqual(pawn.cell, { q: 1, r: 0 })
+  assert.deepEqual(moves[0].from, { q: 0, r: 0 })
 })
 
 test('bg-pawn: color attribute becomes a --primary override', () => {

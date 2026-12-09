@@ -20,7 +20,7 @@
   @media (max-width:980px){ main{ grid-template-columns:1fr; } }
   aside { display:flex; flex-direction:column; gap:14px; }
   .panel { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
-  .panel h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); }
+  .panel h2 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); }
   .bank { display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px dashed var(--border); font-size:14px; }
   .bank b { font-variant-numeric:tabular-nums; }
   .bar { height:6px; border-radius:4px; background:var(--border); margin-top:4px; overflow:hidden; }
@@ -29,33 +29,35 @@
   .log { font:12px/1.7 ui-monospace,Consolas,monospace; color:var(--muted); height:210px; overflow:auto; background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
   textarea { font:11px/1.5 ui-monospace,Consolas,monospace; width:100%; border:1px solid var(--border); border-radius:8px; padding:8px; resize:vertical; }
   .hint { color:var(--muted); font-size:12.5px; margin-top:8px; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
 </style>
 </head>
 <body>
 <header>
   <h1>Tabletop Lab · Push to 20</h1>
-  <span class="sub">drag · click to use · wheel to zoom · drag felt to pan</span>
-  <span class="seg" id="seats"><button data-seat="Red">Sit Red</button><button data-seat="Blue">Sit Blue</button></span>
+  <span class="sub" id="howto">drag · click to use · wheel to zoom · drag felt to pan · keyboard: Tab to a piece, Enter to use</span>
+  <span class="seg" id="seats"><button data-seat="Red" aria-pressed="true">Sit Red</button><button data-seat="Blue" aria-pressed="false">Sit Blue</button></span>
   <button class="act" id="reset">Reset</button>
 </header>
 
 <main>
-  <bg-table id="t" height="560"></bg-table>
+  <bg-table id="t" height="560" role="region" aria-label="Push to 20 game table" aria-describedby="howto"></bg-table>
   <aside>
     <div class="panel">
-      <h3>Score — first bank of 20 wins</h3>
-      <div id="banks"></div>
-      <div id="winner"></div>
+      <h2>Score — first bank of 20 wins</h2>
+      <div id="banks" aria-live="polite"></div>
+      <div id="winner" role="status"></div>
       <div class="hint">Same prop card twice in one turn = <b>bust</b> (bank resets).
         PASS banks your points. Playing a die/bag adds directly.</div>
     </div>
     <div class="panel">
-      <h3>Event log</h3>
-      <div class="log" id="log"></div>
+      <h2>Event log</h2>
+      <div class="log" id="log" role="log" aria-label="Event log"></div>
     </div>
     <div class="panel">
-      <h3>Snapshot (save / load)</h3>
-      <textarea id="json" rows="6" placeholder="Save → copy this. Load → paste a snapshot here."></textarea>
+      <h2>Snapshot (save / load)</h2>
+      <textarea id="json" rows="6" aria-label="Snapshot JSON" placeholder="Save → copy this. Load → paste a snapshot here."></textarea>
       <div style="display:flex;gap:8px;margin-top:8px">
         <button class="act" id="save">Save snapshot</button>
         <button class="act" id="load">Load snapshot</button>
@@ -177,7 +179,11 @@
   function seat(p) { t.setView(p); render(); }
   document.getElementById('seats').addEventListener('click', function (e) {
     var b = e.target.closest('[data-seat]'); if (!b) return;
-    document.querySelectorAll('#seats button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    document.querySelectorAll('#seats button').forEach(function (x) {
+      var on = x === b;
+      x.classList.toggle('on', on);
+      x.setAttribute('aria-pressed', String(on));
+    });
     seat(b.dataset.seat);
   });
   document.querySelector('[data-seat=Red]').classList.add('on');

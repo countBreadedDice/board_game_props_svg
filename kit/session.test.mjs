@@ -4,6 +4,14 @@ import { Session } from './session.js';
 import { EmberDuel } from './ember-duel.js';
 import { viewForSeat, zoneMove } from './zones.js';
 
+/** Tiny rules fixture: every action advances a counter and consumes one RNG
+ *  draw, so replay correctness covers both state and the rng position. */
+const Counter = {
+  name: 'counter',
+  initial: ({ game }) => ({ n: 0, noise: game.random() }),
+  apply: (action, state, { game }) => ({ n: state.n + 1, noise: game.random(), last: action.v }),
+};
+
 test('bot vs bot reaches a winner', () => {
   const s = new Session({ name: 'ember', rules: EmberDuel, seed: 'duel-42' });
   s.runBots();
@@ -65,4 +73,42 @@ test('serialize round-trips through JSON', () => {
   const wire = JSON.parse(JSON.stringify(s.serialize()));
   const r = Session.replay(wire, EmberDuel);
   assert.deepEqual(r.state, s.state);
+});
+
+test('stateAt: checkpointed scrubbing matches a full replay (state and rng)', () => {
+  const s = new Session({ name: 'counter', rules: Counter, seed: 'scrub' });
+  for (let i = 0; i < 60; i++) s.act({ v: i });
+  assert.ok(s._checkpoints.has(0) && s._checkpoints.has(25) && s._checkpoints.has(50), 'checkpoints every 25 actions');
+
+  for (const n of [0, 1, 24, 25, 26, 49, 50, 60, 999]) {
+    const at = s.stateAt(n);
+    const full = Session.replay(
+      { name: 'counter', seed: 'scrub', players: s.players, journal: s.journal.slice(0, Math.min(n, 60)) },
+      Counter,
+    );
+    assert.deepEqual(at.state, full.state, `state at ${n}`);
+    assert.deepEqual(at.game.toJSON(), full.game.toJSON(), `rng position at ${n}`);
+  }
+});
+
+test('stateAt: a resumed session continues identically to the original', () => {
+  const s = new Session({ name: 'counter', rules: Counter, seed: 'continue' });
+  for (let i = 0; i < 40; i++) s.act({ v: i });
+  const resumed = s.stateAt(30); // resumes from the checkpoint at 25, replays 5
+  const full = Session.replay({ name: 'counter', seed: 'continue', players: s.players, journal: s.journal.slice(0, 30) }, Counter);
+
+  resumed.act({ v: 'x' });
+  full.act({ v: 'x' });
+  assert.deepEqual(resumed.state, full.state);
+  assert.equal(resumed.game.randomCalls, full.game.randomCalls);
+});
+
+test('stateAt: unseeded sessions cannot time-travel', () => {
+  assert.throws(() => new Session({ rules: Counter }).stateAt(0), /seeded/);
+});
+
+test('checkpoints are a cache, never part of the match record', () => {
+  const s = new Session({ name: 'counter', rules: Counter, seed: 'record' });
+  for (let i = 0; i < 30; i++) s.act({ v: i });
+  assert.deepEqual(Object.keys(s.serialize()).sort(), ['journal', 'name', 'players', 'rules', 'schemaVersion', 'seed']);
 });

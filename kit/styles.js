@@ -65,6 +65,17 @@ bg-table .bgp-handbar { display:flex; justify-content:center; align-items:flex-e
 bg-table .bgp-handbar:empty { display:none; }
 bg-table .bgp-piece.in-hand { cursor:pointer; }
 bg-table .bgp-piece.in-hand svg { filter:drop-shadow(0 4px 9px rgba(0,0,0,.45)); }
+
+/* Keyboard focus is always visible, on any background. */
+bg-die:focus-visible, bg-pawn:focus-visible, bg-deck:focus-visible,
+bg-table .bgp-piece:focus-visible, bg-table .bgp-viewport:focus-visible {
+  outline: 3px solid #7c3aed; outline-offset: 3px; border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  bg-die.rolling > svg, bg-die .bgp-readout { animation: none; }
+  bg-pawn, bg-deck .bgp-card { transition: none; }
+}
 `;
 
 export function injectKitStyles(doc) {

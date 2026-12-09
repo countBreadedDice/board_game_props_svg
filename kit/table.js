@@ -158,7 +158,15 @@ export class BgTable extends HTMLElement {
     const el = document.createElement('div');
     el.className = 'bgp-piece';
     el.dataset.id = obj.id;
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
     el.addEventListener('pointerdown', (e) => this._pieceDrag(e, obj, el));
+    // keyboard twin of "click = use": Enter/Space perform the same hook
+    el.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      if (this.hooks.use) this.hooks.use(obj, this);
+    });
     this._els.set(obj.id, el);
     this._paint(obj);
   }
@@ -223,9 +231,28 @@ export class BgTable extends HTMLElement {
     return null;
   }
 
+  /** Accessible name for a piece; hidden cards never leak their contents. */
+  _labelFor(obj) {
+    const st = obj.state;
+    if (obj.type === 'card' && st.inHand && obj.owner !== this.view) return 'Hidden card';
+    switch (obj.type) {
+      case 'card': {
+        const what = `Card ${st.prop || ''}${st.faceUp ? (st.value != null ? ` ${st.value}` : '') : ' (face down)'}`.trim();
+        return st.inHand && obj.owner ? `${what} in ${obj.owner}'s hand` : what;
+      }
+      case 'deck': return `Deck${st.count != null ? `, ${st.count} cards` : ''}`;
+      case 'die': return `Die d${st.faces || 6}${st.value != null ? ` showing ${st.value}` : ''}`;
+      case 'bag': return `Bag${st.count != null ? `, ${st.count}` : ''}`;
+      case 'token': return `Token ${st.label || st.art || ''}`.trim();
+      case 'board': return 'Game board';
+      default: return obj.type;
+    }
+  }
+
   _paint(obj) {
     const el = this._els.get(obj.id);
     if (!el) return;
+    el.setAttribute('aria-label', this._labelFor(obj));
     const [w, h] = SIZES[obj.type] || SIZES.token;
     el.style.width = `${w}px`;
     if (obj.type !== 'die') el.style.height = '';

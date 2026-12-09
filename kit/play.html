@@ -28,6 +28,8 @@
   .pill { font-size:12px; border:1px solid var(--border); border-radius:99px; padding:2px 10px; color:var(--muted); }
   .pill b { color:var(--fg); }
   #turn { font-weight:600; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
 </style>
 </head>
 <body>
@@ -45,17 +47,17 @@
     <div class="dice" id="dice"></div>
     <div class="row">
       <button id="rollall" class="primary">Roll all</button>
-      <span class="pill" id="lastroll">—</span>
+      <span class="pill" id="lastroll" aria-live="polite">—</span>
     </div>
   </section>
 
   <section>
     <h2>Board & pawns</h2>
     <p class="sub">Drag a pawn: legal cells light up (movement policy × occupancy); illegal drops spring back.</p>
-    <div class="boardwrap"><bg-board cols="7" rows="6" radius="30"></bg-board></div>
-    <div class="row" style="align-items:flex-start"><bg-deck copies="3"></bg-deck></div>
+    <div class="boardwrap"><bg-board cols="7" rows="6" radius="30" role="group" aria-label="Demo board with two draggable pawns"></bg-board></div>
+    <div class="row" style="align-items:flex-start"><bg-deck copies="3" role="group" aria-label="Card deck"></bg-deck></div>
     <div class="row">
-      <span class="pill">Turn: <b id="turn">—</b></span>
+      <span class="pill">Turn: <b id="turn" aria-live="polite">—</b></span>
       <button id="endturn">End turn</button>
       <button id="shuffle">Shuffle deck</button>
       <button id="draw">Draw</button>
@@ -67,17 +69,17 @@
     <h2>Race to the edge</h2>
     <p class="sub">Full kit integration: click the d6 to spend a turn, path-walk exactly that cost (hazard cells cost 2, pawns block the way), first pawn to the right edge wins. Same seed replays the same rolls.</p>
     <div class="row">
-      <bg-die id="racedie" faces="6" style="width:74px; cursor:pointer"></bg-die>
-      <span class="pill" id="racestatus">…</span>
-      <span class="pill" id="racewin" hidden></span>
+      <bg-die id="racedie" faces="6" role="button" tabindex="0" aria-label="Roll d6 and start your turn" style="width:74px; cursor:pointer"></bg-die>
+      <span class="pill" id="racestatus" aria-live="polite">…</span>
+      <span class="pill" id="racewin" role="status" hidden></span>
       <button id="racenew">Restart race</button>
     </div>
-    <div style="margin-top:12px"><bg-board id="race" cols="9" rows="5" radius="28"></bg-board></div>
+    <div style="margin-top:12px"><bg-board id="race" cols="9" rows="5" radius="28" role="group" aria-label="Race board"></bg-board></div>
   </section>
 
   <section>
     <h2>Event log <span class="pill" id="logcount"></span></h2>
-    <div class="log" id="log"></div>
+    <div class="log" id="log" role="log" aria-label="Event log"></div>
     <p class="sub" style="margin-top:10px">bg-roll · bg-move · bg-move-rejected · bg-draw · bg-shuffle — plain DOM events; the engine keeps the authoritative, replayable record.</p>
   </section>
 </main>
@@ -92,7 +94,12 @@
   [4, 6, 8, 12, 20].forEach(function (f) {
     var cell = document.createElement('div'); cell.className = 'diecell';
     var d = document.createElement('bg-die'); d.setAttribute('faces', f); d.style.width = '84px';
+    d.setAttribute('role', 'button'); d.setAttribute('tabindex', '0');
+    d.setAttribute('aria-label', 'Roll d' + f);
     d.addEventListener('click', function () { rollOne(d); });
+    d.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); rollOne(d); }
+    });
     var s = document.createElement('small'); s.textContent = 'd' + f;
     cell.appendChild(d); cell.appendChild(s); diceWrap.appendChild(cell);
   });
@@ -245,6 +252,9 @@
   }
 
   racedie.addEventListener('click', raceTurn);
+  racedie.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); raceTurn(); }
+  });
 
   document.addEventListener('bg-move', function (e) {
     if (race.over || !e.target.closest || !e.target.closest('#race')) return;

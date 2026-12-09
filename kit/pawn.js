@@ -19,9 +19,13 @@ export class BgPawn extends HTMLElement {
   connectedCallback() {
     if (!this.innerHTML.trim()) this.innerHTML = ART['meeple'] || '';
     this.classList.add('bgp-pawn');
+    this.tabIndex = 0;
+    this.setAttribute('role', 'button');
     if (!this.cell) this.cell = { q: 0, r: 0 };
     this.paint();
     this._bindDrag();
+    this._bindKeys();
+    this._updateAria();
     requestAnimationFrame(() => this.place());
   }
 
@@ -55,6 +59,53 @@ export class BgPawn extends HTMLElement {
     this._key = `${q},${r}`;
     b.occupy(this.cell, this);
     this.place();
+    this._updateAria();
+  }
+
+  _updateAria() {
+    if (this.cell) this.setAttribute('aria-label', `Pawn at ${this.cell.q},${this.cell.r}`);
+  }
+
+  /** Keyboard twin of dragging: arrows move to the best legal cell in that
+   *  screen direction, Enter/Space takes the first legal target. */
+  _bindKeys() {
+    if (this._keysBound) return;
+    this._keysBound = true;
+    const DIRS = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] };
+    this.addEventListener('keydown', (e) => {
+      if (this._locked || !this.board) return;
+      if (DIRS[e.key]) {
+        e.preventDefault();
+        const target = this._targetIn(DIRS[e.key]);
+        if (target) this._moveTo(target);
+      } else if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const targets = this.legalTargets();
+        if (targets.length) this._moveTo(targets[0]);
+      }
+    });
+  }
+
+  _targetIn([dx, dy]) {
+    const b = this.board;
+    const from = b.cssFor ? b.cssFor(this.cell) : { x: 0, y: 0 };
+    let best = null, bestDist = Infinity;
+    for (const c of this.legalTargets()) {
+      const p = b.cssFor ? b.cssFor(c) : { x: c.q, y: c.r };
+      const vx = p.x - from.x, vy = p.y - from.y;
+      const dist = Math.hypot(vx, vy);
+      const aligned = dist ? (vx * dx + vy * dy) / dist : 0; // projection onto the pressed direction
+      if (aligned > 0.3 && dist < bestDist) { bestDist = dist; best = c; }
+    }
+    return best;
+  }
+
+  _moveTo(target) {
+    const from = { ...this.cell };
+    this.setCell(target.q, target.r);
+    this.dispatchEvent(new CustomEvent('bg-move', {
+      bubbles: true, composed: true, detail: { from, to: target },
+    }));
   }
 
   dispose() {
