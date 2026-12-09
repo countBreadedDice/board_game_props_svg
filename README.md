@@ -18,6 +18,18 @@ props, sidebar docs (Theming, Registry), every asset in themed tiles with *Copy 
 install* actions, a **live re-theme switcher** (one attribute swap restyles all 108 inline previews —
 the architecture demonstrating itself), motion toggle, dark mode, and search. No server needed.
 
+## Use as a package
+
+`package.json` exposes the built artifacts to bundlers and asset pipelines:
+
+```js
+import { registerAll, Game } from 'board-game-props'   // → dist/kit/bgp.mjs (ESM)
+```
+
+- `board-game-props/bgp.js` — the classic IIFE build (`window.BGP`, works from `file://`)
+- `board-game-props/svg/<category>/<asset>.svg` — any generated prop, e.g. `svg/tokens/chip--minimal.svg`
+- `board-game-props/registry.json`, `board-game-props/manifest.json` — catalog + shadcn registry
+
 ## Install with shadcn
 
 `npm run build` also emits a **shadcn-compatible component registry** (`dist/registry.json` +

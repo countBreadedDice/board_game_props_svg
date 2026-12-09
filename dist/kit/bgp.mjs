@@ -3950,7 +3950,7 @@ class BgTable extends HTMLElement {
       }
     }
 
-    if (secret) return; // never paint face-up content of hidden cards
+    if (secret) { el.innerHTML = ''; return; } // never keep face-up content in a hidden card's DOM
 
     const badge = this._badgeFor(obj);
     el.innerHTML = this._artFor(obj) + (badge ? `<span class="bgp-badge">${String(badge)}</span>` : '');
