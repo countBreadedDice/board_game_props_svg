@@ -236,6 +236,26 @@ writeFileSync(
 )
 generateRegistry(DIST, manifest)
 buildGallery(DIST, manifest, themes)
+
+// GitHub Pages serves dist/ at the site root; send visitors to the gallery.
+writeFileSync(join(DIST, 'index.html'), `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Board Game Props</title>
+<meta http-equiv="refresh" content="0; url=gallery/index.html"/>
+<link rel="canonical" href="gallery/index.html"/>
+<style>body { font: 15px/1.5 system-ui, sans-serif; margin: 40px; text-align: center; }</style>
+</head>
+<body>
+<main>
+<h1>Board Game Props</h1>
+<p>Taking you to the <a href="gallery/index.html">gallery</a>…</p>
+</main>
+</body>
+</html>
+`)
 generateKit()
 
 console.log(`\n  Board Game Props build`)
