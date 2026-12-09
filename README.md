@@ -9,6 +9,7 @@ npm run build      # generate dist/svg + gallery
 npm run impose     # generate dist/print A4 sheets + refresh gallery
 npm run sheets     # both in one go
 npm test           # logic + DOM-layer unit tests
+npm run new:game -- my-game  # scaffold a ruleset + manifest + tests
 npm run check:svg  # validate every emitted SVG (after a build)
 npm run check:a11y # every emitted SVG has role="img" + <title>
 npm run check:html # static a11y audit of the demo pages
@@ -28,6 +29,7 @@ import { registerAll, Game } from 'board-game-props'   // → dist/kit/bgp.mjs (
 ```
 
 - `board-game-props/bgp.js` — the classic IIFE build (`window.BGP`, works from `file://`)
+- `board-game-props/headless` — pure engine/rules layer (Node-importable, no DOM)
 - `board-game-props/svg/<category>/<asset>.svg` — any generated prop, e.g. `svg/tokens/chip--minimal.svg`
 - `board-game-props/registry.json`, `board-game-props/manifest.json` — catalog + shadcn registry
 
@@ -63,8 +65,10 @@ session kernel with rules-as-data + deterministic replay, and a scriptable table
 hidden information.
 
 - **Play with it** (open from disk, no server): `dist/play/index.html`,
-  `dist/duel/index.html`, `dist/table/index.html`, `dist/scrub/index.html`
+  `dist/duel/index.html`, `dist/table/index.html`, `dist/scrub/index.html`,
+  `dist/rules/index.html` (create + test rulesets)
 - **Read the architecture**: [docs/engine.md](./docs/engine.md)
+- **Author a ruleset**: [docs/rulesets.md](./docs/rulesets.md)
 - **Kaiju/Go bridge**: [docs/kaiju-integration.md](./docs/kaiju-integration.md)
 
 ```html

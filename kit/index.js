@@ -33,6 +33,8 @@ export function setThemeAll(themeId, root) {
 }
 
 export { THEMES };
+export { defineRules, defineGame, rulesChecklist, actionTable } from './ruleset.js';
+export { runRulesetTests, assertRuleset, formatRulesetReport } from './rules-test.js';
 
 if (typeof customElements !== 'undefined' && typeof window !== 'undefined') {
   registerAll();

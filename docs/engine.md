@@ -56,6 +56,13 @@ data — `initial` / `apply` / `bot` / `winner`, zero DOM knowledge). Play it at
 **`dist/duel/index.html`** — human vs bot or bot vs bot autoplay, hidden hands on the
 tabletop, live action journal, animated replay, export/load of match records.
 
+Rulesets are authored and tested with a dedicated contract: `defineRules` / `defineGame`
+validate the shape, `rulesChecklist` cross-checks the manifest and zone topology,
+`actionTable` builds a validating dispatcher, and `runRulesetTests` / `assertRuleset`
+prove termination, determinism and replay for any rules object. See
+[rulesets.md](./rulesets.md), try **`dist/rules/index.html`**, or scaffold a package with
+`npm run new:game -- my-game`.
+
 ### Zones, contracts, time travel
 
 - **Zones** (`kit/zones.js`): named piles with declarative visibility —
@@ -135,5 +142,6 @@ dependency-free JS.
 
 ```
 npm test        # logic + DOM-layer suite (node --test, zero deps)
+npm run new:game -- my-game  # scaffold a ruleset + manifest + tests
 npm run kit     # regenerate dist/kit/bgp.js (classic) + bgp.mjs (ESM) + playroom
 ```

@@ -18,7 +18,7 @@ const DIST = join(ROOT, 'dist')
 
 const BUNDLE_ORDER = [
   'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/zones.js', 'kit/deck.js', 'kit/bag.js',
-  'kit/session.js', 'kit/ember-duel.js', 'kit/package.js', 'kit/art.js',
+  'kit/session.js', 'kit/ember-duel.js', 'kit/package.js', 'kit/ruleset.js', 'kit/rules-test.js', 'kit/art.js',
   'kit/styles.js', 'kit/die.js', 'kit/board.js', 'kit/pawn.js', 'kit/deck-ui.js',
   'kit/table.js', 'kit/index.js',
 ]
@@ -33,6 +33,8 @@ const PUBLIC_NAMES = [
   'zonesInit', 'zoneItems', 'zoneCount', 'zoneGet', 'zoneSet', 'zoneVisibleTo',
   'zoneMove', 'zoneShuffle', 'zoneDeal', 'viewForSeat',
   'loadManifest', 'manifestRegistry', 'GAME_MANIFESTS',
+  'defineRules', 'defineGame', 'rulesChecklist', 'actionTable',
+  'runRulesetTests', 'assertRuleset', 'formatRulesetReport',
   'BgDie', 'BgBoard', 'BgPawn', 'BgDeck', 'BgTable',
   'registerDie', 'registerBoard', 'registerPawn', 'registerDeck', 'registerTable',
   'registerAll', 'setThemeAll', 'version',
@@ -111,25 +113,52 @@ export function applyTheme(host, overrides) {
   writeFileSync(join(ROOT, 'kit', 'art.js'), artSrc)
 
   // ---- 2/3. bundles --------------------------------------------------------
-  const sources = BUNDLE_ORDER.map((f) => {
-    const p = join(ROOT, f)
-    if (!existsSync(p)) throw new Error(`kit: missing ${f}`)
-    return `/* ── ${f} ── */\n` + readFileSync(p, 'utf8')
-  })
-  const joined = sources.join('\n\n')
-  const stripImports = joined.replace(/^\s*import\s[^\n]*$/gm, '')
-  const noExports = stripImports.replace(/^(\s*)export\s+(default\s+)?/gm, '$1')
-  // existence check for every public name
-  for (const name of PUBLIC_NAMES) {
-    const re = new RegExp(`(^|\\n)(?:export\\s+)?(?:async\\s+)?(?:class|function|const|let|var)\\s+${name}\\b`)
-    if (!re.test(joined)) throw new Error(`kit: public name "${name}" not found in sources`)
+  // Pure logic only: importable in Node (no HTMLElement at load time).
+  const HEADLESS_ORDER = [
+    'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/zones.js', 'kit/deck.js', 'kit/bag.js',
+    'kit/session.js', 'kit/ember-duel.js', 'kit/package.js', 'kit/ruleset.js', 'kit/rules-test.js',
+  ]
+  const HEADLESS_NAMES = [
+    'Game', 'makeRng', 'randInt', 'shuffle', 'sfc32', 'hashSeed',
+    'HEX_DIRECTIONS', 'hexKey', 'hexEq', 'hexAdd', 'hexDistance', 'hexNeighbor', 'hexNeighbors',
+    'hexRange', 'hexToPixel', 'pixelToHex', 'hexRound', 'hexPath', 'MOVEMENTS', 'resolveMovement',
+    'Deck', 'Bag', 'Session', 'EmberDuel',
+    'zonesInit', 'zoneItems', 'zoneCount', 'zoneGet', 'zoneSet', 'zoneVisibleTo',
+    'zoneMove', 'zoneShuffle', 'zoneDeal', 'viewForSeat',
+    'loadManifest', 'manifestRegistry',
+    'defineRules', 'defineGame', 'rulesChecklist', 'actionTable',
+    'runRulesetTests', 'assertRuleset', 'formatRulesetReport',
+  ]
+
+  const bundle = (order, names) => {
+    const sources = order.map((f) => {
+      const p = join(ROOT, f)
+      if (!existsSync(p)) throw new Error(`kit: missing ${f}`)
+      return `/* ── ${f} ── */\n` + readFileSync(p, 'utf8')
+    })
+    const joined = sources.join('\n\n')
+    const stripImports = joined
+      .replace(/^\s*import\s[^\n]*$/gm, '')
+      .replace(/^\s*export\s+(?:\*|\{[^}]*\})\s+from\s+[^\n]*$/gm, '') // re-exports have no place in the bundle
+    const noExports = stripImports.replace(/^(\s*)export\s+(default\s+)?/gm, '$1')
+    // existence check for every public name
+    for (const name of names) {
+      const re = new RegExp(`(^|\\n)(?:export\\s+)?(?:async\\s+)?(?:class|function|const|let|var)\\s+${name}\\b`)
+      if (!re.test(joined)) throw new Error(`kit: public name "${name}" not found in sources`)
+    }
+    return noExports
   }
+
+  const fullBundle = bundle(BUNDLE_ORDER, PUBLIC_NAMES)
+  const headlessBundle = bundle(HEADLESS_ORDER, HEADLESS_NAMES)
 
   mkdirSync(join(DIST, 'kit'), { recursive: true })
   writeFileSync(join(DIST, 'kit', 'bgp.js'),
-    `(function () {\n"use strict";\n${noExports}\n\nwindow.BGP = { ${PUBLIC_NAMES.join(', ')} };\n})();\n`)
+    `(function () {\n"use strict";\n${fullBundle}\n\nwindow.BGP = { ${PUBLIC_NAMES.join(', ')} };\n})();\n`)
   writeFileSync(join(DIST, 'kit', 'bgp.mjs'),
-    `${noExports}\n\nexport { ${PUBLIC_NAMES.join(', ')} };\n`)
+    `${fullBundle}\n\nexport { ${PUBLIC_NAMES.join(', ')} };\n`)
+  writeFileSync(join(DIST, 'kit', 'bgp-headless.mjs'),
+    `${headlessBundle}\n\nexport { ${HEADLESS_NAMES.join(', ')} };\n`)
 
   // ---- 4. demo pages -------------------------------------------------------
   mkdirSync(join(DIST, 'play'), { recursive: true })
@@ -140,6 +169,8 @@ export function applyTheme(host, overrides) {
   writeFileSync(join(DIST, 'duel', 'index.html'), readFileSync(join(ROOT, 'kit', 'duel.html'), 'utf8'))
   mkdirSync(join(DIST, 'scrub'), { recursive: true })
   writeFileSync(join(DIST, 'scrub', 'index.html'), readFileSync(join(ROOT, 'kit', 'scrub.html'), 'utf8'))
+  mkdirSync(join(DIST, 'rules'), { recursive: true })
+  writeFileSync(join(DIST, 'rules', 'index.html'), readFileSync(join(ROOT, 'kit', 'rules.html'), 'utf8'))
 
   console.log(`  kit           : ${Object.keys(art).length} art entries → bgp.js + bgp.mjs → play/ + table/ demos`)
 }

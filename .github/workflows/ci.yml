@@ -31,3 +31,4 @@ jobs:
       - run: npm run check:svg
       - run: npm run check:a11y
       - run: npm run check:html
+      - run: npm run check:kit

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Rules Lab — create and test rulesets</title>
+<style>
+  :root { --bg:#fafafa; --panel:#fff; --border:#e4e4e7; --fg:#18181b; --muted:#71717a; --accent:#7c3aed; --ok:#15803d; --bad:#b91c1c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.55 ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+  header { border-bottom:1px solid var(--border); background:var(--panel); padding:14px 24px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0 auto 0 0; letter-spacing:-.01em; }
+  .pill { font-size:12px; border:1px solid var(--border); border-radius:99px; padding:2px 10px; color:var(--muted); }
+  main { max-width:1120px; margin:26px auto 70px; padding:0 24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:22px; align-items:start; }
+  section { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; }
+  section h2 { margin:0 0 4px; font-size:15px; letter-spacing:-.01em; }
+  section h3 { margin:16px 0 6px; font-size:12px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); }
+  .sub, .hint { margin:0 0 12px; color:var(--muted); font-size:13px; }
+  label { display:flex; gap:8px; align-items:center; font-size:13px; margin:0 0 10px; flex-wrap:wrap; }
+  input, select, button { font:inherit; font-size:13px; padding:6px 10px; border:1px solid var(--border); border-radius:8px; background:var(--panel); color:var(--fg); }
+  input[type=number] { width:88px; }
+  button { cursor:pointer; } button:hover { border-color:var(--muted); }
+  button.primary { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+  form { margin:0; }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; margin:10px 0 0; font-size:13px; }
+  dt { color:var(--muted); } dd { margin:0; font-weight:600; }
+  ul.checklist { list-style:none; margin:0; padding:0; font-size:13px; }
+  ul.checklist li { padding:4px 0; border-bottom:1px dashed var(--border); }
+  ul.checklist li:last-child { border:0; }
+  .ok { color:var(--ok); font-weight:700; } .bad { color:var(--bad); font-weight:700; }
+  ol.results { margin:0; padding-left:0; list-style:none; font-size:13px; max-height:260px; overflow:auto; }
+  ol.results li { padding:4px 0; border-bottom:1px dashed var(--border); }
+  pre.report, pre.code { font:12px/1.6 ui-monospace,Consolas,monospace; background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:10px; overflow:auto; white-space:pre-wrap; }
+  pre.report { max-height:280px; }
+  #summary { font-weight:700; margin:12px 0 6px; }
+  #summary.pass { color:var(--ok); } #summary.fail { color:var(--bad); }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rules Lab <span class="pill">author · inspect · test</span></h1>
+  <label>Ruleset <select id="ruleset"></select></label>
+</header>
+
+<main>
+  <section aria-labelledby="create-h">
+    <h2 id="create-h">Create a ruleset</h2>
+    <p class="sub">Start from the race template: roll a die, first to the target score wins.
+      Created rulesets live in this page session.</p>
+    <form id="create">
+      <label>Name <input id="name" value="my-race" required/></label>
+      <label>Target score <input id="target" type="number" min="5" max="100" value="12"/></label>
+      <label>Die faces <input id="faces" type="number" min="2" max="20" value="6"/></label>
+      <button type="submit" class="primary">Create ruleset</button>
+    </form>
+    <p class="hint" id="create-note" role="status"></p>
+  </section>
+
+  <section aria-labelledby="inspect-h">
+    <h2 id="inspect-h">Inspect</h2>
+    <dl id="meta"></dl>
+    <h3>Contract</h3>
+    <ul class="checklist" id="checklist"></ul>
+  </section>
+
+  <section aria-labelledby="test-h">
+    <h2 id="test-h">Test</h2>
+    <form id="run">
+      <label>Seed prefix <input id="seed" value="rules-lab"/></label>
+      <label>Seeds <input id="seeds" type="number" min="1" max="20" value="3"/></label>
+      <label>Max steps <input id="maxsteps" type="number" min="10" max="2000" value="200"/></label>
+      <button type="submit" class="primary">Run test suite</button>
+    </form>
+    <div id="summary" role="status" aria-live="polite"></div>
+    <ol class="results" id="results"></ol>
+    <pre class="report" id="report" aria-label="Test report"></pre>
+  </section>
+
+  <section aria-labelledby="starter-h">
+    <h2 id="starter-h">Starter rules</h2>
+    <p class="sub">Copy this into a rules module, or scaffold a package with
+      <code>npm run new:game</code>.</p>
+    <pre class="code" id="starter"></pre>
+    <button id="copy">Copy starter</button>
+    <span class="hint" id="copied" role="status"></span>
+  </section>
+</main>
+
+<script src="../kit/bgp.js"></script>
+<script>
+(function () {
+  var esc = function (s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  };
+  var RULESETS = new Map();
+  var seq = 0;
+  var sel = document.getElementById('ruleset');
+
+  function addRuleset(entry) {
+    var id = entry.rules.name;
+    while (RULESETS.has(id)) id = entry.rules.name + '-' + (++seq);
+    RULESETS.set(id, entry);
+    var o = document.createElement('option');
+    o.value = id; o.textContent = id + (entry.source === 'built-in' ? ' (built-in)' : '');
+    sel.appendChild(o);
+    return id;
+  }
+
+  addRuleset({ rules: BGP.EmberDuel, source: 'built-in', manifest: (BGP.GAME_MANIFESTS || {})['ember-duel'] || null });
+
+  function current() { return RULESETS.get(sel.value); }
+
+  function renderMeta() {
+    var e = current();
+    if (!e) return;
+    var r = e.rules;
+    document.getElementById('meta').innerHTML =
+      '<dt>name</dt><dd>' + esc(r.name) + '</dd>' +
+      '<dt>source</dt><dd>' + esc(e.source) + '</dd>' +
+      '<dt>seats</dt><dd>' + esc(r.seats || 'from manifest') + '</dd>' +
+      '<dt>bot</dt><dd>' + (r.bot ? 'yes' : 'no') + '</dd>' +
+      '<dt>winner</dt><dd>' + (r.winner ? 'yes' : 'no') + '</dd>' +
+      (e.manifest ? '<dt>manifest</dt><dd>' + esc(e.manifest.title + ' v' + e.manifest.version) + '</dd>' : '');
+  }
+
+  function renderChecklist() {
+    var e = current();
+    if (!e) return;
+    var list = BGP.rulesChecklist(e.manifest ? { manifest: e.manifest, rules: e.rules } : { rules: e.rules });
+    document.getElementById('checklist').innerHTML = list.map(function (c) {
+      return '<li><span class="' + (c.ok ? 'ok' : 'bad') + '">' + (c.ok ? '✓' : '✗') + '</span> ' +
+        esc(c.id) + (c.detail ? ' — ' + esc(c.detail) : '') + '</li>';
+    }).join('');
+  }
+
+  function starter(rules) {
+    return [
+      "import { defineRules } from './ruleset.js';",
+      '',
+      'export const rules = defineRules({',
+      "  name: '" + rules.name + "',",
+      '  seats: 2,',
+      '  initial(ctx) {',
+      '    return { score: [0, 0], winner: null };',
+      '  },',
+      '  apply(action, state, ctx) {',
+      '    const s = structuredClone(state);',
+      "    if (action.type !== 'roll') throw new Error('unknown action: ' + action.type);",
+      '    s.score[action.seat] += 1 + Math.floor(ctx.random() * 6);',
+      '    if (s.score[action.seat] >= 12) s.winner = action.seat;',
+      '    else ctx.game.endTurn();',
+      '    return s;',
+      '  },',
+      "  bot() { return { type: 'roll' }; },",
+      '  winner(state) { return state.winner; },',
+      '});',
+    ].join('\n');
+  }
+
+  function renderAll() {
+    renderMeta();
+    renderChecklist();
+    var e = current();
+    if (e) document.getElementById('starter').textContent = starter(e.rules);
+  }
+
+  sel.addEventListener('change', renderAll);
+
+  document.getElementById('create').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var target = Number(document.getElementById('target').value) || 12;
+    var faces = Number(document.getElementById('faces').value) || 6;
+    var note = document.getElementById('create-note');
+    try {
+      var rules = BGP.defineRules({
+        name: name,
+        seats: 2,
+        initial: function () { return { score: [0, 0], winner: null, last: null }; },
+        apply: function (action, state, ctx) {
+          var s = structuredClone(state);
+          if (s.winner != null) throw new Error('match already won');
+          if (action.type !== 'roll') throw new Error('unknown action: ' + action.type);
+          var seat = action.seat;
+          var v = 1 + Math.floor(ctx.random() * faces);
+          s.score[seat] += v;
+          s.last = { seat: seat, value: v };
+          if (s.score[seat] >= target) s.winner = seat;
+          else ctx.game.endTurn();
+          return s;
+        },
+        bot: function () { return { type: 'roll' }; },
+        winner: function (state) { return state.winner; },
+      });
+      var id = addRuleset({ rules: rules, source: 'created', manifest: null });
+      sel.value = id;
+      note.textContent = 'Created "' + id + '" — target ' + target + ', d' + faces + '.';
+      renderAll();
+    } catch (err) {
+      note.textContent = 'Could not create: ' + err.message;
+    }
+  });
+
+  document.getElementById('run').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var e = current();
+    if (!e) return;
+    var prefix = document.getElementById('seed').value.trim() || 'rules-lab';
+    var count = Math.max(1, Math.min(20, Number(document.getElementById('seeds').value) || 3));
+    var maxSteps = Math.max(10, Number(document.getElementById('maxsteps').value) || 200);
+    var seeds = [];
+    for (var i = 0; i < count; i++) seeds.push(prefix + '-' + (i + 1));
+
+    var report = BGP.runRulesetTests(e.rules, { seeds: seeds, maxSteps: maxSteps });
+    var summary = document.getElementById('summary');
+    summary.className = report.ok ? 'pass' : 'fail';
+    summary.textContent = (report.ok ? 'PASS' : 'FAIL') + ' — ' +
+      report.results.filter(function (r) { return r.ok; }).length + '/' + report.results.length + ' checks';
+    document.getElementById('results').innerHTML = report.results.map(function (r) {
+      return '<li><span class="' + (r.ok ? 'ok' : 'bad') + '">' + (r.ok ? '✓' : '✗') + '</span> ' +
+        esc(r.id) + (r.detail ? ' — ' + esc(r.detail) : '') + '</li>';
+    }).join('');
+    document.getElementById('report').textContent = BGP.formatRulesetReport(report);
+  });
+
+  document.getElementById('copy').addEventListener('click', function () {
+    var text = document.getElementById('starter').textContent;
+    var done = function () { document.getElementById('copied').textContent = 'Copied.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, done);
+    else done();
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
