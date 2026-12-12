@@ -6,9 +6,9 @@
      data-title="Mini Resource Card" data-size="mini" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.2px; fill: var(--on-primary); text-anchor: middle; letter-spacing: .2px; }
-    .qty { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--ink); text-anchor: middle; }
-    .note { font-size: 2.6px; fill: var(--ink-soft); text-anchor: middle; }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.2px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; letter-spacing: 0.05px; }
+    .qty { font-family: var(--font-display); font-weight: 700; font-size: calc(5.6px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .note { font-size: calc(2.6px * var(--font-scale, 1)); fill: var(--ink-soft); text-anchor: middle; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
     .frame { fill: none; stroke: var(--gold); stroke-width: .4; }
     .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .4; }

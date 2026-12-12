@@ -11,15 +11,15 @@
      data-title="Character Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .title   { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
-    .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
-    .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-    .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-    .faction   { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
-    .body    { font-size: 3.6px; }
-    .flavor  { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
-    .footer  { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .hint    { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .title   { font-family: var(--font-display); font-weight: 700; font-size: calc(5.4px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.05px; text-anchor: middle; }
+    .type-label { font-size: calc(3px * var(--font-scale, 1)); letter-spacing: 0.35px; fill: var(--ink-soft); text-anchor: middle; }
+    .stat-label { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.25px; fill: var(--ink-soft); text-anchor: middle; }
+    .stat-value { font-family: var(--font-display); font-weight: 700; font-size: calc(5px * var(--font-scale, 1)); text-anchor: middle; }
+    .faction   { font-family: var(--font-display); font-weight: 700; font-size: calc(4px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .body    { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .flavor  { font-size: calc(3.2px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .footer  { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
+    .hint    { font-size: calc(3.4px * var(--font-scale, 1)); letter-spacing: 0.625px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .frame   { fill: none; stroke: var(--gold); stroke-width: .5; }
     .banner  { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -79,8 +79,8 @@
 
   <g id="text-box">
     <rect class="panel" x="5" y="58.5" width="53" height="20.5" rx="1.4"/>
-    <text class="body" x="7.5" y="63.4">Rally: give an adjacent unit</text>
-    <text class="body" x="7.5" y="68">+2 defense until end of turn.</text>
+    <text class="body" x="7.5" y="63.4">Rally: give adjacent unit</text>
+    <text class="body" x="7.5" y="68">+2 defense this turn.</text>
     <text class="flavor" x="7.5" y="76">"Steel and patience."</text>
   </g>
 

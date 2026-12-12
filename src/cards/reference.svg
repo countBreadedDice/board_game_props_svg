@@ -5,12 +5,12 @@
      data-title="Reference Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .sec { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: .55px; fill: var(--on-primary); text-anchor: middle; }
-    .row { font-size: 3.1px; }
-    .row-hd { font-size: 3.1px; font-weight: 700; }
-    .val { font-size: 3.1px; text-anchor: end; }
-    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .sec { font-family: var(--font-display); font-weight: 700; font-size: calc(3px * var(--font-scale, 1)); letter-spacing: 0.138px; fill: var(--on-primary); text-anchor: middle; }
+    .row { font-size: calc(3.1px * var(--font-scale, 1)); }
+    .row-hd { font-size: calc(3.1px * var(--font-scale, 1)); font-weight: 700; }
+    .val { font-size: calc(3.1px * var(--font-scale, 1)); text-anchor: end; }
+    .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
     .sechead { fill: var(--primary-2); }

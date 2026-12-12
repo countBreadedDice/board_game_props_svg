@@ -10,6 +10,7 @@
     "--ink-soft": "#4d4d4d",
     "--on-primary": "#ffffff",
     "--gold": "#000000",
+    "--font-scale": "0.92",
     "--font-display": "Georgia, serif",
     "--font-body": "Verdana, Arial, sans-serif"
   }

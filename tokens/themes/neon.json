@@ -1,0 +1,17 @@
+{
+  "id": "neon",
+  "name": "Neon Glow",
+  "style": {
+    "--paper": "#08020f",
+    "--primary": "#ff2d95",
+    "--primary-2": "#5b21b6",
+    "--secondary": "#161033",
+    "--ink": "#e8f6ff",
+    "--ink-soft": "#8b9bbd",
+    "--on-primary": "#ffffff",
+    "--gold": "#00ffc8",
+    "--font-scale": "0.95",
+    "--font-display": "Bahnschrift, 'Segoe UI', sans-serif",
+    "--font-body": "'Segoe UI', sans-serif"
+  }
+}

@@ -6,11 +6,11 @@
      data-title="Mystic Card (Tarot)" data-size="tarot" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
-    .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
-    .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
-    .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
-    .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .numeral { font-family: var(--font-display); font-weight: 700; font-size: calc(6.5px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.375px; text-anchor: middle; }
+    .name { font-family: var(--font-display); font-weight: 700; font-size: calc(5.6px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.55px; text-anchor: middle; }
+    .meaning { font-size: calc(3.4px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.15px; fill: var(--ink-soft); text-anchor: middle; }
+    .hint { font-size: calc(3.6px * var(--font-scale, 1)); letter-spacing: 0.75px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
     .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
     .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }

@@ -1,0 +1,17 @@
+{
+  "id": "wireframe",
+  "name": "Wireframe",
+  "style": {
+    "--paper": "transparent",
+    "--primary": "transparent",
+    "--primary-2": "transparent",
+    "--secondary": "transparent",
+    "--ink": "#1f2933",
+    "--ink-soft": "#7b8794",
+    "--on-primary": "#1f2933",
+    "--gold": "#7b8794",
+    "--font-scale": "0.84",
+    "--font-display": "'Cascadia Code', Consolas, monospace",
+    "--font-body": "'Cascadia Code', Consolas, monospace"
+  }
+}

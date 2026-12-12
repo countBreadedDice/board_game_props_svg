@@ -10,13 +10,13 @@
      data-title="Equipment Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .title   { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .cost    { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-    .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .body    { font-size: 3.6px; }
-    .flavor  { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .footer  { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .hint    { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .title   { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .cost    { font-family: var(--font-display); font-weight: 700; font-size: calc(4.4px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .body    { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .flavor  { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .footer  { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
+    .hint    { font-size: calc(3.4px * var(--font-scale, 1)); letter-spacing: 0.625px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .frame   { fill: none; stroke: var(--gold); stroke-width: .5; }
     .banner  { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -24,7 +24,7 @@
     .panel   { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .art     { fill: url(#art-bg); stroke: var(--ink); stroke-width: .55; }
     .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
-    .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
+    .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: calc(3.4px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
     .pip-full  { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
     .pip-lost  { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
     .debug   { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
@@ -83,8 +83,8 @@
 
   <g id="text-box">
     <rect class="panel" x="5" y="58.5" width="53" height="19.5" rx="1.4"/>
-    <text class="body" x="7.5" y="63.4">Equip: +2 defense while this</text>
-    <text class="body" x="7.5" y="68">item has at least 1 durability.</text>
+    <text class="body" x="7.5" y="63.4">Equip: +2 defense</text>
+    <text class="body" x="7.5" y="68">while durability lasts.</text>
     <text class="flavor" x="7.5" y="75.6">"Not pretty. Effective."</text>
   </g>
 

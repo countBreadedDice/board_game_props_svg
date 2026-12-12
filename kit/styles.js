@@ -8,22 +8,51 @@
 export const KIT_CSS = `
 bg-die { display:inline-block; position:relative; width:110px; }
 bg-die > svg { width:100%; height:auto; display:block; }
-bg-die.rolling > svg { animation: bgpTumble 0.9s cubic-bezier(0.28, 0.84, 0.42, 1); transform-origin: 50% 50%; }
+bg-die.rolling > svg { animation: bgpTumble .82s cubic-bezier(.3,.9,.4,1.02); transform-origin: 50% 60%; }
 @keyframes bgpTumble {
-  0%   { transform: rotate(0deg)    translateY(0)      scale(1); }
-  20%  { transform: rotate(80deg)   translateY(-14px)  scale(1.08); }
-  55%  { transform: rotate(240deg)  translateY(0)      scale(1); }
-  75%  { transform: rotate(340deg)  translateY(-6px)   scale(1.04); }
-  100% { transform: rotate(360deg)  translateY(0)      scale(1); }
+  0%   { transform: translateY(0)      rotate(0deg)   scale(1, 1); }
+  14%  { transform: translateY(-16%)   rotate(-26deg) scale(1.06, .94); }
+  30%  { transform: translateY(3%)     rotate(22deg)  scale(.95, 1.06); }
+  48%  { transform: translateY(-20%)   rotate(158deg) scale(1.05, .95); }
+  66%  { transform: translateY(2%)     rotate(308deg) scale(.96, 1.05); }
+  82%  { transform: translateY(-7%)    rotate(350deg) scale(1.03, .97); }
+  100% { transform: translateY(0)      rotate(360deg) scale(1, 1); }
 }
+bg-die.landed > svg { animation: bgpSettle .5s cubic-bezier(.42,1.57,.62,.86); transform-origin: 50% 70%; }
+/* the settle animates the individual scale property so it composes with any
+   rotation already applied by the physics tray or a die template */
+@keyframes bgpSettle {
+  0%   { scale: 1.06 .9; }
+  45%  { scale: .93 1.09; }
+  70%  { scale: 1.03 .97; }
+  85%  { scale: .99 1.01; }
+  100% { scale: 1 1; }
+}
+bg-die.landed::after {
+  content: ''; position: absolute; inset: 10%; border-radius: 50%; pointer-events: none;
+  border: 2px solid var(--gold, #8a8f9c); animation: bgpRing .55s ease-out forwards;
+}
+@keyframes bgpRing { from { transform: scale(.55); opacity: .9 } to { transform: scale(1.3); opacity: 0 } }
+
 bg-die .bgp-readout {
-  position:absolute; left:50%; bottom:-8px; translate:-50% 0; z-index:2;
-  background:#15181f; color:#f4f4f5; border:1px solid #ffffff26; border-radius:999px;
-  font:600 12px/1 ui-monospace,Consolas,monospace; padding:5px 11px; pointer-events:none;
-  animation: bgpPop 0.25s cubic-bezier(0.28, 0.84, 0.42, 1);
+  position:absolute; left:50%; top:50%; translate:-50% -50%; z-index:2;
+  display:grid; place-items:center; min-width:40%; aspect-ratio:1; padding:0 8%;
+  background: var(--paper, #fff); color: var(--ink, #15181f);
+  border: 2px solid var(--gold, #8a8f9c); border-radius:999px;
+  font-family: var(--font-display, ui-monospace, Consolas, monospace); font-weight:700; line-height:1;
+  font-size: 20px;
+  box-shadow: 0 4px 16px #0004, inset 0 0 0 3px #ffffff33;
+  pointer-events:none;
+  animation: bgpPop .42s cubic-bezier(.42,1.57,.62,.86);
 }
+bg-die .bgp-readout.flicker { animation: none; opacity: .92; }
+bg-die .bgp-readout.long { font-size: .7em; }
 bg-die .bgp-readout[hidden] { display:none; }
-@keyframes bgpPop { from { transform:scale(.6); opacity:0 } to { transform:scale(1); opacity:1 } }
+@keyframes bgpPop {
+  from { transform: scale(.55) rotate(-8deg); opacity: 0 }
+  60%  { transform: scale(1.08) rotate(2deg); opacity: 1 }
+  to   { transform: scale(1) rotate(0); opacity: 1 }
+}
 
 bg-board { display:inline-block; position:relative; touch-action:none; }
 bg-board > svg { display:block; width:100%; height:auto; }

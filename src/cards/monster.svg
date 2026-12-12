@@ -5,13 +5,13 @@
      data-title="Monster Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .body { font-size: 3.6px; }
-    .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .stat-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
-    .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-    .danger-lbl { font-size: 2.2px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .flavor { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .stat-lbl { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--ink-soft); text-anchor: middle; }
+    .stat-val { font-family: var(--font-display); font-weight: 700; font-size: calc(5px * var(--font-scale, 1)); text-anchor: middle; }
+    .danger-lbl { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.25px; fill: var(--ink-soft); text-anchor: middle; }
+    .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -63,9 +63,9 @@
   </g>
   <g id="text-box">
     <rect class="panel" x="5" y="55.5" width="53" height="22" rx="1.4"/>
-    <text class="body" x="7.5" y="60.6">Ambush: when revealed, steal</text>
-    <text class="body" x="7.5" y="65.2">2 goods from the richest trader.</text>
-    <text class="flavor" x="7.5" y="73.8">"It digs where the coin sleeps."</text>
+    <text class="body" x="7.5" y="60.6">Ambush: steal</text>
+    <text class="body" x="7.5" y="65.2">2 goods from the richest.</text>
+    <text class="flavor" x="7.5" y="73.8">"It digs where coins sleep."</text>
   </g>
   <g id="footer">
     <text class="footer" x="31.5" y="81.4">MATTERS OF THE REALM · 074</text>

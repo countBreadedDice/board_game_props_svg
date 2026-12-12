@@ -13,11 +13,13 @@ npm run new:game -- my-game  # scaffold a ruleset + manifest + tests
 npm run check:svg  # validate every emitted SVG (after a build)
 npm run check:a11y # every emitted SVG has role="img" + <title>
 npm run check:html # static a11y audit of the demo pages
+npm run check:kit  # smoke-test the generated headless bundle
+npm run verify     # all tests + checks in one go
 ```
 
 Open `dist/gallery/index.html` — the **documentation-style showcase site**: hero with live-animated
-props, sidebar docs (Theming, Registry), every asset in themed tiles with *Copy SVG / download /
-install* actions, a **live re-theme switcher** (one attribute swap restyles all 612 inline previews —
+props, sidebar docs (Theming, Registry, Play), every asset in themed tiles with *Copy SVG / download /
+install* actions, a **live re-theme switcher** (one attribute swap restyles every inline preview —
 the architecture demonstrating itself), motion toggle, dark mode, and search. No server needed.
 
 ## Use as a package
@@ -36,7 +38,7 @@ import { registerAll, Game } from 'board-game-props'   // → dist/kit/bgp.mjs (
 ## Install with shadcn
 
 `npm run build` also emits a **shadcn-compatible component registry** (`dist/registry.json` +
-`dist/r/*.json` — one JSX component per prop, 90 total). Serve `dist/` (GitHub Pages works) and:
+`dist/r/*.json` — one JSX component per prop, 97 total). Serve `dist/` (GitHub Pages works) and:
 
 ```bash
 npx shadcn@latest add https://<your-site>/registry.json          # browse & pick
@@ -65,6 +67,7 @@ session kernel with rules-as-data + deterministic replay, and a scriptable table
 hidden information.
 
 - **Play with it** (open from disk, no server): `dist/play/index.html`,
+  `dist/dice/index.html` (physics dice tray, notation like `2d6+5`, per-die stats + fairness check),
   `dist/duel/index.html`, `dist/table/index.html`, `dist/scrub/index.html`,
   `dist/rules/index.html` (create + test rulesets)
 - **Read the architecture**: [docs/engine.md](./docs/engine.md)
@@ -83,22 +86,22 @@ hidden information.
 
 ## What's in the library
 
-**588 SVG props · 6 themes · 90 registry components · 4 print-sheet families** (24 A4 sheets).
+**824 SVG props · 8 themes · 97 registry components · 4 print-sheet families** (32 A4 sheets).
 
 | Category | Props |
 |---|---|
-| Cards (portrait) | resource, action, character, equipment, event, objective, monster, building, reference, rules + card back — each in **poker 63×88, bridge 57×80, jumbo 88×122** (auto-scaled family; back also fits mini/tarot) |
-| Cards (landscape) | scene, duel (Top-Trumps style stat card), mission banner + landscape back — **landscape 88×63 and bridge-landscape 80×57** |
+| Cards (portrait) | resource, action, character, equipment, event, objective, monster, building, reference, rules, spell + card back — each in **poker 63×88, bridge 57×80, jumbo 88×122** (auto-scaled family; back also fits mini/tarot) |
+| Cards (landscape) | scene, duel (Top-Trumps style stat card), mission banner, encounter + landscape back — **landscape 88×63 and bridge-landscape 80×57** |
 | Cards (native) | mystic (**tarot 70×120**, arch composition) and mini resource card (**44×67**, drawn for its size, not squished) |
 | Dice | full set: **d2 spindle, d3 rounded prism (Regele-style) + net, d4/d6/d8 iso views, flat faces 1–6, paper nets d4–d20 incl. percentile d100** (trapezohedron kite geometry, hinge-unfolded + overlap-proven), baked 3D renders of d4/d8/d10/d12/d20/d100 |
 | Materials | six dice surface treatments — bone, pearl, obsidian, brass, jade, ruby — composed over any theme as CSS-variable packs |
 | Pawns | meeple, knight, rabbit, wizard, standee (cardboard miniature with base) |
 | Tokens | currency chip, gold coin, resource cube, victory star, turn-marker arrow |
 | Animated | chip bob, d6 tumble spinner, gem pulse, coin spin, card flip, marker ping |
-| Boards | hex grid 8×6, square checker grid, race track ring (28 cells), dice tray |
+| Boards | hex grid 8×6, hex hive (radius 4), square checker grid, circular polar board (3 rings × 12 sectors), race track ring (28 cells), dice tray |
 | Print | A4 sheets per size family: 9-up poker, 8-up landscape, 16-up mini, 4-up tarot — trim + crop marks |
 
-Themes: Minimal Light, Dark Fantasy, B/W Print & Play, Kids Bright, Sci-Fi Neon, Noir Crimson.
+Themes: Minimal Light, Dark Fantasy, B/W Print & Play, Kids Bright, Sci-Fi Neon, Neon Glow, Noir Crimson, Wireframe.
 
 ### How the size system works
 
@@ -143,10 +146,10 @@ Three ideas carry the whole system:
 ```
 tokens/
   base.json             # mm presets: card sizes (poker/bridge/tarot/mini), print spec
-  themes/*.json         # 6 palettes + fonts → CSS custom properties
+  themes/*.json         # 8 palettes + fonts → CSS custom properties
 src/                    # EDITABLE TEMPLATES (one per prop)
   cards/ dice/ pawns/ tokens/ animated/ boards/
-kit/                    # interactive layer: engine, session kernel, tabletop, Web Components + tests
+kit/                    # interactive layer: engine, session kernel, tabletop, dice roller, Web Components + tests
 games/                  # game packages (game.json manifests beside their rules)
 docs/                   # engine.md (engine narrative) · kaiju-integration.md (Go bridge)
 scripts/
@@ -156,7 +159,7 @@ scripts/
   lib/theme.mjs         # theme loading → CSS var strings
   lib/svg.mjs           # placeholder injection, id namespacing, svgo (optional)
   lib/a11y.mjs          # role="img" + <title> stamp for every emitted SVG
-  lib/boards.mjs        # hex board generator
+  lib/boards.mjs        # hex grid, hex hive, square, circular polar and race-track board generators
   lib/polyhedra.mjs     # Platonic solids + hinge unfolding + SAT overlap-checked net search
   lib/gallery.mjs       # self-contained gallery page
   dev/                  # net debugging tools (debug-net, check-d12, zoom-test)
@@ -202,8 +205,9 @@ personal preference; nets include fold-dashes for every hinge).
 
 ## Print notes
 
-- Digital output is the exact trim size. Sheets in `dist/print/` impose 9 cards on A4 with
-  crop marks — print at **100%** (never "fit to page"), cut on the dashed trim.
+- Digital output is the exact trim size. Sheets in `dist/print/` impose the card families on A4
+  (9-up poker, 8-up landscape, 16-up mini, 4-up tarot) with crop marks — print at **100%**
+  (never "fit to page"), cut on the dashed trim.
 - Standalone files: add 3 mm bleed when imposing your own sheets (see `tokens/base.json` → `print`),
   keep text 3 mm inside trim (`data-debug="on"` shows the guide), 300 DPI.
 - PDF/PNG export: `inkscape file.svg --export-pdf=out.pdf` or `resvg --dpi 300 file.svg out.png`.

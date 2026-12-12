@@ -33,6 +33,7 @@
 </style>
 </head>
 <body>
+<div class="mosaic" data-mosaic aria-hidden="true"></div>
 <header>
   <h1>Board Game Props · Kit Playroom <span class="pill">web components + mini engine</span></h1>
   <label>Theme <select id="theme"></select></label>
@@ -282,5 +283,6 @@
   if (location.search.indexOf('auto') >= 0) setTimeout(raceTurn, 800);
 })();
 </script>
+<script src="../kit/mosaic.js"></script>
 </body>
 </html>

@@ -197,6 +197,7 @@ npx shadcn@latest add ${esc(baseUrl)}/r/resource.json      # one component</code
 </style>
 </head>
 <body>
+<div class="mosaic" data-mosaic aria-hidden="true"></div>
 <header class="top">
   <div class="topwrap">
     <span class="logo">
@@ -236,6 +237,15 @@ npx shadcn@latest add ${esc(baseUrl)}/r/resource.json      # one component</code
       <div class="lbl">Getting started</div>
       <a href="#theming-doc" data-nav="theming-doc">Theming</a>
       ${registry ? '<a href="#registry-doc" data-nav="registry-doc">Registry</a>' : ''}
+    </div>
+    <div>
+      <div class="lbl">Play</div>
+      <a href="../dice/index.html">Dice roller</a>
+      <a href="../play/index.html">Playroom</a>
+      <a href="../table/index.html">Tabletop</a>
+      <a href="../duel/index.html">Ember Duel</a>
+      <a href="../scrub/index.html">Replay scrubber</a>
+      <a href="../rules/index.html">Rules workshop</a>
     </div>
     <div>
       <div class="lbl">Components</div>
@@ -412,6 +422,7 @@ ${sections}
   document.querySelectorAll('main section[id]').forEach(function (s) { obs.observe(s); });
 })();
 </script>
+<script src="../kit/mosaic.js"></script>
 </body>
 </html>
 `;

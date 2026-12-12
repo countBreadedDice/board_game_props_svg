@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Board Game Props · Dice Roller</title>
+<style>
+  :root { --bg:#fafafa; --panel:#fff; --border:#e4e4e7; --fg:#18181b; --muted:#71717a; --accent:#7c3aed; --good:#15803d; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.55 ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+  header { border-bottom:1px solid var(--border); background:var(--panel); padding:14px 24px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0 auto 0 0; letter-spacing:-.01em; }
+  select, input, button { font:inherit; font-size:13px; padding:6px 10px; border:1px solid var(--border); border-radius:8px; background:var(--panel); color:var(--fg); }
+  button { cursor:pointer; } button:hover { border-color:var(--muted); }
+  button.primary { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+  button:disabled { opacity:.55; cursor:default; }
+  .home { font-size:13px; text-decoration:none; color:var(--muted); border:1px solid var(--border);
+    border-radius:8px; padding:6px 10px; background:var(--panel); }
+  .home:hover { color:var(--fg); border-color:var(--muted); }
+  main { max-width:1120px; margin:26px auto 70px; padding:0 24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:22px; align-items:start; }
+  section { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; }
+  section h2 { margin:0 0 4px; font-size:15px; letter-spacing:-.01em; }
+  section p.sub { margin:0 0 14px; color:var(--muted); font-size:13px; }
+  .span2 { grid-column:1 / -1; }
+  .stage { position:relative; overflow:hidden; height:300px; border:1px solid var(--border); border-radius:14px;
+    background:radial-gradient(circle at 50% 36%, #ffffff 0%, #f2f2f6 58%, #e6e6ed 100%);
+    box-shadow:inset 0 2px 16px rgba(24,24,27,.10), inset 0 0 0 6px rgba(255,255,255,.35);
+    touch-action:none; cursor:crosshair; user-select:none; }
+  .stage.rolling { cursor:default; }
+  .stage bg-die { position:absolute; left:0; top:0; margin:0; will-change:transform; }
+  .stage bg-die > svg { transform-origin:50% 50%; }
+  .aim { position:absolute; left:0; top:0; height:5px; border-radius:99px; z-index:5; pointer-events:none;
+    background:linear-gradient(90deg, rgba(124,58,237,.12), var(--accent)); transform-origin:0 50%; }
+  .aim::after { content:''; position:absolute; right:-7px; top:50%; width:14px; height:14px; translate:0 -50%;
+    border-radius:50%; background:var(--accent); opacity:.85; box-shadow:0 0 0 4px rgba(124,58,237,.15); }
+  .tray-hint { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:12px;
+    color:var(--muted); letter-spacing:.02em; pointer-events:none; transition:opacity .3s; }
+  .stage.used .tray-hint { opacity:0; }
+  .invalid { border-color:#dc2626 !important; box-shadow:0 0 0 2px rgba(220,38,38,.15); }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:14px; }
+  .pill { font-size:12px; border:1px solid var(--border); border-radius:99px; padding:2px 10px; color:var(--muted); }
+  .pill b { color:var(--fg); }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
+  .faces { max-height:300px; overflow:auto; border:1px solid var(--border); border-radius:10px; }
+  .facerow { display:grid; grid-template-columns:52px 52px 1fr 46px; gap:10px; align-items:center; padding:5px 10px; font-size:13px; }
+  .facerow + .facerow { border-top:1px solid var(--border); }
+  .facerow .num { font-weight:600; font-variant-numeric:tabular-nums; }
+  .facerow .cnt { color:var(--muted); font-variant-numeric:tabular-nums; text-align:right; }
+  .facerow .bar { height:8px; background:var(--bg); border-radius:99px; overflow:hidden; }
+  .facerow .bar i { display:block; height:100%; background:var(--accent); border-radius:99px; transition:width .35s ease; }
+  .facerow .pct { color:var(--muted); font-variant-numeric:tabular-nums; text-align:right; }
+  .fairness { margin-top:14px; font-size:13px; color:var(--muted); }
+  .fairness .verdict { margin:0 0 4px; font-weight:600; color:var(--fg); }
+  .fairness .verdict.fair { color:var(--good); }
+  .fairness .verdict.suspect { color:var(--warn); }
+  .fairness code { font:12px ui-monospace,Consolas,monospace; }
+  .history { list-style:none; margin:0; padding:0; max-height:280px; overflow:auto; display:grid; gap:6px; }
+  .history li { font:12px/1.6 ui-monospace,Consolas,monospace; color:var(--muted); background:var(--bg);
+    border:1px solid var(--border); border-radius:8px; padding:4px 10px; }
+  .history li b { color:var(--fg); }
+  .empty { color:var(--muted); font-size:13px; margin:0; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation:none !important; transition:none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="mosaic" data-mosaic aria-hidden="true"></div>
+<header>
+  <h1>Board Game Props · Dice Roller <span class="pill">SVG dice + seeded stats</span></h1>
+  <label>Theme <select id="theme"></select></label>
+  <label>Dice finish <select id="material"></select></label>
+  <a class="home" href="../gallery/index.html" title="Back to the Board Game Props gallery">&larr; Gallery</a>
+</header>
+
+<main>
+  <section>
+    <h2>Roll</h2>
+    <p class="sub">Pick a die and how many to roll, then hit Roll (or press Space) — or drag in the tray to throw them. Modifier shifts the total (attack bonus, penalty, …) without touching the per-face stats.</p>
+    <div class="stage" id="stage" role="group" aria-label="Dice tray: drag to throw the dice, or use the Roll button">
+      <div class="aim" id="aim" hidden></div>
+      <span class="tray-hint" id="trayhint">Drag in the tray to throw &middot; Space to roll</span>
+    </div>
+    <div class="row">
+      <label>Notation <input id="notation" size="18" value="1d6" spellcheck="false" autocomplete="off"
+        title="Dice notation, e.g. 2d6+5 or 1d20+2d6-1"/></label>
+      <span class="pill">2d6+5 &middot; d20 &middot; 3d8-2</span>
+    </div>
+    <div class="row">
+      <label>Die <select id="faces"></select></label>
+      <label>Dice <input id="count" type="number" min="1" max="10" value="1" inputmode="numeric"/></label>
+      <label>Modifier <input id="modifier" type="number" step="1" value="0" inputmode="numeric" title="Attack bonus, penalty, ..."/></label>
+      <button id="roll" class="primary">Roll dice</button>
+      <span class="pill" id="lastroll" aria-live="polite">Press Roll</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Roll statistics <span class="pill" id="statface">d6</span></h2>
+    <p class="sub">Counts are kept per die size, so switching d6 ↔ d20 never mixes distributions.</p>
+    <div class="chips" id="summary"></div>
+    <div class="faces" id="facerows" aria-label="Results per face value"></div>
+    <div class="fairness" id="fairness"></div>
+  </section>
+
+  <section class="span2">
+    <h2>Roll history <span class="pill" id="historycount"></span></h2>
+    <p class="sub">Newest first, last 100 rolls. Saved in your browser, so it survives a reload.</p>
+    <ul class="history" id="history" aria-label="Roll history"></ul>
+    <div class="row"><button id="reset">Reset statistics</button></div>
+  </section>
+</main>
+
+<script src="../kit/bgp.js"></script>
+<script>
+(function () {
+  var stage = document.getElementById('stage');
+  var facesSel = document.getElementById('faces');
+  var countInput = document.getElementById('count');
+  var modifierInput = document.getElementById('modifier');
+  var notationInput = document.getElementById('notation');
+  var materialSel = document.getElementById('material');
+  var rollBtn = document.getElementById('roll');
+  var last = document.getElementById('lastroll');
+  var rng = BGP.makeRng(); // unseeded: browser crypto when available
+  var rolling = false;
+  var aimEl = document.getElementById('aim');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var dice = [];       // { el, svg, body, w, h }
+  var bodies = [];
+  var pending = null;  // the settled plan: { groups, values, constant }
+  var raf = 0, lastT = 0, acc = 0, gen = 0;
+  var drag = null;
+  var trayB = null;
+
+  function storage() {
+    try { return window.localStorage; } catch (e) { return null; }
+  }
+  var stats = BGP.loadStats(storage());
+
+  // controls -----------------------------------------------------------------
+  BGP.DICE_FACES.forEach(function (f) {
+    var o = document.createElement('option');
+    o.value = String(f);
+    o.textContent = 'd' + f;
+    facesSel.appendChild(o);
+  });
+  facesSel.value = '6';
+
+  var themeSel = document.getElementById('theme');
+  Object.keys(BGP.THEMES).sort(function (a, b) {
+    return a === 'minimal' ? -1 : b === 'minimal' ? 1 : a.localeCompare(b);
+  }).forEach(function (id) {
+    var o = document.createElement('option');
+    o.value = id;
+    o.textContent = BGP.THEMES[id].name;
+    themeSel.appendChild(o);
+  });
+  themeSel.value = 'minimal';
+  themeSel.addEventListener('change', function () { BGP.setThemeAll(themeSel.value); });
+
+  // dice surface finishes: bone, pearl, obsidian, brass, jade, ruby
+  var matDefault = document.createElement('option');
+  matDefault.value = '';
+  matDefault.textContent = 'Theme default';
+  materialSel.appendChild(matDefault);
+  Object.keys(BGP.MATERIALS).forEach(function (id) {
+    var o = document.createElement('option');
+    o.value = id;
+    o.textContent = BGP.MATERIALS[id].name;
+    materialSel.appendChild(o);
+  });
+  materialSel.value = 'bone';
+  materialSel.addEventListener('change', function () { buildDice(); });
+
+  function faces() { return Number(facesSel.value) || 6; }
+  function count() { return Math.min(10, Math.max(1, Math.floor(Number(countInput.value)) || 1)); }
+  function modifier() {
+    var v = Number(modifierInput.value);
+    return Number.isFinite(v) ? Math.max(-999, Math.min(999, Math.trunc(v))) : 0;
+  }
+  function modSuffix(m) {
+    return m ? ' (' + (m > 0 ? '+' : '\u2212') + Math.abs(m) + ')' : '';
+  }
+
+  // physics tray -------------------------------------------------------------
+  function trayBox() {
+    var r = stage.getBoundingClientRect();
+    return BGP.trayBounds(r.width, r.height, 10);
+  }
+  function boundsNow() { return trayB || (trayB = trayBox()); }
+
+  function stopThrow() {
+    gen++;
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0; lastT = 0; acc = 0;
+    pending = null;
+    rolling = false;
+    rollBtn.disabled = false;
+    stage.classList.remove('rolling');
+    aimEl.hidden = true;
+    drag = null;
+  }
+
+  /** The plan the builder controls describe (single group + constant). */
+  function controlsPlan() {
+    return { groups: [{ faces: faces(), count: count() }], constant: modifier(), dice: count(), error: false };
+  }
+
+  /** What the tray should show: the notation when valid, else the controls. */
+  function displayPlan() {
+    var raw = notationInput.value.trim();
+    if (raw) {
+      var p = BGP.parseDiceNotation(raw);
+      if (!p.error && p.groups.length && p.dice <= 10) return p;
+    }
+    return controlsPlan();
+  }
+
+  function buildDice(plan) {
+    stopThrow();
+    Array.prototype.slice.call(stage.querySelectorAll('bg-die')).forEach(function (el) { el.remove(); });
+    dice = [];
+    bodies = [];
+    trayB = null;
+    var p = plan || displayPlan();
+    var n = p.dice;
+    var size = n <= 1 ? 148 : n <= 2 ? 124 : n <= 4 ? 100 : n <= 6 ? 84 : 70;
+    p.groups.forEach(function (g) {
+      for (var k = 0; k < g.count; k++) {
+        var d = document.createElement('bg-die');
+        d.setAttribute('faces', String(g.faces));
+        d.setAttribute('theme', themeSel.value);
+        if (materialSel.value) d.setAttribute('material', materialSel.value);
+        d.setAttribute('aria-hidden', 'true');
+        d.style.width = size + 'px';
+        stage.appendChild(d);
+        dice.push({ el: d, svg: null, body: null, w: size, h: size, faces: g.faces });
+      }
+    });
+    layoutDice();
+  }
+
+  /** Rebuild the tray only when it no longer matches the plan. */
+  function ensureDice(plan) {
+    var ok = dice.length === plan.dice;
+    if (ok) {
+      var i = 0;
+      plan.groups.forEach(function (g) {
+        for (var k = 0; k < g.count; k++) {
+          if (dice[i].faces !== g.faces) ok = false;
+          i++;
+        }
+      });
+    }
+    if (!ok) buildDice(plan);
+  }
+
+  /** Park the dice in a packed grid until they are thrown. */
+  function layoutDice() {
+    trayB = null;
+    var b = boundsNow();
+    var n = dice.length;
+    var cols = Math.max(1, Math.ceil(Math.sqrt(n * b.w / b.h)));
+    var rows = Math.max(1, Math.ceil(n / cols));
+    dice.forEach(function (d, i) {
+      var rect = d.el.getBoundingClientRect();
+      d.w = rect.width || parseFloat(d.el.style.width) || 70;
+      d.h = rect.height || d.w;
+      d.svg = d.el.querySelector('svg');
+      if (d.svg) d.svg.style.transformOrigin = '50% 50%';
+      var r = Math.min(d.w, d.h) * 0.44;
+      var col = i % cols;
+      var row = Math.floor(i / cols);
+      d.body = BGP.createBody({
+        x: b.x + (col + 0.5) * (b.w / cols),
+        y: b.y + (row + 0.5) * (b.h / rows),
+        r: r,
+        angle: Math.random() * Math.PI * 2,
+      });
+    });
+    bodies = dice.map(function (d) { return d.body; });
+    paint();
+  }
+
+  function paint() {
+    dice.forEach(function (d) {
+      if (!d.body) return;
+      d.el.style.transform = 'translate3d(' + (d.body.x - d.w / 2).toFixed(2) + 'px,' +
+        (d.body.y - d.h / 2).toFixed(2) + 'px,0)';
+      if (d.svg) d.svg.style.transform = 'rotate(' + d.body.angle.toFixed(3) + 'rad)';
+    });
+  }
+
+  /** Draw the values for every group; the motion afterwards is cosmetic. */
+  function makePlan(p) {
+    var values = [];
+    var groups = [];
+    p.groups.forEach(function (g) {
+      var vals = BGP.rollValues(g.faces, g.count, rng);
+      groups.push({ faces: g.faces, values: vals });
+      values = values.concat(vals);
+    });
+    return { groups: groups, values: values, constant: p.constant || 0 };
+  }
+
+  function planTotal(plan) {
+    return plan.values.reduce(function (a, b) { return a + b; }, 0) + plan.constant;
+  }
+
+  function planLabel(plan) {
+    var head = plan.groups.map(function (g) {
+      return (g.values.length > 1 ? g.values.length : '') + 'd' + g.faces;
+    }).join(' + ');
+    var showTotal = plan.values.length > 1 || plan.constant;
+    return head + ' \u2192 ' + plan.values.join(' + ') + modSuffix(plan.constant) +
+      (showTotal ? ' = ' + planTotal(plan) : '');
+  }
+
+  /** Record a settled throw exactly once and reveal the values on the dice. */
+  function commit(plan, reveal) {
+    if (reveal) {
+      dice.forEach(function (d, i) { d.el.roll({ value: plan.values[i], ms: 1 }); });
+    }
+    var single = plan.groups.length === 1;
+    plan.groups.forEach(function (g) {
+      stats.record(g.values, g.faces, single ? plan.constant : 0);
+    });
+    BGP.saveStats(storage(), stats);
+    last.textContent = planLabel(plan);
+    render();
+    rolling = false;
+    rollBtn.disabled = false;
+  }
+
+  function finishThrow() {
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+    stage.classList.remove('rolling');
+    var p = pending;
+    pending = null;
+    if (!p) { rolling = false; rollBtn.disabled = false; return; }
+    commit(p, true);
+  }
+
+  function tick(t) {
+    if (!rolling) return;
+    if (!lastT) lastT = t;
+    var dt = Math.min(0.04, (t - lastT) / 1000);
+    lastT = t;
+    acc += dt;
+    var step = 1 / 120;
+    var b = boundsNow();
+    var guard = 0;
+    while (acc >= step && guard++ < 8) {
+      BGP.stepBodies(bodies, b, step);
+      acc -= step;
+    }
+    paint();
+    if (BGP.isSettled(bodies)) { finishThrow(); return; }
+    raf = requestAnimationFrame(tick);
+  }
+
+  /** Throw every die: the plan is drawn first, the physics is cosmetic. */
+  function throwDice(originX, originY, vx, vy, plan) {
+    if (rolling) return;
+    ensureDice(plan);
+    trayB = null;
+    var b = boundsNow();
+    var sx = originX == null ? b.x + b.w / 2 : Math.max(b.x + 30, Math.min(b.x + b.w - 30, originX));
+    var sy = originY == null ? b.y + b.h * 0.78 : Math.max(b.y + 30, Math.min(b.y + b.h - 30, originY));
+    dice.forEach(function (d) {
+      var r = d.body.r;
+      d.body.x = sx + (Math.random() - 0.5) * r * 2.2;
+      d.body.y = sy + (Math.random() - 0.5) * r * 2.2;
+      d.body.angle = Math.random() * Math.PI * 2;
+      var k = 0.82 + Math.random() * 0.36;
+      BGP.launchBody(d.body,
+        vx * k + (Math.random() - 0.5) * 200,
+        vy * k + (Math.random() - 0.5) * 200,
+        (Math.random() - 0.5) * 16);
+    });
+    pending = plan;
+    rolling = true;
+    rollBtn.disabled = true;
+    stage.classList.add('rolling');
+    stage.classList.add('used');
+    last.textContent = 'Rolling \u2026';
+    lastT = 0;
+    acc = 0;
+    raf = requestAnimationFrame(tick);
+  }
+
+  // rolling ------------------------------------------------------------------
+  /** Validate the notation (or the builder controls), then draw a plan. */
+  function readThrow() {
+    var raw = notationInput.value.trim();
+    if (!raw) {
+      raw = BGP.formatDiceNotation(controlsPlan().groups, modifier());
+      notationInput.value = raw;
+    }
+    var p = BGP.parseDiceNotation(raw);
+    var reason = '';
+    if (p.error) reason = 'Check the notation, e.g. 2d6+5';
+    else if (!p.groups.length) reason = 'Add at least one die, e.g. 2d6';
+    else if (p.dice > 10) reason = 'Max 10 dice per roll';
+    else if (p.groups.some(function (g) { return BGP.DICE_FACES.indexOf(g.faces) === -1; })) reason = 'Unsupported die size';
+    notationInput.classList.toggle('invalid', !!reason);
+    if (reason) { last.textContent = reason; return null; }
+    return p;
+  }
+
+  function rollDice(opts) {
+    if (rolling) return;
+    var p = readThrow();
+    if (!p) return;
+    var plan = makePlan(p);
+    ensureDice(p);
+    if (reduceMotion) { classicThrow(plan); return; }
+    var o = opts || {};
+    if (o.throw) throwDice(o.throw.x, o.throw.y, o.throw.vx, o.throw.vy, plan);
+    else throwDice(null, null, (Math.random() - 0.5) * 900, -(380 + Math.random() * 420), plan);
+  }
+
+  /** Reduced-motion path: no physics, just the short die tumble. */
+  function classicThrow(plan) {
+    var g = gen;
+    rolling = true;
+    rollBtn.disabled = true;
+    stage.classList.add('used');
+    Promise.all(dice.map(function (d, i) {
+      return d.el.roll({ value: plan.values[i], ms: 500 + i * 60 });
+    })).then(function () {
+      if (g !== gen) return;
+      commit(plan, false);
+    });
+  }
+
+  // rendering ----------------------------------------------------------------
+  function chip(label, value) {
+    return '<span class="pill">' + label + ' <b>' + value + '</b></span>';
+  }
+
+  function render() {
+    var f = faces();
+    var st = stats.stats(f);
+    document.getElementById('statface').textContent = 'd' + f;
+
+    document.getElementById('summary').innerHTML = [
+      chip('Rolls', st.rolls),
+      chip('Dice', st.dice),
+      chip('Average', st.average === null ? '\u2013' : st.average.toFixed(2)),
+      chip('Expected', st.expected.toFixed(1)),
+      chip('Highest total', st.highest === null ? '\u2013' : st.highest),
+      chip('Lowest total', st.lowest === null ? '\u2013' : st.lowest),
+    ].join('');
+
+    document.getElementById('facerows').innerHTML = st.perFace.map(function (p) {
+      return '<div class="facerow">' +
+        '<span class="num">' + p.value + '</span>' +
+        '<span class="cnt">' + p.count + '</span>' +
+        '<span class="bar"><i style="width:' + p.pct.toFixed(1) + '%"></i></span>' +
+        '<span class="pct">' + p.pct.toFixed(1) + '%</span>' +
+      '</div>';
+    }).join('');
+
+    var fair = stats.fairness(f);
+    var verdict, cls, detail;
+    if (fair.verdict === 'insufficient') {
+      cls = '';
+      verdict = 'Not enough rolls yet';
+      detail = 'Roll at least ' + fair.minN + ' dice to judge fairness (' + fair.n + ' so far).';
+    } else if (fair.verdict === 'fair') {
+      cls = 'fair';
+      verdict = 'Looks fair';
+      detail = '\u03c7\u00b2 = ' + fair.chi2.toFixed(2) + ' \u2264 ' + fair.critical.toFixed(2) + ' (95% threshold, df ' + fair.df + ').';
+    } else {
+      cls = 'suspect';
+      verdict = 'Unusual distribution';
+      detail = '\u03c7\u00b2 = ' + fair.chi2.toFixed(2) + ' > ' + fair.critical.toFixed(2) + ' (95% threshold, df ' + fair.df + '). The RNG may be biased \u2014 or you are just unlucky.';
+    }
+    document.getElementById('fairness').innerHTML =
+      '<p class="verdict ' + cls + '">Fairness check: ' + verdict + '</p>' +
+      '<p style="margin:0">' + detail + ' <code>n = ' + fair.n + '</code></p>';
+
+    var hist = document.getElementById('history');
+    document.getElementById('historycount').textContent = String(stats.history.length);
+    if (!stats.history.length) {
+      hist.innerHTML = '<li class="empty" style="border:0;background:none;padding:0">Your rolls will appear here.</li>';
+    } else {
+      hist.innerHTML = stats.history.map(function (e) {
+        return '<li>d' + e.faces + (e.values.length > 1 ? ' \u00d7' + e.values.length : '') +
+          ' \u2192 ' + e.values.join(' + ') + modSuffix(e.modifier) +
+          ((e.values.length > 1 || e.modifier) ? ' = <b>' + e.total + '</b>' : '') + '</li>';
+      }).join('');
+    }
+  }
+
+  // wiring -------------------------------------------------------------------
+  function localPoint(e) {
+    var r = stage.getBoundingClientRect();
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
+  }
+
+  stage.addEventListener('pointerdown', function (e) {
+    if (rolling || e.button !== 0) return;
+    var p = localPoint(e);
+    drag = { x: p.x, y: p.y, id: e.pointerId };
+    if (stage.setPointerCapture) { try { stage.setPointerCapture(e.pointerId); } catch (err) {} }
+    e.preventDefault();
+  });
+  stage.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var p = localPoint(e);
+    var dx = p.x - drag.x, dy = p.y - drag.y;
+    var len = Math.hypot(dx, dy);
+    if (len < 8) { aimEl.hidden = true; return; }
+    aimEl.hidden = false;
+    aimEl.style.width = Math.min(len, 220) + 'px';
+    aimEl.style.opacity = (0.35 + Math.min(1, len / 180) * 0.55).toFixed(2);
+    aimEl.style.transform = 'translate(' + drag.x + 'px,' + drag.y + 'px) rotate(' +
+      (Math.atan2(dy, dx) * 180 / Math.PI).toFixed(1) + 'deg)';
+  });
+  function endDrag(e, cancelled) {
+    if (!drag || (e && e.pointerId !== drag.id)) return;
+    var p = e ? localPoint(e) : { x: drag.x, y: drag.y };
+    var dx = p.x - drag.x, dy = p.y - drag.y;
+    var len = Math.hypot(dx, dy);
+    var origin = { x: drag.x, y: drag.y };
+    drag = null;
+    aimEl.hidden = true;
+    if (cancelled) return;
+    if (len < 12) { rollDice(); return; }
+    var power = Math.min(1900, len * 9);
+    rollDice({ throw: { x: origin.x, y: origin.y, vx: (dx / len) * power, vy: (dy / len) * power } });
+  }
+  stage.addEventListener('pointerup', function (e) { endDrag(e, false); });
+  stage.addEventListener('pointercancel', function (e) { endDrag(e, true); });
+  window.addEventListener('resize', function () {
+    trayB = null;
+    if (!rolling) layoutDice(); else paint();
+  });
+
+  /** Builder controls → the notation field. */
+  function syncNotation() {
+    notationInput.value = BGP.formatDiceNotation(controlsPlan().groups, modifier());
+    notationInput.classList.remove('invalid');
+  }
+
+  /** Notation field → the builder controls (best effort for mixed rolls). */
+  function syncControls() {
+    var p = BGP.parseDiceNotation(notationInput.value);
+    if (p.error) { notationInput.classList.add('invalid'); return; }
+    notationInput.classList.remove('invalid');
+    if (p.groups.length) {
+      var g = p.groups[0];
+      if (BGP.DICE_FACES.indexOf(g.faces) !== -1) facesSel.value = String(g.faces);
+      countInput.value = String(Math.min(10, Math.max(1, p.dice)));
+    }
+    modifierInput.value = String(p.constant);
+  }
+
+  facesSel.addEventListener('change', function () { syncNotation(); buildDice(); render(); });
+  countInput.addEventListener('change', function () { countInput.value = String(count()); syncNotation(); buildDice(); });
+  modifierInput.addEventListener('change', syncNotation);
+  notationInput.addEventListener('change', function () { syncControls(); buildDice(); render(); });
+  notationInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); syncControls(); rollDice(); }
+  });
+  rollBtn.addEventListener('click', rollDice);
+  document.getElementById('reset').addEventListener('click', function () {
+    stats.reset();
+    BGP.saveStats(storage(), stats);
+    last.textContent = 'Press Roll';
+    render();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== ' ' && e.code !== 'Space') return;
+    var t = e.target;
+    if (t && t.closest && t.closest('input, select, textarea, button, [contenteditable]')) return;
+    e.preventDefault();
+    rollDice();
+  });
+
+  buildDice();
+  render();
+  if (location.search.indexOf('auto') >= 0) {
+    var q = new URLSearchParams(location.search);
+    if (q.has('notation')) notationInput.value = q.get('notation');
+    else if (q.has('mod')) { modifierInput.value = q.get('mod'); syncNotation(); }
+    setTimeout(rollDice, 300);
+  }
+})();
+</script>
+<script src="../kit/mosaic.js"></script>
+</body>
+</html>

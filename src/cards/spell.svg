@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · spell card (portrait 63x88) — arched art window, cost gem,
+     title banner, type strip and a rules box with flavor line. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 88" width="63mm" height="88mm"
+     class="bgg-card bgg-card--spell" data-category="cards" data-type="spell"
+     data-title="Spell Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: calc(4.1px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.05px; text-anchor: middle; }
+    .type-label { font-size: calc(2.5px * var(--font-scale, 1)); letter-spacing: 0.3px; fill: var(--on-primary); text-anchor: middle; }
+    .cost-num { font-family: var(--font-display); font-weight: 700; font-size: calc(5.2px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .body { font-size: calc(3.1px * var(--font-scale, 1)); }
+    .flavor { font-size: calc(2.8px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.125px; fill: var(--ink-soft); text-anchor: middle; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .art-arch { fill: url(#spell-sky); stroke: var(--ink); stroke-width: .55; }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .strip { fill: var(--primary-2); }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .cost-gem { fill: var(--primary); stroke: var(--gold); stroke-width: .6; }
+    .orb { fill: var(--secondary); stroke: var(--gold); stroke-width: .7; }
+    .orb-ring { fill: none; stroke: var(--gold); stroke-width: .35; stroke-dasharray: 1.2 .9; opacity: .8; }
+    .star { fill: var(--gold); }
+    .divline { stroke: var(--ink-soft); stroke-width: .3; stroke-dasharray: 1 .8; }
+  </style>
+  <defs>
+    <linearGradient id="spell-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="70%" stop-color="var(--paper)"/>
+      <stop offset="100%" stop-color="var(--secondary)"/>
+    </linearGradient>
+    <symbol id="icon-spark" viewBox="0 0 24 24">
+      <path d="M12 2 14 10 22 12 14 14 12 22 10 14 2 12 10 10Z" fill="var(--gold)"/>
+    </symbol>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="61" height="86" rx="3"/>
+    <rect class="frame" x="2.6" y="2.6" width="57.8" height="82.8" rx="2"/>
+  </g>
+  <g id="art-window" data-slot="art">
+    <path class="art-arch" d="M7.5 44 V22 A24 24 0 0 1 55.5 22 V44 Z"/>
+    <circle class="orb" cx="31.5" cy="29.5" r="9.2"/>
+    <circle class="orb-ring" cx="31.5" cy="29.5" r="12.4"/>
+    <use href="#icon-spark" x="27" y="25" width="9" height="9"/>
+    <circle class="star" cx="18.5" cy="24" r="1"/>
+    <circle class="star" cx="44" cy="21" r=".7"/>
+    <circle class="star" cx="41.5" cy="36.5" r=".8"/>
+    <circle class="star" cx="21" cy="38" r=".6"/>
+  </g>
+  <g id="cost" data-slot="icon">
+    <circle class="cost-gem" cx="52.5" cy="11.5" r="5.3"/>
+    <text class="cost-num" x="52.5" y="13.5">3</text>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="5" y="38.5" width="53" height="8" rx="1.6"/>
+    <text class="title" x="31.5" y="44">ARCANE BOLT</text>
+  </g>
+  <g id="type-strip">
+    <rect class="strip" x="5" y="48.5" width="53" height="4.4" rx="2.2"/>
+    <text class="type-label" x="31.5" y="51.6">ARCANE · INSTANT · EVOCATION</text>
+  </g>
+  <g id="text-box">
+    <rect class="panel" x="5" y="55" width="53" height="22" rx="1.4"/>
+    <text class="body" x="7" y="59.5">Deal 2 damage to a target.</text>
+    <text class="body" x="7" y="63.5">If you rolled a 6 this turn,</text>
+    <text class="body" x="7" y="67.5">deal 2 more instead.</text>
+    <line class="divline" x1="7" y1="70.5" x2="56" y2="70.5"/>
+    <text class="flavor" x="7" y="74.3">"The dice decide; the bolt obeys."</text>
+  </g>
+  <g id="footer">
+    <text class="footer" x="31.5" y="81.5">SPELLBOOK · 021</text>
+  </g>
+</svg>

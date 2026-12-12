@@ -10,6 +10,7 @@
     "--ink-soft": "#a89873",
     "--on-primary": "#f3e3b8",
     "--gold": "#c9a227",
+    "--font-scale": "0.95",
     "--font-display": "Georgia, 'Palatino Linotype', serif",
     "--font-body": "Georgia, serif"
   }

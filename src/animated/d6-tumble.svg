@@ -5,7 +5,7 @@
   engraved pips); the whole die group tumbles, shadow reacts anti-phase.
   Scoped keyframes + reduced-motion/print gates per references/animation.md.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="25mm" height="25mm"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 55 55" width="25mm" height="25mm"
      class="bgg-anim bgg-anim--d6-tumble" data-category="animated" data-type="d6-tumble"
      data-title="d6 (tumble spinner)" data-size="25mm" style="{{THEME_VARS}}">
   <style>
@@ -78,12 +78,12 @@
       <use class="pip" href="#pip" x="20.5" y="37"/>
     </g>
     <g id="pips-face3">
-      <use class="pip-lip" href="#pip" x="29.5" y="27.6"/>
-      <use class="pip-lip" href="#pip" x="34" y="25.6"/>
-      <use class="pip-lip" href="#pip" x="38.5" y="23.6"/>
-      <use class="pip" href="#pip" x="29.5" y="27"/>
-      <use class="pip" href="#pip" x="34" y="25"/>
-      <use class="pip" href="#pip" x="38.5" y="23"/>
+      <use class="pip-lip" href="#pip" x="29.5" y="28.6"/>
+      <use class="pip-lip" href="#pip" x="34" y="30.6"/>
+      <use class="pip-lip" href="#pip" x="38.5" y="32.6"/>
+      <use class="pip" href="#pip" x="29.5" y="28"/>
+      <use class="pip" href="#pip" x="34" y="30"/>
+      <use class="pip" href="#pip" x="38.5" y="32"/>
     </g>
 
     <path class="rim" d="M25 6 43 16 43 34 25 44 7 34 7 16Z"/>

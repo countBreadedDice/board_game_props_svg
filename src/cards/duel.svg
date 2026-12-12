@@ -6,13 +6,13 @@
      data-title="Duel Stat Card (Landscape)" data-size="landscape" data-sizes="landscape bridge-landscape" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }
-    .epithet { font-size: 2.8px; font-style: italic; fill: var(--on-primary); opacity: .85; }
-    .headline-val { font-family: var(--font-display); font-weight: 700; font-size: 9px; fill: var(--ink); text-anchor: middle; }
-    .headline-lbl { font-size: 2.4px; letter-spacing: 1.1px; fill: var(--ink-soft); text-anchor: middle; }
-    .stat-lbl { font-size: 3.1px; }
-    .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; text-anchor: end; }
-    .footer { font-size: 2.2px; letter-spacing: .4px; fill: var(--ink-soft); text-anchor: middle; }
+    .name { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); }
+    .epithet { font-size: calc(2.8px * var(--font-scale, 1)); font-style: italic; fill: var(--on-primary); opacity: .85; }
+    .headline-val { font-family: var(--font-display); font-weight: 700; font-size: calc(9px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .headline-lbl { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.275px; fill: var(--ink-soft); text-anchor: middle; }
+    .stat-lbl { font-size: calc(3.1px * var(--font-scale, 1)); }
+    .stat-val { font-family: var(--font-display); font-weight: 700; font-size: calc(3.8px * var(--font-scale, 1)); text-anchor: end; }
+    .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.1px; fill: var(--ink-soft); text-anchor: middle; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .idcard { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
     .portrait { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
@@ -36,7 +36,7 @@
   <g id="identity">
     <rect class="idcard" x="4.5" y="4.5" width="34" height="14" rx="1.8"/>
     <text class="name" x="7" y="10.6">IRONSENTINEL</text>
-    <text class="epithet" x="7" y="15.2">guardian of the low gate</text>
+    <text class="epithet" x="7" y="15.2">guardian of the gate</text>
   </g>
 
   <g id="portrait" data-slot="icon">

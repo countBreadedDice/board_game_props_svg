@@ -3,23 +3,23 @@
  * Minimal-theme SVG markup per prop type (single source: dist/svg), the theme
  * registry from tokens/themes, and applyTheme (CSS-variable rewrite).
  */
-export const THEMES = {"bw-pnp":{"name":"B/W Print & Play","style":{"--paper":"#ffffff","--primary":"#000000","--primary-2":"#1a1a1a","--secondary":"#f0f0f0","--ink":"#000000","--ink-soft":"#4d4d4d","--on-primary":"#ffffff","--gold":"#000000","--font-display":"Georgia, serif","--font-body":"Verdana, Arial, sans-serif"}},"dark-fantasy":{"name":"Dark Fantasy","style":{"--paper":"#241b12","--primary":"#6b4a1f","--primary-2":"#8a5f26","--secondary":"#3a2c18","--ink":"#e8dcc0","--ink-soft":"#a89873","--on-primary":"#f3e3b8","--gold":"#c9a227","--font-display":"Georgia, 'Palatino Linotype', serif","--font-body":"Georgia, serif"}},"kids":{"name":"Kids Bright","style":{"--paper":"#fffdf2","--primary":"#ff5d8f","--primary-2":"#7b5ce6","--secondary":"#ffe066","--ink":"#2d2a32","--ink-soft":"#8a8393","--on-primary":"#ffffff","--gold":"#ff9f1c","--font-display":"'Trebuchet MS', 'Comic Sans MS', sans-serif","--font-body":"Verdana, 'Segoe UI', sans-serif"}},"minimal":{"name":"Minimal Light","style":{"--paper":"#fbfaf7","--primary":"#1f2430","--primary-2":"#39415a","--secondary":"#dde7f2","--ink":"#20242c","--ink-soft":"#6b7280","--on-primary":"#f7f8fa","--gold":"#8a8f9c","--font-display":"'Trebuchet MS', 'Segoe UI', sans-serif","--font-body":"'Segoe UI', Arial, sans-serif"}},"noir":{"name":"Noir Crimson","style":{"--paper":"#18181d","--primary":"#2a2b33","--primary-2":"#3c3d49","--secondary":"#232329","--ink":"#d8d8de","--ink-soft":"#7d7e89","--on-primary":"#eaeaf0","--gold":"#b3162b","--font-display":"Georgia, 'Times New Roman', serif","--font-body":"'Courier New', monospace"}},"scifi":{"name":"Sci-Fi Neon","style":{"--paper":"#0d1526","--primary":"#152447","--primary-2":"#20335f","--secondary":"#12203c","--ink":"#a8dcff","--ink-soft":"#5f7fa6","--on-primary":"#d9f4ff","--gold":"#00e5ff","--font-display":"Bahnschrift, 'Segoe UI', sans-serif","--font-body":"'Segoe UI', sans-serif"}}};
+export const THEMES = {"bw-pnp":{"name":"B/W Print & Play","style":{"--paper":"#ffffff","--primary":"#000000","--primary-2":"#1a1a1a","--secondary":"#f0f0f0","--ink":"#000000","--ink-soft":"#4d4d4d","--on-primary":"#ffffff","--gold":"#000000","--font-scale":"0.92","--font-display":"Georgia, serif","--font-body":"Verdana, Arial, sans-serif"}},"dark-fantasy":{"name":"Dark Fantasy","style":{"--paper":"#241b12","--primary":"#6b4a1f","--primary-2":"#8a5f26","--secondary":"#3a2c18","--ink":"#e8dcc0","--ink-soft":"#a89873","--on-primary":"#f3e3b8","--gold":"#c9a227","--font-scale":"0.95","--font-display":"Georgia, 'Palatino Linotype', serif","--font-body":"Georgia, serif"}},"kids":{"name":"Kids Bright","style":{"--paper":"#fffdf2","--primary":"#ff5d8f","--primary-2":"#7b5ce6","--secondary":"#ffe066","--ink":"#2d2a32","--ink-soft":"#8a8393","--on-primary":"#ffffff","--gold":"#ff9f1c","--font-scale":"0.92","--font-display":"'Trebuchet MS', 'Comic Sans MS', sans-serif","--font-body":"Verdana, 'Segoe UI', sans-serif"}},"minimal":{"name":"Minimal Light","style":{"--paper":"#fbfaf7","--primary":"#1f2430","--primary-2":"#39415a","--secondary":"#dde7f2","--ink":"#20242c","--ink-soft":"#6b7280","--on-primary":"#f7f8fa","--gold":"#8a8f9c","--font-scale":"0.95","--font-display":"'Trebuchet MS', 'Segoe UI', sans-serif","--font-body":"'Segoe UI', Arial, sans-serif"}},"neon":{"name":"Neon Glow","style":{"--paper":"#08020f","--primary":"#ff2d95","--primary-2":"#5b21b6","--secondary":"#161033","--ink":"#e8f6ff","--ink-soft":"#8b9bbd","--on-primary":"#ffffff","--gold":"#00ffc8","--font-scale":"0.95","--font-display":"Bahnschrift, 'Segoe UI', sans-serif","--font-body":"'Segoe UI', sans-serif"}},"noir":{"name":"Noir Crimson","style":{"--paper":"#18181d","--primary":"#2a2b33","--primary-2":"#3c3d49","--secondary":"#232329","--ink":"#d8d8de","--ink-soft":"#7d7e89","--on-primary":"#eaeaf0","--gold":"#b3162b","--font-scale":"0.84","--font-display":"Georgia, 'Times New Roman', serif","--font-body":"'Courier New', monospace"}},"scifi":{"name":"Sci-Fi Neon","style":{"--paper":"#0d1526","--primary":"#152447","--primary-2":"#20335f","--secondary":"#12203c","--ink":"#a8dcff","--ink-soft":"#5f7fa6","--on-primary":"#d9f4ff","--gold":"#00e5ff","--font-scale":"0.95","--font-display":"Bahnschrift, 'Segoe UI', sans-serif","--font-body":"'Segoe UI', sans-serif"}},"wireframe":{"name":"Wireframe","style":{"--paper":"transparent","--primary":"transparent","--primary-2":"transparent","--secondary":"transparent","--ink":"#1f2933","--ink-soft":"#7b8794","--on-primary":"#1f2933","--gold":"#7b8794","--font-scale":"0.84","--font-display":"'Cascadia Code', Consolas, monospace","--font-body":"'Cascadia Code', Consolas, monospace"}}};
 
 export const MATERIALS = {"bone":{"name":"Bone","style":{"--mat-face":"#efe8d4","--mat-face2":"#e3dac2","--mat-face3":"#d8cdb0","--mat-face4":"#cfc2a3","--mat-pip":"#3c3324","--mat-pip-inv":"#efe8d4","--mat-edge":"#5a4d38","--mat-shade":"#3c3324"}},"brass":{"name":"Brass Metal","style":{"--mat-face":"#d8b34c","--mat-face2":"#c39a33","--mat-face3":"#b08a2a","--mat-face4":"#977420","--mat-pip":"#40300b","--mat-pip-inv":"#f6e9bc","--mat-edge":"#6b5312","--mat-shade":"#40300b"}},"jade":{"name":"Jade Resin","style":{"--mat-face":"#2f9e6e","--mat-face2":"#278a5e","--mat-face3":"#1f7550","--mat-face4":"#186041","--mat-pip":"#062616","--mat-pip-inv":"#eafff4","--mat-edge":"#0c3f28","--mat-shade":"#062616"}},"obsidian":{"name":"Obsidian","style":{"--mat-face":"#23262e","--mat-face2":"#1b1e25","--mat-face3":"#2c303a","--mat-face4":"#15171c","--mat-pip":"#f2f4f8","--mat-pip-inv":"#f2f4f8","--mat-edge":"#000000","--mat-shade":"#000000"}},"pearl":{"name":"Pearl Ivory","style":{"--mat-face":"#f6f3ec","--mat-face2":"#ece7dc","--mat-face3":"#e1dbcd","--mat-face4":"#d6cebc","--mat-pip":"#2b2b33","--mat-pip-inv":"#2b2b33","--mat-edge":"#9a9482","--mat-shade":"#2b2b33"}},"ruby":{"name":"Ruby Resin","style":{"--mat-face":"#b3263f","--mat-face2":"#9c1e35","--mat-face3":"#84182b","--mat-face4":"#6d1222","--mat-pip":"#2e060f","--mat-pip-inv":"#ffe9ee","--mat-edge":"#4a0d1b","--mat-shade":"#2e060f"}}};
 
 export const GAME_MANIFESTS = {"ember-duel":{"schemaVersion":1,"name":"ember-duel","title":"Ember Duel","version":"2.0.0","players":{"min":2,"max":2},"zones":[{"id":"deck","visibility":"secret"},{"id":"hand-0","visibility":"owner","owner":0},{"id":"hand-1","visibility":"owner","owner":1},{"id":"table","visibility":"public"},{"id":"discard","visibility":"public"}],"actions":["play","taunt"],"deterministic":true,"entry":"rules.js"}};
 
 export const ART = {
-  "action": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "action": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="action--minimal bgg-card bgg-card--action" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Action Card" data-type="action" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Action Card</title>
   <style>
     .action--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .action--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .action--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-    .action--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .action--minimal .body { font-size: 3.6px; }
-    .action--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .action--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .action--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .action--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: calc(4.4px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .action--minimal .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .action--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .action--minimal .flavor { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .action--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .action--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .action--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .action--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -59,22 +59,22 @@ export const ART = {
   </g>
   <g id="text-box--action--minimal">
     <rect width="53" height="29" x="5" y="48.5" class="panel" rx="1.4"/>
-    <text x="7.5" y="54" class="body">Deal 3 damage to any target.</text>
+    <text x="7.5" y="54" class="body">Deal 3 damage to a target.</text>
     <text x="7.5" y="58.8" class="body">If it is a unit, it cannot</text>
     <text x="7.5" y="63.6" class="body">counterattack this turn.</text>
     <text x="7.5" y="72.6" class="flavor">&quot;Before they hear you coming.&quot;</text>
   </g>
   <text id="footer--action--minimal" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 047</text>
 </svg>`,
-  "banner": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="banner--minimal bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  "banner": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="banner--minimal bgg-card bgg-card--banner" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Mission Banner (Landscape)" data-type="banner" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
   <title>Mission Banner (Landscape)</title>
   <style>
     .banner--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .banner--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); letter-spacing: .15px; text-anchor: middle; }
-    .banner--minimal .type-label { font-size: 2.6px; letter-spacing: 2px; fill: var(--on-primary); text-anchor: middle; }
-    .banner--minimal .col-hd { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: 1px; fill: var(--primary); }
-    .banner--minimal .body { font-size: 2.9px; }
-    .banner--minimal .footer { font-size: 2.2px; letter-spacing: .4px; fill: var(--ink-soft); text-anchor: middle; }
+    .banner--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(4.4px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.037px; text-anchor: middle; }
+    .banner--minimal .type-label { font-size: calc(2.3px * var(--font-scale, 1)); letter-spacing: 0.5px; fill: var(--on-primary); text-anchor: middle; }
+    .banner--minimal .col-hd { font-family: var(--font-display); font-weight: 700; font-size: calc(3px * var(--font-scale, 1)); letter-spacing: 0.25px; fill: var(--primary); }
+    .banner--minimal .body { font-size: calc(2.9px * var(--font-scale, 1)); }
+    .banner--minimal .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.1px; fill: var(--ink-soft); text-anchor: middle; }
     .banner--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .banner--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .banner--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -95,7 +95,7 @@ export const ART = {
   </g>
   <g id="title-band--banner--minimal">
     <rect width="79" height="9" x="4.5" y="4.5" class="banner" rx="1.8"/>
-    <text x="44" y="10.4" class="title">THE LONG MARCH — MISSION BRIEF</text>
+    <text x="44" y="10.4" class="title">THE LONG MARCH</text>
   </g>
   <g id="emblem--banner--minimal" data-slot="icon">
     <circle cx="13" cy="28" r="7.5" class="emblem"/>
@@ -106,20 +106,20 @@ export const ART = {
   <g id="column-1--banner--minimal">
     <rect width="31" height="32" x="23.5" y="16.5" class="panel" rx="1.4"/>
     <text x="25.5" y="21" class="col-hd">MOVE</text>
-    <text x="25.5" y="25.4" class="body">Cross the mountain pass</text>
+    <text x="25.5" y="25.4" class="body">Cross the pass</text>
     <text x="25.5" y="29.4" class="body">before round 8.</text>
     <text x="25.5" y="35.4" class="col-hd">SUPPLY</text>
-    <text x="25.5" y="39.8" class="body">Keep 2+ goods per unit</text>
-    <text x="25.5" y="43.8" class="body">or lose one at upkeep.</text>
+    <text x="25.5" y="39.8" class="body">Keep 2+ goods</text>
+    <text x="25.5" y="43.8" class="body">or lose one.</text>
   </g>
   <g id="column-2--banner--minimal">
     <rect width="27" height="32" x="56.5" y="16.5" class="panel" rx="1.4"/>
     <text x="58.5" y="21" class="col-hd">REWARD</text>
-    <text x="58.5" y="25.4" class="body">+8 score and the pass</text>
-    <text x="58.5" y="29.4" class="body">stays open for you.</text>
+    <text x="58.5" y="25.4" class="body">+8 score; pass</text>
+    <text x="58.5" y="29.4" class="body">stays open.</text>
     <text x="58.5" y="35.4" class="col-hd">FAIL</text>
-    <text x="58.5" y="39.8" class="body">Rivals gain a free</text>
-    <text x="58.5" y="43.8" class="body">fort in the foothills.</text>
+    <text x="58.5" y="39.8" class="body">Rivals gain</text>
+    <text x="58.5" y="43.8" class="body">a free fort.</text>
   </g>
   <path d="M55.7 18.5v28" class="divline"/>
   <g id="footer--banner--minimal">
@@ -127,17 +127,17 @@ export const ART = {
     <text x="44" y="59" class="footer">MATTERS OF THE REALM · 118</text>
   </g>
 </svg>`,
-  "building": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="building--minimal bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "building": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="building--minimal bgg-card bgg-card--building" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Building Card" data-type="building" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Building Card</title>
   <style>
     .building--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .building--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .building--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .building--minimal .body { font-size: 3.6px; }
-    .building--minimal .income { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; fill: var(--on-primary); text-anchor: middle; }
-    .building--minimal .cap { font-size: 2.4px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: end; }
-    .building--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .building--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .building--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .building--minimal .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .building--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .building--minimal .income { font-family: var(--font-display); font-weight: 700; font-size: calc(3.8px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .building--minimal .cap { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--ink-soft); text-anchor: end; }
+    .building--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
+    .building--minimal .hint { font-size: calc(3.4px * var(--font-scale, 1)); letter-spacing: 0.625px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
     .building--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .building--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .building--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -185,11 +185,11 @@ export const ART = {
     <rect width="53" height="19.5" x="5" y="58" class="panel" rx="1.4"/>
     <text x="7.5" y="63" class="body">Place a worker to trade:</text>
     <text x="7.5" y="67.6" class="body">each unused capacity is</text>
-    <text x="7.5" y="72.2" class="body">one extra good at round end.</text>
+    <text x="7.5" y="72.2" class="body">1 extra good at round end.</text>
   </g>
   <text id="footer--building--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 052</text>
 </svg>`,
-  "card-back-landscape": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="card-back-landscape--minimal bgg-card bgg-card--back-landscape" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Card Back (Landscape)" data-type="card-back-landscape" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  "card-back-landscape": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="card-back-landscape--minimal bgg-card bgg-card--back-landscape" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Card Back (Landscape)" data-type="card-back-landscape" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
   <title>Card Back (Landscape)</title>
   <style>
     .card-back-landscape--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
@@ -225,7 +225,7 @@ export const ART = {
     <circle cx="44" cy="31.5" r="1.5" fill="var(--on-primary)"/>
   </g>
 </svg>`,
-  "card-back": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="card-back--minimal bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "card-back": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="card-back--minimal bgg-card bgg-card--back" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo mini tarot" data-title="Card Back" data-type="card-back" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Card Back</title>
   <style>
     .card-back--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
@@ -263,19 +263,19 @@ export const ART = {
     <circle cx="31.5" cy="44" r="1.7" fill="var(--on-primary)"/>
   </g>
 </svg>`,
-  "character": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "character": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="character--minimal bgg-card bgg-card--character" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Character Card" data-type="character" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Character Card</title>
   <style>
     .character--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .character--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--on-primary); letter-spacing: .2px; text-anchor: middle; }
-    .character--minimal .type-label { font-size: 3px; letter-spacing: 1.4px; fill: var(--ink-soft); text-anchor: middle; }
-    .character--minimal .stat-label { font-size: 2.4px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-    .character--minimal .stat-value { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-    .character--minimal .faction { font-family: var(--font-display); font-weight: 700; font-size: 4px; fill: var(--ink); text-anchor: middle; }
-    .character--minimal .body { font-size: 3.6px; }
-    .character--minimal .flavor { font-size: 3.2px; font-style: italic; fill: var(--ink-soft); }
-    .character--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .character--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .character--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(5.4px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.05px; text-anchor: middle; }
+    .character--minimal .type-label { font-size: calc(3px * var(--font-scale, 1)); letter-spacing: 0.35px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--minimal .stat-label { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.25px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--minimal .stat-value { font-family: var(--font-display); font-weight: 700; font-size: calc(5px * var(--font-scale, 1)); text-anchor: middle; }
+    .character--minimal .faction { font-family: var(--font-display); font-weight: 700; font-size: calc(4px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .character--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .character--minimal .flavor { font-size: calc(3.2px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .character--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
+    .character--minimal .hint { font-size: calc(3.4px * var(--font-scale, 1)); letter-spacing: 0.625px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
     .character--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .character--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .character--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -324,23 +324,23 @@ export const ART = {
   <text id="type-strip--character--minimal" x="31.5" y="57" class="type-label">— KNIGHT UNIT —</text>
   <g id="text-box--character--minimal">
     <rect width="53" height="20.5" x="5" y="58.5" class="panel" rx="1.4"/>
-    <text x="7.5" y="63.4" class="body">Rally: give an adjacent unit</text>
-    <text x="7.5" y="68" class="body">+2 defense until end of turn.</text>
+    <text x="7.5" y="63.4" class="body">Rally: give adjacent unit</text>
+    <text x="7.5" y="68" class="body">+2 defense this turn.</text>
     <text x="7.5" y="76" class="flavor">&quot;Steel and patience.&quot;</text>
   </g>
   <text id="footer--character--minimal" x="31.5" y="82.4" class="footer">MATTERS OF THE REALM · 003</text>
 </svg>`,
-  "duel": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="duel--minimal bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  "duel": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="duel--minimal bgg-card bgg-card--duel" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Duel Stat Card (Landscape)" data-type="duel" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
   <title>Duel Stat Card (Landscape)</title>
   <style>
     .duel--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .duel--minimal .name { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); }
-    .duel--minimal .epithet { font-size: 2.8px; font-style: italic; fill: var(--on-primary); opacity: .85; }
-    .duel--minimal .headline-val { font-family: var(--font-display); font-weight: 700; font-size: 9px; fill: var(--ink); text-anchor: middle; }
-    .duel--minimal .headline-lbl { font-size: 2.4px; letter-spacing: 1.1px; fill: var(--ink-soft); text-anchor: middle; }
-    .duel--minimal .stat-lbl { font-size: 3.1px; }
-    .duel--minimal .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 3.8px; text-anchor: end; }
-    .duel--minimal .footer { font-size: 2.2px; letter-spacing: .4px; fill: var(--ink-soft); text-anchor: middle; }
+    .duel--minimal .name { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); }
+    .duel--minimal .epithet { font-size: calc(2.8px * var(--font-scale, 1)); font-style: italic; fill: var(--on-primary); opacity: .85; }
+    .duel--minimal .headline-val { font-family: var(--font-display); font-weight: 700; font-size: calc(9px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .duel--minimal .headline-lbl { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.275px; fill: var(--ink-soft); text-anchor: middle; }
+    .duel--minimal .stat-lbl { font-size: calc(3.1px * var(--font-scale, 1)); }
+    .duel--minimal .stat-val { font-family: var(--font-display); font-weight: 700; font-size: calc(3.8px * var(--font-scale, 1)); text-anchor: end; }
+    .duel--minimal .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.1px; fill: var(--ink-soft); text-anchor: middle; }
     .duel--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .duel--minimal .idcard { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
     .duel--minimal .portrait { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
@@ -360,7 +360,7 @@ export const ART = {
   <g id="identity--duel--minimal">
     <rect width="34" height="14" x="4.5" y="4.5" class="idcard" rx="1.8"/>
     <text x="7" y="10.6" class="name">IRONSENTINEL</text>
-    <text x="7" y="15.2" class="epithet">guardian of the low gate</text>
+    <text x="7" y="15.2" class="epithet">guardian of the gate</text>
   </g>
   <g id="portrait--duel--minimal" data-slot="icon">
     <rect width="34" height="34" x="4.5" y="21" class="portrait" rx="1.6"/>
@@ -398,17 +398,101 @@ export const ART = {
   </g>
   <text id="footer--duel--minimal" x="62.7" y="59.8" class="footer">HIGHEST STAT WINS THE DUEL</text>
 </svg>`,
-  "equipment": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="equipment--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "encounter": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="encounter--minimal bgg-card bgg-card--encounter" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Encounter Card (Landscape)" data-type="encounter" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  <title>Encounter Card (Landscape)</title>
+  <style>
+    .encounter--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .encounter--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(4.2px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.05px; }
+    .encounter--minimal .body { font-size: calc(2.9px * var(--font-scale, 1)); }
+    .encounter--minimal .flavor { font-size: calc(2.7px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .encounter--minimal .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.125px; fill: var(--ink-soft); text-anchor: end; }
+    .encounter--minimal .level-num { font-family: var(--font-display); font-weight: 700; font-size: calc(4.6px * var(--font-scale, 1)); fill: var(--primary); text-anchor: middle; }
+    .encounter--minimal .stat-label { font-family: var(--font-display); font-weight: 700; font-size: calc(2.3px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--on-primary); }
+    .encounter--minimal .stat-value { font-family: var(--font-display); font-weight: 700; font-size: calc(3.6px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: end; }
+    .encounter--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .encounter--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .encounter--minimal .art { fill: url(#night-sky--encounter--minimal); stroke: var(--ink); stroke-width: .55; }
+    .encounter--minimal .moon { fill: var(--gold); }
+    .encounter--minimal .moon-shade { fill: var(--primary); opacity: .25; }
+    .encounter--minimal .hill-back { fill: var(--primary-2); opacity: .5; }
+    .encounter--minimal .hill-front { fill: var(--primary); opacity: .35; }
+    .encounter--minimal .beast { fill: var(--ink); }
+    .encounter--minimal .antler { fill: none; stroke: var(--ink); stroke-width: .5; stroke-linecap: round; }
+    .encounter--minimal .eye { fill: var(--gold); }
+    .encounter--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .encounter--minimal .badge { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .encounter--minimal .stat { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .encounter--minimal .stat-chip { fill: var(--primary); }
+    .encounter--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .encounter--minimal .divline { stroke: var(--ink-soft); stroke-width: .3; stroke-dasharray: 1 .8; }
+  </style>
+  <defs>
+    <linearGradient id="night-sky--encounter--minimal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--primary-2)"/>
+      <stop offset="55%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+  <g id="card-face--encounter--minimal">
+    <rect width="86" height="61" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="82.4" height="57.4" x="2.8" y="2.8" class="frame" rx="2"/>
+  </g>
+  <g id="art-slot--encounter--minimal" data-slot="art">
+    <rect width="79" height="26" x="4.5" y="4.5" class="art" rx="1.6"/>
+    <circle cx="67" cy="14.5" r="5.6" class="moon"/>
+    <circle cx="64.8" cy="13.2" r="4.6" class="moon-shade"/>
+    <path d="m4.5 30.5 12.5-11L28 26l13-10 14 11 14-7 14.5 8v2.5Z" class="hill-back"/>
+    <path d="M4.5 30.5 20 24l13 4 14-6 15 8 14-6 7.5 3v3.5Z" class="hill-front"/>
+    <g id="warden--encounter--minimal" transform="translate(43 21)">
+      <path d="M-6.2 7.5c0-4.9 3-7.9 6.2-7.9s6.2 3 6.2 7.9Z" class="beast"/>
+      <circle cy="-3.8" r="3.2" class="beast"/>
+      <path d="m-2.4-6.2-2.4-3.4m3.7 2.7-.9-3.7m4.4 4.4 2.4-3.4M1.1-6.9l.9-3.7" class="antler"/>
+      <circle cx="-1.1" cy="-4.3" r=".5" class="eye"/>
+      <circle cx="1.1" cy="-4.3" r=".5" class="eye"/>
+    </g>
+  </g>
+  <g id="level-badge--encounter--minimal" data-slot="icon">
+    <circle cx="76.5" cy="10" r="5.2" class="badge"/>
+    <text x="76.5" y="11.8" class="level-num">4</text>
+  </g>
+  <g id="title-band--encounter--minimal">
+    <rect width="55" height="8" x="4.5" y="26" class="banner" rx="1.6"/>
+    <text x="7" y="31.4" class="title">THE HOLLOW WARDEN</text>
+  </g>
+  <g id="stat-row--encounter--minimal">
+    <rect width="24.5" height="6" x="4.5" y="37.5" class="stat" rx="3"/>
+    <rect width="8.5" height="6" x="4.5" y="37.5" class="stat-chip" rx="3"/>
+    <text x="6.4" y="41.4" class="stat-label">HP</text>
+    <text x="26.6" y="41.6" class="stat-value">12</text>
+    <rect width="24.5" height="6" x="31.25" y="37.5" class="stat" rx="3"/>
+    <rect width="8.5" height="6" x="31.25" y="37.5" class="stat-chip" rx="3"/>
+    <text x="33.15" y="41.4" class="stat-label">ATK</text>
+    <text x="53.35" y="41.6" class="stat-value">4</text>
+    <rect width="24.5" height="6" x="58" y="37.5" class="stat" rx="3"/>
+    <rect width="8.5" height="6" x="58" y="37.5" class="stat-chip" rx="3"/>
+    <text x="59.9" y="41.4" class="stat-label">DEF</text>
+    <text x="80.1" y="41.6" class="stat-value">2</text>
+  </g>
+  <g id="text-box--encounter--minimal">
+    <rect width="79" height="11.5" x="4.5" y="46.5" class="panel" rx="1.4"/>
+    <text x="6.5" y="50.3" class="body">When the Warden takes damage, each hero</text>
+    <text x="6.5" y="54" class="body">loses 1 stamina unless they rolled 5+.</text>
+    <path d="M6.5 55.8h75" class="divline"/>
+    <text x="6.5" y="58.7" class="flavor">&quot;Nothing hollow ever dies once.&quot;</text>
+  </g>
+  <text id="footer--encounter--minimal" x="83.5" y="60.4" class="footer">ENCOUNTER · 207</text>
+</svg>`,
+  "equipment": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="equipment--minimal bgg-card bgg-card--equipment" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Equipment Card" data-type="equipment" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Equipment Card</title>
   <style>
     .equipment--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .equipment--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .equipment--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-    .equipment--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .equipment--minimal .body { font-size: 3.6px; }
-    .equipment--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .equipment--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .equipment--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .equipment--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .equipment--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: calc(4.4px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .equipment--minimal .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .equipment--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .equipment--minimal .flavor { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .equipment--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
+    .equipment--minimal .hint { font-size: calc(3.4px * var(--font-scale, 1)); letter-spacing: 0.625px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
     .equipment--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .equipment--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .equipment--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -416,7 +500,7 @@ export const ART = {
     .equipment--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .equipment--minimal .art { fill: url(#art-bg--equipment--minimal); stroke: var(--ink); stroke-width: .55; }
     .equipment--minimal .slot-icon { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
-    .equipment--minimal .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: 3.4px; fill: var(--ink); text-anchor: middle; }
+    .equipment--minimal .slot-letter { font-family: var(--font-display); font-weight: 700; font-size: calc(3.4px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
     .equipment--minimal .pip-full { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
     .equipment--minimal .pip-lost { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .35; stroke-dasharray: .8 .5; }
     .equipment--minimal .debug { fill: none; stroke: #e91e63; stroke-width: .25; stroke-dasharray: 1.2 .9; opacity: 0; }
@@ -467,21 +551,21 @@ export const ART = {
   </g>
   <g id="text-box--equipment--minimal">
     <rect width="53" height="19.5" x="5" y="58.5" class="panel" rx="1.4"/>
-    <text x="7.5" y="63.4" class="body">Equip: +2 defense while this</text>
-    <text x="7.5" y="68" class="body">item has at least 1 durability.</text>
+    <text x="7.5" y="63.4" class="body">Equip: +2 defense</text>
+    <text x="7.5" y="68" class="body">while durability lasts.</text>
     <text x="7.5" y="75.6" class="flavor">&quot;Not pretty. Effective.&quot;</text>
   </g>
   <text id="footer--equipment--minimal" x="31.5" y="82" class="footer">MATTERS OF THE REALM · 021</text>
 </svg>`,
-  "event": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="event--minimal bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "event": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="event--minimal bgg-card bgg-card--event" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Event Card" data-type="event" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Event Card</title>
   <style>
     .event--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .event--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .event--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .event--minimal .body { font-size: 3.6px; }
-    .event--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .event--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .event--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .event--minimal .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .event--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .event--minimal .flavor { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .event--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .event--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .event--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .event--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -513,20 +597,20 @@ export const ART = {
   </g>
   <g id="text-box--event--minimal">
     <rect width="53" height="27.5" x="5" y="50" class="panel" rx="1.4"/>
-    <text x="7.5" y="55.4" class="body">All players gain 1 trade good.</text>
-    <text x="7.5" y="60.2" class="body">Then, the active player draws</text>
-    <text x="7.5" y="65" class="body">and discards one card.</text>
+    <text x="7.5" y="55.4" class="body">All gain 1 trade good.</text>
+    <text x="7.5" y="60.2" class="body">Then the active player</text>
+    <text x="7.5" y="65" class="body">draws and discards one.</text>
     <text x="7.5" y="73" class="flavor">&quot;Dust, spices, and rumors.&quot;</text>
   </g>
   <text id="footer--event--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 061</text>
 </svg>`,
-  "mini-card": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="mini-card--minimal bgg-card bgg-card--mini" data-category="cards" data-debug="off" data-size="mini" data-title="Mini Resource Card" data-type="mini-card" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 44 67">
+  "mini-card": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="44mm" height="67mm" class="mini-card--minimal bgg-card bgg-card--mini" data-category="cards" data-debug="off" data-size="mini" data-title="Mini Resource Card" data-type="mini-card" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 44 67">
   <title>Mini Resource Card</title>
   <style>
     .mini-card--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .mini-card--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.2px; fill: var(--on-primary); text-anchor: middle; letter-spacing: .2px; }
-    .mini-card--minimal .qty { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--ink); text-anchor: middle; }
-    .mini-card--minimal .note { font-size: 2.6px; fill: var(--ink-soft); text-anchor: middle; }
+    .mini-card--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.2px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; letter-spacing: 0.05px; }
+    .mini-card--minimal .qty { font-family: var(--font-display); font-weight: 700; font-size: calc(5.6px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .mini-card--minimal .note { font-size: calc(2.6px * var(--font-scale, 1)); fill: var(--ink-soft); text-anchor: middle; }
     .mini-card--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
     .mini-card--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .4; }
     .mini-card--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .4; }
@@ -556,17 +640,17 @@ export const ART = {
     <text x="22" y="60.5" class="note">trade at 1:1</text>
   </g>
 </svg>`,
-  "monster": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="monster--minimal bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "monster": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="monster--minimal bgg-card bgg-card--monster" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Monster Card" data-type="monster" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Monster Card</title>
   <style>
     .monster--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .monster--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .monster--minimal .body { font-size: 3.6px; }
-    .monster--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .monster--minimal .stat-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
-    .monster--minimal .stat-val { font-family: var(--font-display); font-weight: 700; font-size: 5px; text-anchor: middle; }
-    .monster--minimal .danger-lbl { font-size: 2.2px; letter-spacing: 1px; fill: var(--ink-soft); text-anchor: middle; }
-    .monster--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .monster--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .monster--minimal .flavor { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .monster--minimal .stat-lbl { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--minimal .stat-val { font-family: var(--font-display); font-weight: 700; font-size: calc(5px * var(--font-scale, 1)); text-anchor: middle; }
+    .monster--minimal .danger-lbl { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.25px; fill: var(--ink-soft); text-anchor: middle; }
+    .monster--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .monster--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .monster--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .monster--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -617,21 +701,21 @@ export const ART = {
   </g>
   <g id="text-box--monster--minimal">
     <rect width="53" height="22" x="5" y="55.5" class="panel" rx="1.4"/>
-    <text x="7.5" y="60.6" class="body">Ambush: when revealed, steal</text>
-    <text x="7.5" y="65.2" class="body">2 goods from the richest trader.</text>
-    <text x="7.5" y="73.8" class="flavor">&quot;It digs where the coin sleeps.&quot;</text>
+    <text x="7.5" y="60.6" class="body">Ambush: steal</text>
+    <text x="7.5" y="65.2" class="body">2 goods from the richest.</text>
+    <text x="7.5" y="73.8" class="flavor">&quot;It digs where coins sleep.&quot;</text>
   </g>
   <text id="footer--monster--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 074</text>
 </svg>`,
-  "mystic": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="70mm" height="120mm" class="mystic--minimal bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 70 120">
+  "mystic": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="70mm" height="120mm" class="mystic--minimal bgg-card bgg-card--mystic" data-category="cards" data-debug="off" data-size="tarot" data-title="Mystic Card (Tarot)" data-type="mystic" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 70 120">
   <title>Mystic Card (Tarot)</title>
   <style>
     .mystic--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .mystic--minimal .numeral { font-family: var(--font-display); font-weight: 700; font-size: 6.5px; fill: var(--on-primary); letter-spacing: 1.5px; text-anchor: middle; }
-    .mystic--minimal .name { font-family: var(--font-display); font-weight: 700; font-size: 5.6px; fill: var(--on-primary); letter-spacing: 2.2px; text-anchor: middle; }
-    .mystic--minimal .meaning { font-size: 3.4px; font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
-    .mystic--minimal .footer { font-size: 2.4px; letter-spacing: .6px; fill: var(--ink-soft); text-anchor: middle; }
-    .mystic--minimal .hint { font-size: 3.6px; letter-spacing: 3px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
+    .mystic--minimal .numeral { font-family: var(--font-display); font-weight: 700; font-size: calc(6.5px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.375px; text-anchor: middle; }
+    .mystic--minimal .name { font-family: var(--font-display); font-weight: 700; font-size: calc(5.6px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.55px; text-anchor: middle; }
+    .mystic--minimal .meaning { font-size: calc(3.4px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.15px; fill: var(--ink-soft); text-anchor: middle; }
+    .mystic--minimal .hint { font-size: calc(3.6px * var(--font-scale, 1)); letter-spacing: 0.75px; text-anchor: middle; fill: var(--ink-soft); opacity: .5; }
     .mystic--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
     .mystic--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .6; }
     .mystic--minimal .crown { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
@@ -667,16 +751,16 @@ export const ART = {
     <text x="35" y="112.8" class="footer">UPRIGHT REVERSED: PATIENCE</text>
   </g>
 </svg>`,
-  "objective": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="objective--minimal bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "objective": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="objective--minimal bgg-card bgg-card--objective" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Objective Card" data-type="objective" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Objective Card</title>
   <style>
     .objective--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .objective--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .objective--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .objective--minimal .body { font-size: 3.6px; }
-    .objective--minimal .value { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
-    .objective--minimal .value-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
-    .objective--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .objective--minimal .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .objective--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .objective--minimal .value { font-family: var(--font-display); font-weight: 700; font-size: calc(6px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .objective--minimal .value-lbl { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--ink-soft); text-anchor: middle; }
+    .objective--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .objective--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .objective--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .objective--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -707,25 +791,26 @@ export const ART = {
     <circle cx="9.5" cy="41" r="2" class="check"/>
     <text x="13.5" y="42.2" class="body">Ally 2 guilds</text>
     <circle cx="9.5" cy="50.5" r="2" class="check"/>
-    <text x="13.5" y="51.7" class="body">End of round 6</text>
+    <text x="13.5" y="51.7" class="body">Round 6 ends</text>
   </g>
   <g id="text-box--objective--minimal">
     <rect width="53" height="18" x="5" y="59.5" class="panel" rx="1.4"/>
-    <text x="7.5" y="64.6" class="body">Score when all four conditions</text>
-    <text x="7.5" y="69.2" class="body">are met; partial progress scores 0.</text>
+    <text x="7.5" y="64.6" class="body">Score all four conditions</text>
+    <text x="7.5" y="69.2" class="body">are met; partial progress</text>
+    <text x="7.5" y="73.8" class="body">scores 0.</text>
   </g>
   <text id="footer--objective--minimal" x="31.5" y="81.4" class="footer">MATTERS OF THE REALM · 088</text>
 </svg>`,
-  "reference": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="reference--minimal bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "reference": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="reference--minimal bgg-card bgg-card--reference" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Reference Card" data-type="reference" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Reference Card</title>
   <style>
     .reference--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .reference--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .reference--minimal .sec { font-family: var(--font-display); font-weight: 700; font-size: 3px; letter-spacing: .55px; fill: var(--on-primary); text-anchor: middle; }
-    .reference--minimal .row { font-size: 3.1px; }
-    .reference--minimal .row-hd { font-size: 3.1px; font-weight: 700; }
-    .reference--minimal .val { font-size: 3.1px; text-anchor: end; }
-    .reference--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .reference--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .reference--minimal .sec { font-family: var(--font-display); font-weight: 700; font-size: calc(3px * var(--font-scale, 1)); letter-spacing: 0.138px; fill: var(--on-primary); text-anchor: middle; }
+    .reference--minimal .row { font-size: calc(3.1px * var(--font-scale, 1)); }
+    .reference--minimal .row-hd { font-size: calc(3.1px * var(--font-scale, 1)); font-weight: 700; }
+    .reference--minimal .val { font-size: calc(3.1px * var(--font-scale, 1)); text-anchor: end; }
+    .reference--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .reference--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .reference--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
     .reference--minimal .sechead { fill: var(--primary-2); }
@@ -770,17 +855,17 @@ export const ART = {
   </g>
   <text id="footer--reference--minimal" x="31.5" y="79.4" class="footer">KEEP FACE-UP · ALL PLAYERS</text>
 </svg>`,
-  "resource": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--minimal bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "resource": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="resource--minimal bgg-card bgg-card--resource" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Resource Card" data-type="resource" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Resource Card</title>
   <style>
     .resource--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .resource--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .resource--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: 4.4px; fill: var(--on-primary); text-anchor: middle; }
-    .resource--minimal .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .resource--minimal .body { font-size: 3.6px; }
-    .resource--minimal .flavor { font-size: 3.3px; font-style: italic; fill: var(--ink-soft); }
-    .resource--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
-    .resource--minimal .hint { font-size: 3.4px; letter-spacing: 2.5px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .resource--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .resource--minimal .cost { font-family: var(--font-display); font-weight: 700; font-size: calc(4.4px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .resource--minimal .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .resource--minimal .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .resource--minimal .flavor { font-size: calc(3.3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .resource--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
+    .resource--minimal .hint { font-size: calc(3.4px * var(--font-scale, 1)); letter-spacing: 0.625px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
     .resource--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .resource--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .resource--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -827,16 +912,16 @@ export const ART = {
   </g>
   <text id="footer--resource--minimal" x="31.5" y="81.6" class="footer">MATTERS OF THE REALM · 012</text>
 </svg>`,
-  "rules": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="rules--minimal bgg-card bgg-card--rules" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Rules Card" data-type="rules" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "rules": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="rules--minimal bgg-card bgg-card--rules" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Rules Card" data-type="rules" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Rules Card</title>
   <style>
     .rules--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .rules--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .rules--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: 4.2px; fill: var(--on-primary); text-anchor: middle; }
-    .rules--minimal .body { font-size: 3.4px; }
-    .rules--minimal .example-lbl { font-size: 2.4px; letter-spacing: 1.2px; fill: var(--ink-soft); text-anchor: middle; }
-    .rules--minimal .example { font-size: 3.1px; font-style: italic; }
-    .rules--minimal .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .rules--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .rules--minimal .num { font-family: var(--font-display); font-weight: 700; font-size: calc(4.2px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .rules--minimal .body { font-size: calc(3.4px * var(--font-scale, 1)); }
+    .rules--minimal .example-lbl { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.3px; fill: var(--ink-soft); text-anchor: middle; }
+    .rules--minimal .example { font-size: calc(3.1px * var(--font-scale, 1)); font-style: italic; }
+    .rules--minimal .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .rules--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .rules--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
     .rules--minimal .numdisc { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
@@ -886,15 +971,15 @@ export const ART = {
   </g>
   <text id="footer--rules--minimal" x="31.5" y="81.6" class="footer">RULEBOOK §4.2 · P.37</text>
 </svg>`,
-  "scene": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="scene--minimal bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
+  "scene": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="88mm" height="63mm" class="scene--minimal bgg-card bgg-card--scene" data-category="cards" data-debug="off" data-size="landscape" data-sizes="landscape bridge-landscape" data-title="Scene Card (Landscape)" data-type="scene" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 88 63">
   <title>Scene Card (Landscape)</title>
   <style>
     .scene--minimal text { font-family: var(--font-body); fill: var(--ink); }
-    .scene--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; }
-    .scene--minimal .type-label { font-size: 2.8px; letter-spacing: 1.5px; fill: var(--on-primary); text-anchor: middle; }
-    .scene--minimal .body { font-size: 3.4px; }
-    .scene--minimal .flavor { font-size: 3px; font-style: italic; fill: var(--ink-soft); }
-    .scene--minimal .footer { font-size: 2.3px; letter-spacing: .4px; fill: var(--ink-soft); }
+    .scene--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; }
+    .scene--minimal .type-label { font-size: calc(2.8px * var(--font-scale, 1)); letter-spacing: 0.375px; fill: var(--on-primary); text-anchor: middle; }
+    .scene--minimal .body { font-size: calc(3.4px * var(--font-scale, 1)); }
+    .scene--minimal .flavor { font-size: calc(3px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .scene--minimal .footer { font-size: calc(2.3px * var(--font-scale, 1)); letter-spacing: 0.1px; fill: var(--ink-soft); }
     .scene--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .scene--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .scene--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -902,7 +987,7 @@ export const ART = {
     .scene--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
     .scene--minimal .art { fill: url(#art-bg--scene--minimal); stroke: var(--ink); stroke-width: .55; }
     .scene--minimal .icon-cell { fill: var(--secondary); stroke: var(--gold); stroke-width: .5; }
-    .scene--minimal .hint { font-size: 3.2px; letter-spacing: 2.4px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
+    .scene--minimal .hint { font-size: calc(3.2px * var(--font-scale, 1)); letter-spacing: 0.6px; text-anchor: middle; fill: var(--ink-soft); opacity: .55; }
   </style>
   <defs>
     <linearGradient id="art-bg--scene--minimal" x1="0" x2="1" y1="0" y2="0">
@@ -929,7 +1014,7 @@ export const ART = {
   </g>
   <g id="title-band--scene--minimal">
     <rect width="56" height="9" x="4.5" y="4.5" class="banner" rx="1.8"/>
-    <text x="7.5" y="10.4" class="title">MARKET SQUARE AT DAWN</text>
+    <text x="7.5" y="10.4" class="title">MARKET SQUARE</text>
   </g>
   <g id="icon-column--scene--minimal" data-slot="icon">
     <rect width="14" height="14" x="4.5" y="16" class="icon-cell" rx="1.6"/>
@@ -943,12 +1028,81 @@ export const ART = {
   </g>
   <g id="text-box--scene--minimal">
     <rect width="62.5" height="11" x="21" y="45.5" class="panel" rx="1.4"/>
-    <text x="23.5" y="50" class="body">First player places one extra worker here.</text>
-    <text x="23.5" y="54" class="flavor">&quot;Every deal starts before the stalls open.&quot;</text>
+    <text x="23.5" y="49.4" class="body">First player places one</text>
+    <text x="23.5" y="52.6" class="body">extra worker here.</text>
+    <text x="23.5" y="55.6" class="flavor">&quot;Deals start early.&quot;</text>
   </g>
   <text id="footer--scene--minimal" x="68" y="60.2" class="footer">· 103 ·</text>
 </svg>`,
-  "d2-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d2-iso--minimal bgg-die bgg-die--d2-iso" data-category="dice" data-size="25mm" data-title="d2 (Spindle)" data-type="d2-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "spell": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="63mm" height="88mm" class="spell--minimal bgg-card bgg-card--spell" data-category="cards" data-debug="off" data-size="poker" data-sizes="poker bridge jumbo" data-title="Spell Card" data-type="spell" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  <title>Spell Card</title>
+  <style>
+    .spell--minimal text { font-family: var(--font-body); fill: var(--ink); }
+    .spell--minimal .title { font-family: var(--font-display); font-weight: 700; font-size: calc(4.1px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.05px; text-anchor: middle; }
+    .spell--minimal .type-label { font-size: calc(2.5px * var(--font-scale, 1)); letter-spacing: 0.3px; fill: var(--on-primary); text-anchor: middle; }
+    .spell--minimal .cost-num { font-family: var(--font-display); font-weight: 700; font-size: calc(5.2px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: middle; }
+    .spell--minimal .body { font-size: calc(3.1px * var(--font-scale, 1)); }
+    .spell--minimal .flavor { font-size: calc(2.8px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .spell--minimal .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.125px; fill: var(--ink-soft); text-anchor: middle; }
+    .spell--minimal .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .spell--minimal .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .spell--minimal .art-arch { fill: url(#spell-sky--spell--minimal); stroke: var(--ink); stroke-width: .55; }
+    .spell--minimal .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .spell--minimal .strip { fill: var(--primary-2); }
+    .spell--minimal .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .spell--minimal .cost-gem { fill: var(--primary); stroke: var(--gold); stroke-width: .6; }
+    .spell--minimal .orb { fill: var(--secondary); stroke: var(--gold); stroke-width: .7; }
+    .spell--minimal .orb-ring { fill: none; stroke: var(--gold); stroke-width: .35; stroke-dasharray: 1.2 .9; opacity: .8; }
+    .spell--minimal .star { fill: var(--gold); }
+    .spell--minimal .divline { stroke: var(--ink-soft); stroke-width: .3; stroke-dasharray: 1 .8; }
+  </style>
+  <defs>
+    <linearGradient id="spell-sky--spell--minimal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="70%" stop-color="var(--paper)"/>
+      <stop offset="100%" stop-color="var(--secondary)"/>
+    </linearGradient>
+    <symbol id="icon-spark--spell--minimal" viewBox="0 0 24 24">
+      <path fill="var(--gold)" d="m12 2 2 8 8 2-8 2-2 8-2-8-8-2 8-2Z"/>
+    </symbol>
+  </defs>
+  <g id="card-face--spell--minimal">
+    <rect width="61" height="86" x="1" y="1" class="card-face" rx="3"/>
+    <rect width="57.8" height="82.8" x="2.6" y="2.6" class="frame" rx="2"/>
+  </g>
+  <g id="art-window--spell--minimal" data-slot="art">
+    <path d="M7.5 44V22a24 24 0 0 1 48 0v22Z" class="art-arch"/>
+    <circle cx="31.5" cy="29.5" r="9.2" class="orb"/>
+    <circle cx="31.5" cy="29.5" r="12.4" class="orb-ring"/>
+    <use width="9" height="9" x="27" y="25" href="#icon-spark--spell--minimal"/>
+    <circle cx="18.5" cy="24" r="1" class="star"/>
+    <circle cx="44" cy="21" r=".7" class="star"/>
+    <circle cx="41.5" cy="36.5" r=".8" class="star"/>
+    <circle cx="21" cy="38" r=".6" class="star"/>
+  </g>
+  <g id="cost--spell--minimal" data-slot="icon">
+    <circle cx="52.5" cy="11.5" r="5.3" class="cost-gem"/>
+    <text x="52.5" y="13.5" class="cost-num">3</text>
+  </g>
+  <g id="title-band--spell--minimal">
+    <rect width="53" height="8" x="5" y="38.5" class="banner" rx="1.6"/>
+    <text x="31.5" y="44" class="title">ARCANE BOLT</text>
+  </g>
+  <g id="type-strip--spell--minimal">
+    <rect width="53" height="4.4" x="5" y="48.5" class="strip" rx="2.2"/>
+    <text x="31.5" y="51.6" class="type-label">ARCANE · INSTANT · EVOCATION</text>
+  </g>
+  <g id="text-box--spell--minimal">
+    <rect width="53" height="22" x="5" y="55" class="panel" rx="1.4"/>
+    <text x="7" y="59.5" class="body">Deal 2 damage to a target.</text>
+    <text x="7" y="63.5" class="body">If you rolled a 6 this turn,</text>
+    <text x="7" y="67.5" class="body">deal 2 more instead.</text>
+    <path d="M7 70.5h49" class="divline"/>
+    <text x="7" y="74.3" class="flavor">&quot;The dice decide; the bolt obeys.&quot;</text>
+  </g>
+  <text id="footer--spell--minimal" x="31.5" y="81.5" class="footer">SPELLBOOK · 021</text>
+</svg>`,
+  "d2-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d2-iso--minimal bgg-die bgg-die--d2-iso" data-category="dice" data-size="25mm" data-title="d2 (Spindle)" data-type="d2-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>d2 (Spindle)</title>
   <style>
     .d2-iso--minimal .lens-a { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
@@ -967,7 +1121,7 @@ export const ART = {
     <text x="33" y="25" class="num">2</text>
   </g>
 </svg>`,
-  "d3-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--minimal bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "d3-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d3-iso--minimal bgg-die bgg-die--d3-iso" data-category="dice" data-size="25mm" data-title="d3 (Rounded Prism)" data-type="d3-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>d3 (Rounded Prism)</title>
   <style>
     .d3-iso--minimal .cap { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: 1; }
@@ -988,7 +1142,7 @@ export const ART = {
     <text x="33" y="34" class="num num-inv">2</text>
   </g>
 </svg>`,
-  "d3-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="60mm" height="68mm" class="d3-net--minimal bgg-die bgg-die--d3-net" data-category="dice" data-debug="off" data-title="d3 Net (print)" data-type="d3-net" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 60 68">
+  "d3-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="60mm" height="68mm" class="d3-net--minimal bgg-die bgg-die--d3-net" data-category="dice" data-debug="off" data-title="d3 Net (print)" data-type="d3-net" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 60 68">
   <title>d3 Net (print)</title>
   <style>
     .d3-net--minimal .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
@@ -1015,7 +1169,7 @@ export const ART = {
   </g>
   <text x="1.5" y="64" class="note">D3 net · print at 100% · fold around band, glue caps</text>
 </svg>`,
-  "d4-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d4-iso--minimal bgg-die bgg-die--d4-iso" data-category="dice" data-size="25mm" data-title="d4 (Isometric)" data-type="d4-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "d4-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d4-iso--minimal bgg-die bgg-die--d4-iso" data-category="dice" data-size="25mm" data-title="d4 (Isometric)" data-type="d4-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>d4 (Isometric)</title>
   <style>
     .d4-iso--minimal .f-left { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
@@ -1035,7 +1189,7 @@ export const ART = {
     <text x="32" y="27" class="num-dark">4</text>
   </g>
 </svg>`,
-  "d6-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--minimal bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "d6-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-iso--minimal bgg-die bgg-die--d6-iso" data-category="dice" data-debug="off" data-title="d6 (Isometric)" data-type="d6-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>d6 (Isometric)</title>
   <style>
     .d6-iso--minimal .body { fill: var(--mat-face, var(--paper)); stroke: var(--mat-face, var(--paper)); stroke-width: 5; stroke-linejoin: round; }
@@ -1072,17 +1226,17 @@ export const ART = {
       <use x="20.5" y="37" class="pip" href="#pip--d6-iso--minimal"/>
     </g>
     <g id="pips-face3--d6-iso--minimal">
-      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
-      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
-      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
-      <use x="29.5" y="27" class="pip" href="#pip--d6-iso--minimal"/>
-      <use x="34" y="25" class="pip" href="#pip--d6-iso--minimal"/>
-      <use x="38.5" y="23" class="pip" href="#pip--d6-iso--minimal"/>
+      <use x="29.5" y="28.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="34" y="30.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="38.5" y="32.6" class="pip-lip" href="#pip--d6-iso--minimal"/>
+      <use x="29.5" y="28" class="pip" href="#pip--d6-iso--minimal"/>
+      <use x="34" y="30" class="pip" href="#pip--d6-iso--minimal"/>
+      <use x="38.5" y="32" class="pip" href="#pip--d6-iso--minimal"/>
     </g>
     <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>`,
-  "d6-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" class="d6-net--minimal bgg-die bgg-die--d6-net" data-category="dice" data-debug="off" data-title="d6 Net (print)" data-type="d6-net" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 60 80">
+  "d6-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" class="d6-net--minimal bgg-die bgg-die--d6-net" data-category="dice" data-debug="off" data-title="d6 Net (print)" data-type="d6-net" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 60 80">
   <title>d6 Net (print)</title>
   <style>
     .d6-net--minimal .cell { fill: var(--paper); stroke: var(--ink); stroke-width: .7; }
@@ -1148,7 +1302,7 @@ export const ART = {
     <text x="21.4" y="63.4" class="face-num">5</text>
   </g>
 </svg>`,
-  "d8-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d8-iso--minimal bgg-die bgg-die--d8-iso" data-category="dice" data-size="25mm" data-title="d8 (Isometric)" data-type="d8-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "d8-iso": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d8-iso--minimal bgg-die bgg-die--d8-iso" data-category="dice" data-size="25mm" data-title="d8 (Isometric)" data-type="d8-iso" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>d8 (Isometric)</title>
   <style>
     .d8-iso--minimal .f-nw { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .9; stroke-linejoin: round; }
@@ -1171,7 +1325,7 @@ export const ART = {
     <text x="31" y="33" class="num-light">8</text>
   </g>
 </svg>`,
-  "die-face-1": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-1--minimal bgg-die bgg-die--face-1" data-category="dice" data-size="20mm" data-title="Die Face 1" data-type="die-face-1" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  "die-face-1": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-1--minimal bgg-die bgg-die--face-1" data-category="dice" data-size="20mm" data-title="Die Face 1" data-type="die-face-1" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
   <title>Die Face 1</title>
   <style>
     .face-1--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
@@ -1185,7 +1339,7 @@ export const ART = {
     <use x="20" y="20" class="pip" href="#pip--face-1--minimal"/>
   </g>
 </svg>`,
-  "die-face-2": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-2--minimal bgg-die bgg-die--face-2" data-category="dice" data-size="20mm" data-title="Die Face 2" data-type="die-face-2" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  "die-face-2": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-2--minimal bgg-die bgg-die--face-2" data-category="dice" data-size="20mm" data-title="Die Face 2" data-type="die-face-2" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
   <title>Die Face 2</title>
   <style>
     .face-2--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
@@ -1200,7 +1354,7 @@ export const ART = {
     <use x="29" y="29" class="pip" href="#pip--face-2--minimal"/>
   </g>
 </svg>`,
-  "die-face-3": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-3--minimal bgg-die bgg-die--face-3" data-category="dice" data-size="20mm" data-title="Die Face 3" data-type="die-face-3" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  "die-face-3": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-3--minimal bgg-die bgg-die--face-3" data-category="dice" data-size="20mm" data-title="Die Face 3" data-type="die-face-3" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
   <title>Die Face 3</title>
   <style>
     .face-3--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
@@ -1216,7 +1370,7 @@ export const ART = {
     <use x="29" y="29" class="pip" href="#pip--face-3--minimal"/>
   </g>
 </svg>`,
-  "die-face-4": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-4--minimal bgg-die bgg-die--face-4" data-category="dice" data-size="20mm" data-title="Die Face 4" data-type="die-face-4" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  "die-face-4": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-4--minimal bgg-die bgg-die--face-4" data-category="dice" data-size="20mm" data-title="Die Face 4" data-type="die-face-4" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
   <title>Die Face 4</title>
   <style>
     .face-4--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
@@ -1233,7 +1387,7 @@ export const ART = {
     <use x="29" y="29" class="pip" href="#pip--face-4--minimal"/>
   </g>
 </svg>`,
-  "die-face-5": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-5--minimal bgg-die bgg-die--face-5" data-category="dice" data-size="20mm" data-title="Die Face 5" data-type="die-face-5" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  "die-face-5": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-5--minimal bgg-die bgg-die--face-5" data-category="dice" data-size="20mm" data-title="Die Face 5" data-type="die-face-5" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
   <title>Die Face 5</title>
   <style>
     .face-5--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
@@ -1251,7 +1405,7 @@ export const ART = {
     <use x="29" y="29" class="pip" href="#pip--face-5--minimal"/>
   </g>
 </svg>`,
-  "die-face-6": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-6--minimal bgg-die bgg-die--face-6" data-category="dice" data-size="20mm" data-title="Die Face 6" data-type="die-face-6" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
+  "die-face-6": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="face-6--minimal bgg-die bgg-die--face-6" data-category="dice" data-size="20mm" data-title="Die Face 6" data-type="die-face-6" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 40">
   <title>Die Face 6</title>
   <style>
     .face-6--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
@@ -1270,7 +1424,7 @@ export const ART = {
     <use x="29" y="30" class="pip" href="#pip--face-6--minimal"/>
   </g>
 </svg>`,
-  "knight": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="knight--minimal bgg-pawn bgg-pawn--knight" data-category="pawns" data-debug="off" data-size="20mm" data-title="Knight Pawn" data-type="knight" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  "knight": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="knight--minimal bgg-pawn bgg-pawn--knight" data-category="pawns" data-debug="off" data-size="20mm" data-title="Knight Pawn" data-type="knight" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
   <title>Knight Pawn</title>
   <style>
     .knight--minimal .body { fill: var(--primary); }
@@ -1285,7 +1439,7 @@ export const ART = {
     <circle cx="58" cy="22" r="3.2" class="eye"/>
   </g>
 </svg>`,
-  "meeple": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--minimal bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  "meeple": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="meeple--minimal bgg-pawn bgg-pawn--meeple" data-category="pawns" data-debug="off" data-size="20mm" data-title="Meeple" data-type="meeple" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
   <title>Meeple</title>
   <style>
     .meeple--minimal .body { fill: var(--primary); }
@@ -1302,7 +1456,7 @@ export const ART = {
     </g>
   </g>
 </svg>`,
-  "rabbit": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="rabbit--minimal bgg-pawn bgg-pawn--rabbit" data-category="pawns" data-debug="off" data-size="20mm" data-title="Rabbit Pawn" data-type="rabbit" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  "rabbit": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="rabbit--minimal bgg-pawn bgg-pawn--rabbit" data-category="pawns" data-debug="off" data-size="20mm" data-title="Rabbit Pawn" data-type="rabbit" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
   <title>Rabbit Pawn</title>
   <style>
     .rabbit--minimal .body { fill: var(--primary); }
@@ -1321,7 +1475,7 @@ export const ART = {
     </g>
   </g>
 </svg>`,
-  "standee": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="28mm" class="standee--minimal bgg-pawn bgg-pawn--standee" data-category="pawns" data-debug="off" data-size="20mm" data-title="Standee (cardboard miniature)" data-type="standee" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 56">
+  "standee": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="28mm" class="standee--minimal bgg-pawn bgg-pawn--standee" data-category="pawns" data-debug="off" data-size="20mm" data-title="Standee (cardboard miniature)" data-type="standee" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 40 56">
   <title>Standee (cardboard miniature)</title>
   <style>
     .standee--minimal .silhouette { fill: var(--primary); }
@@ -1338,7 +1492,7 @@ export const ART = {
     <ellipse cx="20" cy="47.5" class="base" rx="14" ry="5"/>
   </g>
 </svg>`,
-  "wizard": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="wizard--minimal bgg-pawn bgg-pawn--wizard" data-category="pawns" data-debug="off" data-size="20mm" data-title="Wizard Pawn" data-type="wizard" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
+  "wizard": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="wizard--minimal bgg-pawn bgg-pawn--wizard" data-category="pawns" data-debug="off" data-size="20mm" data-title="Wizard Pawn" data-type="wizard" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 100">
   <title>Wizard Pawn</title>
   <style>
     .wizard--minimal .body { fill: var(--primary); }
@@ -1361,7 +1515,7 @@ export const ART = {
     <path d="M44 70h12l2 8H42Z" class="accent" opacity=".9"/>
   </g>
 </svg>`,
-  "marker-arrow": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--minimal bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "marker-arrow": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="arrow--minimal bgg-token bgg-token--arrow" data-category="tokens" data-debug="off" data-size="20mm" data-title="Turn Marker Arrow" data-type="marker-arrow" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Turn Marker Arrow</title>
   <style>
     .arrow--minimal .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
@@ -1374,7 +1528,7 @@ export const ART = {
     <path d="m25 8 13 16.5-6.5-.9L25 13Z" class="sheen"/>
   </g>
 </svg>`,
-  "chip": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip--minimal bgg-token bgg-token--chip" data-category="tokens" data-debug="off" data-size="20mm" data-title="Currency Chip" data-type="chip" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "chip": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip--minimal bgg-token bgg-token--chip" data-category="tokens" data-debug="off" data-size="20mm" data-title="Currency Chip" data-type="chip" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Currency Chip</title>
   <style>
     .chip--minimal .rim { fill: var(--primary); stroke: var(--ink); stroke-width: 1; }
@@ -1391,7 +1545,7 @@ export const ART = {
     <text x="25" y="31" class="denom">5</text>
   </g>
 </svg>`,
-  "coin": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin--minimal bgg-token bgg-token--coin" data-category="tokens" data-debug="off" data-size="20mm" data-title="Gold Coin" data-type="coin" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "coin": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin--minimal bgg-token bgg-token--coin" data-category="tokens" data-debug="off" data-size="20mm" data-title="Gold Coin" data-type="coin" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Gold Coin</title>
   <style>
     .coin--minimal .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
@@ -1406,7 +1560,7 @@ export const ART = {
     <text x="25" y="31" class="mark">G</text>
   </g>
 </svg>`,
-  "cube": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="cube--minimal bgg-token bgg-token--cube" data-category="tokens" data-debug="off" data-size="20mm" data-title="Resource Cube" data-type="cube" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "cube": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="cube--minimal bgg-token bgg-token--cube" data-category="tokens" data-debug="off" data-size="20mm" data-title="Resource Cube" data-type="cube" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Resource Cube</title>
   <style>
     .cube--minimal .cube-top { fill: var(--paper); stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
@@ -1421,7 +1575,7 @@ export const ART = {
     <path d="m25 26 16-9v16l-16 9Z" class="cube-right"/>
   </g>
 </svg>`,
-  "star-marker": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="star--minimal bgg-token bgg-token--star" data-category="tokens" data-debug="off" data-size="20mm" data-title="Victory Star" data-type="star-marker" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "star-marker": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="star--minimal bgg-token bgg-token--star" data-category="tokens" data-debug="off" data-size="20mm" data-title="Victory Star" data-type="star-marker" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Victory Star</title>
   <style>
     .star--minimal .star { fill: var(--gold); stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; }
@@ -1434,7 +1588,7 @@ export const ART = {
     <path d="m25 3 5.6 14.4 15.2.7-11.9 9.8L38.8 43 25 34.2 11.2 43l4.9-15.1-11.9-9.8 15.2-.7Z" class="star"/>
   </g>
 </svg>`,
-  "card-flip": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--minimal bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
+  "card-flip": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="31.5mm" height="44mm" class="card-flip--minimal bgg-anim bgg-anim--card-flip" data-category="animated" data-size="poker-half" data-title="Card Flip" data-type="card-flip" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 63 88">
   <title>Card Flip</title>
   <style>
     .card-flip--minimal text { font-family: var(--font-body); fill: var(--ink); }
@@ -1496,31 +1650,27 @@ export const ART = {
     <rect width="23" height="4.6" x="20" y="79" class="strip" rx="2.3"/>
   </g>
 </svg>`,
-  "chip-bob": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip-bob--minimal bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 20 20">
+  "chip-bob": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="chip-bob--minimal bgg-anim bgg-anim--chip-bob" data-category="animated" data-size="20mm" data-title="Currency Chip (bobbing)" data-type="chip-bob" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 20 20">
   <title>Currency Chip (bobbing)</title>
   <style>
     .chip-bob--minimal.bgg-anim--chip-bob .rim { fill: var(--primary); stroke: var(--ink); stroke-width: .7; }
-    .chip-bob--minimal.bgg-anim--chip-bob .face { fill: var(--paper); stroke: var(--gold); stroke-width: .5; stroke-dasharray: 1.5 1; }
-    .chip-bob--minimal.bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
+    .chip-bob--minimal.bgg-anim--chip-bob .face { fill: var(--paper); stroke: var(--gold); stroke-width: .6; }
+    .chip-bob--minimal.bgg-anim--chip-bob .denom { font-family: var(--font-display); font-weight: 700; font-size: 5.4px; fill: var(--ink); text-anchor: middle; }
     .chip-bob--minimal.bgg-anim--chip-bob .shadow { fill: var(--ink); opacity: .15; }
     .chip-bob--minimal.bgg-anim--chip-bob .bob {
-      transform-box: fill-box;
-      transform-origin: 50% 100%;
       animation: bobChip 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
     }
     .chip-bob--minimal.bgg-anim--chip-bob .shadow-pulse {
-      transform-box: fill-box;
-      transform-origin: 50% 50%;
+      transform-origin: 10px 17.4px;
       animation: bobChipShadow 1.8s cubic-bezier(0.28, 0.84, 0.42, 1) infinite alternate;
     }
     @keyframes bobChip {
-      0%   { transform: translateY(0) scale(1, 1); }
-      50%  { transform: translateY(-0.8px) scale(0.985, 1.03); }
-      100% { transform: translateY(-1.6px) scale(1, 1); }
+      0%   { translate: 0 0; }
+      100% { translate: 0 -1.6px; }
     }
     @keyframes bobChipShadow {
-      0%   { transform: scale(1); }
-      100% { transform: scale(0.78); }
+      0%   { scale: 1; }
+      100% { scale: 0.78; }
     }
     @media (prefers-reduced-motion: reduce) {
       .chip-bob--minimal.bgg-anim--chip-bob .bob, .chip-bob--minimal.bgg-anim--chip-bob .shadow-pulse { animation: none; }
@@ -1536,7 +1686,7 @@ export const ART = {
     <text y="2.2" class="denom">5</text>
   </g>
 </svg>`,
-  "coin-spin": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin-spin--minimal bgg-anim bgg-anim--coin-spin" data-category="animated" data-size="20mm" data-title="Gold Coin (spin)" data-type="coin-spin" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "coin-spin": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="coin-spin--minimal bgg-anim bgg-anim--coin-spin" data-category="animated" data-size="20mm" data-title="Gold Coin (spin)" data-type="coin-spin" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Gold Coin (spin)</title>
   <style>
     .coin-spin--minimal.bgg-anim--coin-spin .rim { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
@@ -1579,7 +1729,7 @@ export const ART = {
     </g>
   </g>
 </svg>`,
-  "d6-tumble": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-tumble--minimal bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "d6-tumble": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="25mm" height="25mm" class="d6-tumble--minimal bgg-anim bgg-anim--d6-tumble" data-category="animated" data-size="25mm" data-title="d6 (tumble spinner)" data-type="d6-tumble" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="-2.5 -2.5 55 55">
   <title>d6 (tumble spinner)</title>
   <style>
     .d6-tumble--minimal.bgg-anim--d6-tumble .body { fill: var(--paper); stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
@@ -1646,17 +1796,17 @@ export const ART = {
       <use x="20.5" y="37" class="pip" href="#pip--d6-tumble--minimal"/>
     </g>
     <g id="pips-face3--d6-tumble--minimal">
-      <use x="29.5" y="27.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
-      <use x="34" y="25.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
-      <use x="38.5" y="23.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
-      <use x="29.5" y="27" class="pip" href="#pip--d6-tumble--minimal"/>
-      <use x="34" y="25" class="pip" href="#pip--d6-tumble--minimal"/>
-      <use x="38.5" y="23" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="29.5" y="28.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="34" y="30.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="38.5" y="32.6" class="pip-lip" href="#pip--d6-tumble--minimal"/>
+      <use x="29.5" y="28" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="34" y="30" class="pip" href="#pip--d6-tumble--minimal"/>
+      <use x="38.5" y="32" class="pip" href="#pip--d6-tumble--minimal"/>
     </g>
     <path d="m25 6 18 10v18L25 44 7 34V16Z" class="rim"/>
   </g>
 </svg>`,
-  "gem-pulse": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="gem-pulse--minimal bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 14 14">
+  "gem-pulse": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="14mm" height="14mm" class="gem-pulse--minimal bgg-anim bgg-anim--gem-pulse" data-category="animated" data-size="14mm" data-title="Cost Gem (pulse)" data-type="gem-pulse" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 14 14">
   <title>Cost Gem (pulse)</title>
   <style>
     .gem-pulse--minimal.bgg-anim--gem-pulse .gem { fill: var(--primary); stroke: var(--gold); stroke-width: .5; }
@@ -1697,7 +1847,7 @@ export const ART = {
     </g>
   </g>
 </svg>`,
-  "marker-ping": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="marker-ping--minimal bgg-anim bgg-anim--marker-ping" data-category="animated" data-size="20mm" data-title="Turn Marker (ping)" data-type="marker-ping" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
+  "marker-ping": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="20mm" height="20mm" class="marker-ping--minimal bgg-anim bgg-anim--marker-ping" data-category="animated" data-size="20mm" data-title="Turn Marker (ping)" data-type="marker-ping" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 50 50">
   <title>Turn Marker (ping)</title>
   <style>
     .marker-ping--minimal.bgg-anim--marker-ping .arrow { fill: var(--primary); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
@@ -1739,7 +1889,7 @@ export const ART = {
     </g>
   </g>
 </svg>`,
-  "dice-tray": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" class="dice-tray--minimal bgg-board bgg-board--tray" data-category="boards" data-size="100x80mm" data-title="Dice Tray" data-type="dice-tray" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 80">
+  "dice-tray": `<svg role="img" xmlns="http://www.w3.org/2000/svg" width="100mm" height="80mm" class="dice-tray--minimal bgg-board bgg-board--tray" data-category="boards" data-size="100x80mm" data-title="Dice Tray" data-type="dice-tray" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif" viewBox="0 0 100 80">
   <title>Dice Tray</title>
   <style>
     .dice-tray--minimal .rim { fill: var(--primary-2); stroke: var(--ink); stroke-width: 1.4; }
@@ -1764,7 +1914,7 @@ export const ART = {
 </svg>`,
   "d4-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118.9 54.0" width="118.9mm" height="54.0mm"
      class="d4-net--minimal bgg-die bgg-die--d4-net" data-category="dice" data-type="d4-net"
-     data-title="D4 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D4 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D4 Net (print)</title>
   <style>
     .d4-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
@@ -1793,7 +1943,7 @@ export const ART = {
 </svg>`,
   "d8-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118.9 68.0" width="118.9mm" height="68.0mm"
      class="d8-net--minimal bgg-die bgg-die--d8-net" data-category="dice" data-type="d8-net"
-     data-title="D8 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D8 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D8 Net (print)</title>
   <style>
     .d8-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
@@ -1834,7 +1984,7 @@ export const ART = {
 </svg>`,
   "d10-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 66.3" width="120.8mm" height="66.3mm"
      class="d10-net--minimal bgg-die bgg-die--d10-net" data-category="dice" data-type="d10-net"
-     data-title="D10 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D10 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D10 Net (print)</title>
   <style>
     .d10-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
@@ -1881,7 +2031,7 @@ export const ART = {
 </svg>`,
   "d12-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 90.2" width="120.8mm" height="90.2mm"
      class="d12-net--minimal bgg-die bgg-die--d12-net" data-category="dice" data-type="d12-net"
-     data-title="D12 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D12 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D12 Net (print)</title>
   <style>
     .d12-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
@@ -1934,7 +2084,7 @@ export const ART = {
 </svg>`,
   "d20-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 94.0" width="120.8mm" height="94.0mm"
      class="d20-net--minimal bgg-die bgg-die--d20-net" data-category="dice" data-type="d20-net"
-     data-title="D20 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D20 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D20 Net (print)</title>
   <style>
     .d20-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
@@ -2011,7 +2161,7 @@ export const ART = {
 </svg>`,
   "d100-net": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.8 66.3" width="120.8mm" height="66.3mm"
      class="d100-net--minimal bgg-die bgg-die--d10-net" data-category="dice" data-type="d10-net"
-     data-title="D10 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D10 Net (print)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D100 Net (percentile)</title>
   <style>
     .d100-net--minimal .face { fill: var(--paper); stroke: var(--ink); stroke-width: .7; stroke-linejoin: round; }
@@ -2058,7 +2208,7 @@ export const ART = {
 </svg>`,
   "d4-solid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d4-solid--minimal bgg-die bgg-die--d4-solid" data-category="dice" data-type="d4-solid"
-     data-title="D4 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D4 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D4 (3D render)</title>
   <style>
     .d4-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
@@ -2084,7 +2234,7 @@ export const ART = {
 </svg>`,
   "d8-solid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d8-solid--minimal bgg-die bgg-die--d8-solid" data-category="dice" data-type="d8-solid"
-     data-title="D8 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D8 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D8 (3D render)</title>
   <style>
     .d8-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
@@ -2112,7 +2262,7 @@ export const ART = {
 </svg>`,
   "d10-solid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d10-solid--minimal bgg-die bgg-die--d10-solid" data-category="dice" data-type="d10-solid"
-     data-title="D10 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D10 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D10 (3D render)</title>
   <style>
     .d10-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
@@ -2146,7 +2296,7 @@ export const ART = {
 </svg>`,
   "d12-solid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d12-solid--minimal bgg-die bgg-die--d12-solid" data-category="dice" data-type="d12-solid"
-     data-title="D12 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D12 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D12 (3D render)</title>
   <style>
     .d12-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
@@ -2178,7 +2328,7 @@ export const ART = {
 </svg>`,
   "d20-solid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d20-solid--minimal bgg-die bgg-die--d20-solid" data-category="dice" data-type="d20-solid"
-     data-title="D20 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D20 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D20 (3D render)</title>
   <style>
     .d20-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
@@ -2220,7 +2370,7 @@ export const ART = {
 </svg>`,
   "d100-solid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 39" width="34mm" height="39mm"
      class="d100-solid--minimal bgg-die bgg-die--d10-solid" data-category="dice" data-type="d10-solid"
-     data-title="D10 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="D10 (3D render)" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>D100 (3D render, percentile)</title>
   <style>
     .d100-solid--minimal .face { fill: var(--mat-face, var(--paper)); stroke: var(--mat-edge, var(--ink)); stroke-width: .55; stroke-linejoin: round; }
@@ -2254,7 +2404,7 @@ export const ART = {
 </svg>`,
   "hex-grid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70.50 64.29" width="70.5mm" height="64.3mm"
      class="hex-grid-8x6--minimal bgg-board" data-category="boards" data-type="hex-grid"
-     data-title="Hex Board 8x6" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="Hex Board 8x6" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>Hex Board 8x6</title>
   <style>
     .hex-grid-8x6--minimal .tile { stroke: var(--ink); stroke-width: .45; }
@@ -2316,9 +2466,89 @@ export const ART = {
     <use href="#hex--hex-grid-8x6--minimal" class="tile t-plain" transform="translate(61.50 55.96)"/>
   </g>
 </svg>`,
+  "hex-hive": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78.00 85.94" width="78.0mm" height="85.9mm"
+     class="hex-hive-4--minimal bgg-board" data-category="boards" data-type="hex-hive"
+     data-title="Hex Hive Board 4" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <title>Hex Hive Board 4</title>
+  <style>
+    .hex-hive-4--minimal .tile { stroke: var(--ink); stroke-width: .45; }
+    .hex-hive-4--minimal .t-plain { fill: var(--paper); }
+    .hex-hive-4--minimal .t-forest { fill: var(--secondary); }
+    .hex-hive-4--minimal .t-gold { fill: var(--gold); }
+    .hex-hive-4--minimal .crown { fill: var(--on-primary); }
+  </style>
+  <defs>
+    <polygon id="hex--hex-hive-4--minimal" points="5.00,0.00 2.50,4.33 -2.50,4.33 -5.00,0.00 -2.50,-4.33 2.50,-4.33"/>
+  </defs>
+  <g id="hex-hive--hex-hive-4--minimal">
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(9.00 25.65)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(9.00 34.31)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(9.00 42.97)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(9.00 51.63)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(9.00 60.29)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(16.50 21.32)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(16.50 29.98)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(16.50 38.64)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(16.50 47.30)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(16.50 55.96)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(16.50 64.62)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(24.00 16.99)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(24.00 25.65)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(24.00 34.31)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(24.00 42.97)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(24.00 51.63)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(24.00 60.29)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-gold" transform="translate(24.00 68.95)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 12.66)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 21.32)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-gold" transform="translate(31.50 29.98)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 38.64)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 47.30)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 55.96)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 64.62)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(31.50 73.28)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(39.00 8.33)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(39.00 16.99)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(39.00 25.65)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(39.00 34.31)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-gold" transform="translate(39.00 42.97)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(39.00 51.63)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(39.00 60.29)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(39.00 68.95)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(39.00 77.61)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(46.50 12.66)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(46.50 21.32)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-gold" transform="translate(46.50 29.98)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(46.50 38.64)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(46.50 47.30)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(46.50 55.96)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(46.50 64.62)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(46.50 73.28)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(54.00 16.99)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(54.00 25.65)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(54.00 34.31)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(54.00 42.97)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(54.00 51.63)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(54.00 60.29)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-gold" transform="translate(54.00 68.95)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(61.50 21.32)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(61.50 29.98)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(61.50 38.64)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(61.50 47.30)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(61.50 55.96)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-plain" transform="translate(61.50 64.62)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(69.00 25.65)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(69.00 34.31)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(69.00 42.97)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(69.00 51.63)"/>
+    <use href="#hex--hex-hive-4--minimal" class="tile t-forest" transform="translate(69.00 60.29)"/>
+    <path class="crown" transform="translate(39.00 42.97)"
+          d="M -3 1.5 -2.2 -2.2 -0.7 -0.6 0 -3 0.7 -0.6 2.2 -2.2 3 1.5 Z"/>
+  </g>
+</svg>`,
   "square-grid": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 62" width="62mm" height="62mm"
      class="square-grid-8x8--minimal bgg-board" data-category="boards" data-type="square-grid"
-     data-title="Square Grid 8x8" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="Square Grid 8x8" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>Square Grid 8x8</title>
   <style>
     .square-grid-8x8--minimal .light { fill: var(--paper); }
@@ -2393,9 +2623,79 @@ export const ART = {
     <rect class="edge" x="3" y="3" width="56" height="56"/>
   </g>
 </svg>`,
+  "circular-board": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96.00 96.00" width="96.00mm" height="96.00mm"
+     class="circular-board-3x12--minimal bgg-board" data-category="boards" data-type="circular-board"
+     data-title="Circular Board 3x12" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+  <title>Circular Board 3x12</title>
+  <style>
+    .circular-board-3x12--minimal .cell { stroke: var(--ink); stroke-width: .45; }
+    .circular-board-3x12--minimal .plain { fill: var(--paper); }
+    .circular-board-3x12--minimal .alt { fill: var(--secondary); }
+    .circular-board-3x12--minimal .gold { fill: var(--gold); }
+    .circular-board-3x12--minimal .hub { fill: var(--primary); stroke: var(--gold); stroke-width: .8; }
+    .circular-board-3x12--minimal .hub-star { fill: var(--gold); }
+    .circular-board-3x12--minimal .hub-label { font-family: var(--font-display); font-size: 2.6px; font-weight: 700; letter-spacing: .7px; fill: var(--on-primary); text-anchor: middle; }
+    .circular-board-3x12--minimal .num { font-family: var(--font-display); font-size: 2.4px; font-weight: 700; fill: var(--ink-soft); text-anchor: middle; dominant-baseline: middle; }
+    .circular-board-3x12--minimal .rim { fill: none; stroke: var(--ink); stroke-width: .8; }
+  </style>
+  <g id="circular-board--circular-board-3x12--minimal">
+    <path class="cell plain" d="M 48.00 28.00 A 20.00 20.00 0 0 1 58.00 30.68 L 53.00 39.34 A 10.00 10.00 0 0 0 48.00 38.00 Z"/>
+    <path class="cell alt" d="M 58.00 30.68 A 20.00 20.00 0 0 1 65.32 38.00 L 56.66 43.00 A 10.00 10.00 0 0 0 53.00 39.34 Z"/>
+    <path class="cell plain" d="M 65.32 38.00 A 20.00 20.00 0 0 1 68.00 48.00 L 58.00 48.00 A 10.00 10.00 0 0 0 56.66 43.00 Z"/>
+    <path class="cell alt" d="M 68.00 48.00 A 20.00 20.00 0 0 1 65.32 58.00 L 56.66 53.00 A 10.00 10.00 0 0 0 58.00 48.00 Z"/>
+    <path class="cell plain" d="M 65.32 58.00 A 20.00 20.00 0 0 1 58.00 65.32 L 53.00 56.66 A 10.00 10.00 0 0 0 56.66 53.00 Z"/>
+    <path class="cell alt" d="M 58.00 65.32 A 20.00 20.00 0 0 1 48.00 68.00 L 48.00 58.00 A 10.00 10.00 0 0 0 53.00 56.66 Z"/>
+    <path class="cell plain" d="M 48.00 68.00 A 20.00 20.00 0 0 1 38.00 65.32 L 43.00 56.66 A 10.00 10.00 0 0 0 48.00 58.00 Z"/>
+    <path class="cell alt" d="M 38.00 65.32 A 20.00 20.00 0 0 1 30.68 58.00 L 39.34 53.00 A 10.00 10.00 0 0 0 43.00 56.66 Z"/>
+    <path class="cell plain" d="M 30.68 58.00 A 20.00 20.00 0 0 1 28.00 48.00 L 38.00 48.00 A 10.00 10.00 0 0 0 39.34 53.00 Z"/>
+    <path class="cell alt" d="M 28.00 48.00 A 20.00 20.00 0 0 1 30.68 38.00 L 39.34 43.00 A 10.00 10.00 0 0 0 38.00 48.00 Z"/>
+    <path class="cell plain" d="M 30.68 38.00 A 20.00 20.00 0 0 1 38.00 30.68 L 43.00 39.34 A 10.00 10.00 0 0 0 39.34 43.00 Z"/>
+    <path class="cell alt" d="M 38.00 30.68 A 20.00 20.00 0 0 1 48.00 28.00 L 48.00 38.00 A 10.00 10.00 0 0 0 43.00 39.34 Z"/>
+    <path class="cell alt" d="M 48.00 17.00 A 31.00 31.00 0 0 1 63.50 21.15 L 58.50 29.81 A 21.00 21.00 0 0 0 48.00 27.00 Z"/>
+    <path class="cell plain" d="M 63.50 21.15 A 31.00 31.00 0 0 1 74.85 32.50 L 66.19 37.50 A 21.00 21.00 0 0 0 58.50 29.81 Z"/>
+    <path class="cell alt" d="M 74.85 32.50 A 31.00 31.00 0 0 1 79.00 48.00 L 69.00 48.00 A 21.00 21.00 0 0 0 66.19 37.50 Z"/>
+    <path class="cell plain" d="M 79.00 48.00 A 31.00 31.00 0 0 1 74.85 63.50 L 66.19 58.50 A 21.00 21.00 0 0 0 69.00 48.00 Z"/>
+    <path class="cell alt" d="M 74.85 63.50 A 31.00 31.00 0 0 1 63.50 74.85 L 58.50 66.19 A 21.00 21.00 0 0 0 66.19 58.50 Z"/>
+    <path class="cell plain" d="M 63.50 74.85 A 31.00 31.00 0 0 1 48.00 79.00 L 48.00 69.00 A 21.00 21.00 0 0 0 58.50 66.19 Z"/>
+    <path class="cell alt" d="M 48.00 79.00 A 31.00 31.00 0 0 1 32.50 74.85 L 37.50 66.19 A 21.00 21.00 0 0 0 48.00 69.00 Z"/>
+    <path class="cell plain" d="M 32.50 74.85 A 31.00 31.00 0 0 1 21.15 63.50 L 29.81 58.50 A 21.00 21.00 0 0 0 37.50 66.19 Z"/>
+    <path class="cell alt" d="M 21.15 63.50 A 31.00 31.00 0 0 1 17.00 48.00 L 27.00 48.00 A 21.00 21.00 0 0 0 29.81 58.50 Z"/>
+    <path class="cell plain" d="M 17.00 48.00 A 31.00 31.00 0 0 1 21.15 32.50 L 29.81 37.50 A 21.00 21.00 0 0 0 27.00 48.00 Z"/>
+    <path class="cell alt" d="M 21.15 32.50 A 31.00 31.00 0 0 1 32.50 21.15 L 37.50 29.81 A 21.00 21.00 0 0 0 29.81 37.50 Z"/>
+    <path class="cell plain" d="M 32.50 21.15 A 31.00 31.00 0 0 1 48.00 17.00 L 48.00 27.00 A 21.00 21.00 0 0 0 37.50 29.81 Z"/>
+    <path class="cell gold" d="M 48.00 6.00 A 42.00 42.00 0 0 1 69.00 11.63 L 64.00 20.29 A 32.00 32.00 0 0 0 48.00 16.00 Z"/>
+    <path class="cell alt" d="M 69.00 11.63 A 42.00 42.00 0 0 1 84.37 27.00 L 75.71 32.00 A 32.00 32.00 0 0 0 64.00 20.29 Z"/>
+    <path class="cell plain" d="M 84.37 27.00 A 42.00 42.00 0 0 1 90.00 48.00 L 80.00 48.00 A 32.00 32.00 0 0 0 75.71 32.00 Z"/>
+    <path class="cell alt" d="M 90.00 48.00 A 42.00 42.00 0 0 1 84.37 69.00 L 75.71 64.00 A 32.00 32.00 0 0 0 80.00 48.00 Z"/>
+    <path class="cell plain" d="M 84.37 69.00 A 42.00 42.00 0 0 1 69.00 84.37 L 64.00 75.71 A 32.00 32.00 0 0 0 75.71 64.00 Z"/>
+    <path class="cell alt" d="M 69.00 84.37 A 42.00 42.00 0 0 1 48.00 90.00 L 48.00 80.00 A 32.00 32.00 0 0 0 64.00 75.71 Z"/>
+    <path class="cell plain" d="M 48.00 90.00 A 42.00 42.00 0 0 1 27.00 84.37 L 32.00 75.71 A 32.00 32.00 0 0 0 48.00 80.00 Z"/>
+    <path class="cell alt" d="M 27.00 84.37 A 42.00 42.00 0 0 1 11.63 69.00 L 20.29 64.00 A 32.00 32.00 0 0 0 32.00 75.71 Z"/>
+    <path class="cell plain" d="M 11.63 69.00 A 42.00 42.00 0 0 1 6.00 48.00 L 16.00 48.00 A 32.00 32.00 0 0 0 20.29 64.00 Z"/>
+    <path class="cell alt" d="M 6.00 48.00 A 42.00 42.00 0 0 1 11.63 27.00 L 20.29 32.00 A 32.00 32.00 0 0 0 16.00 48.00 Z"/>
+    <path class="cell plain" d="M 11.63 27.00 A 42.00 42.00 0 0 1 27.00 11.63 L 32.00 20.29 A 32.00 32.00 0 0 0 20.29 32.00 Z"/>
+    <path class="cell alt" d="M 27.00 11.63 A 42.00 42.00 0 0 1 48.00 6.00 L 48.00 16.00 A 32.00 32.00 0 0 0 32.00 20.29 Z"/>
+    <circle class="rim" cx="48.00" cy="48.00" r="43.00"/>
+    <circle class="hub" cx="48.00" cy="48.00" r="10.00"/>
+    <polygon class="hub-star" points="48.00,41.80 49.65,45.73 53.90,46.08 50.66,48.87 51.64,53.02 48.00,50.80 44.36,53.02 45.34,48.87 42.10,46.08 46.35,45.73"/>
+    <text class="hub-label" x="48.00" y="55.80">START</text>
+    <g transform="translate(57.58 12.26) rotate(15.00)"><text class="num">1</text></g>
+    <g transform="translate(74.16 21.84) rotate(45.00)"><text class="num">2</text></g>
+    <g transform="translate(83.74 38.42) rotate(75.00)"><text class="num">3</text></g>
+    <g transform="translate(83.74 57.58) rotate(105.00)"><text class="num">4</text></g>
+    <g transform="translate(74.16 74.16) rotate(135.00)"><text class="num">5</text></g>
+    <g transform="translate(57.58 83.74) rotate(165.00)"><text class="num">6</text></g>
+    <g transform="translate(38.42 83.74) rotate(195.00)"><text class="num">7</text></g>
+    <g transform="translate(21.84 74.16) rotate(225.00)"><text class="num">8</text></g>
+    <g transform="translate(12.26 57.58) rotate(255.00)"><text class="num">9</text></g>
+    <g transform="translate(12.26 38.42) rotate(285.00)"><text class="num">10</text></g>
+    <g transform="translate(21.84 21.84) rotate(315.00)"><text class="num">11</text></g>
+    <g transform="translate(38.42 12.26) rotate(345.00)"><text class="num">12</text></g>
+  </g>
+</svg>`,
   "race-track": `<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 119.00 83.00" width="119.0mm" height="83.0mm"
      class="race-track-28--minimal bgg-board" data-category="boards" data-type="race-track"
-     data-title="Race Track 28" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
+     data-title="Race Track 28" data-debug="off" style="--paper:#fbfaf7;--primary:#1f2430;--primary-2:#39415a;--secondary:#dde7f2;--ink:#20242c;--ink-soft:#6b7280;--on-primary:#f7f8fa;--gold:#8a8f9c;--font-scale:0.95;--font-display:'Trebuchet MS', 'Segoe UI', sans-serif;--font-body:'Segoe UI', Arial, sans-serif">
   <title>Race Track 28</title>
   <style>
     .race-track-28--minimal .tcell { stroke: var(--ink); stroke-width: .5; }

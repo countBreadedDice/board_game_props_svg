@@ -10,6 +10,7 @@
     "--ink-soft": "#8a8393",
     "--on-primary": "#ffffff",
     "--gold": "#ff9f1c",
+    "--font-scale": "0.92",
     "--font-display": "'Trebuchet MS', 'Comic Sans MS', sans-serif",
     "--font-body": "Verdana, 'Segoe UI', sans-serif"
   }

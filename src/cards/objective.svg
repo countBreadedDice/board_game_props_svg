@@ -5,12 +5,12 @@
      data-title="Objective Card" data-size="poker" data-sizes="poker bridge jumbo" data-debug="off" style="{{THEME_VARS}}">
   <style>
     text { font-family: var(--font-body); fill: var(--ink); }
-    .title { font-family: var(--font-display); font-weight: 700; font-size: 3.9px; fill: var(--on-primary); letter-spacing: .1px; text-anchor: middle; }
-    .type-label { font-size: 3.1px; letter-spacing: 1.6px; fill: var(--on-primary); text-anchor: middle; }
-    .body { font-size: 3.6px; }
-    .value { font-family: var(--font-display); font-weight: 700; font-size: 6px; fill: var(--ink); text-anchor: middle; }
-    .value-lbl { font-size: 2.2px; letter-spacing: .8px; fill: var(--ink-soft); text-anchor: middle; }
-    .footer { font-size: 2.4px; letter-spacing: .3px; fill: var(--ink-soft); text-anchor: middle; }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: calc(3.9px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.025px; text-anchor: middle; }
+    .type-label { font-size: calc(3.1px * var(--font-scale, 1)); letter-spacing: 0.4px; fill: var(--on-primary); text-anchor: middle; }
+    .body { font-size: calc(3.6px * var(--font-scale, 1)); }
+    .value { font-family: var(--font-display); font-weight: 700; font-size: calc(6px * var(--font-scale, 1)); fill: var(--ink); text-anchor: middle; }
+    .value-lbl { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--ink-soft); text-anchor: middle; }
+    .footer { font-size: calc(2.4px * var(--font-scale, 1)); letter-spacing: 0.075px; fill: var(--ink-soft); text-anchor: middle; }
     .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
     .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
     .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
@@ -42,12 +42,13 @@
     <circle class="check" cx="9.5" cy="41" r="2"/>
     <text class="body" x="13.5" y="42.2">Ally 2 guilds</text>
     <circle class="check" cx="9.5" cy="50.5" r="2"/>
-    <text class="body" x="13.5" y="51.7">End of round 6</text>
+    <text class="body" x="13.5" y="51.7">Round 6 ends</text>
   </g>
   <g id="text-box">
     <rect class="panel" x="5" y="59.5" width="53" height="18" rx="1.4"/>
-    <text class="body" x="7.5" y="64.6">Score when all four conditions</text>
-    <text class="body" x="7.5" y="69.2">are met; partial progress scores 0.</text>
+    <text class="body" x="7.5" y="64.6">Score all four conditions</text>
+    <text class="body" x="7.5" y="69.2">are met; partial progress</text>
+    <text class="body" x="7.5" y="73.8">scores 0.</text>
   </g>
   <g id="footer">
     <text class="footer" x="31.5" y="81.4">MATTERS OF THE REALM · 088</text>

@@ -18,7 +18,8 @@ const DIST = join(ROOT, 'dist')
 
 const BUNDLE_ORDER = [
   'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/zones.js', 'kit/deck.js', 'kit/bag.js',
-  'kit/session.js', 'kit/ember-duel.js', 'kit/package.js', 'kit/ruleset.js', 'kit/rules-test.js', 'kit/art.js',
+  'kit/session.js', 'kit/ember-duel.js', 'kit/package.js', 'kit/ruleset.js', 'kit/rules-test.js',
+  'kit/dice-stats.js', 'kit/dice-notation.js', 'kit/dice-physics.js', 'kit/art.js',
   'kit/styles.js', 'kit/die.js', 'kit/board.js', 'kit/pawn.js', 'kit/deck-ui.js',
   'kit/table.js', 'kit/index.js',
 ]
@@ -35,6 +36,9 @@ const PUBLIC_NAMES = [
   'loadManifest', 'manifestRegistry', 'GAME_MANIFESTS',
   'defineRules', 'defineGame', 'rulesChecklist', 'actionTable',
   'runRulesetTests', 'assertRuleset', 'formatRulesetReport',
+  'DiceStats', 'DICE_FACES', 'STATS_STORAGE_KEY', 'rollValues', 'chiSquareCritical', 'loadStats', 'saveStats',
+  'parseDiceNotation', 'formatDiceNotation',
+  'PHYS_DEFAULTS', 'createBody', 'launchBody', 'stepBodies', 'isSettled', 'trayBounds',
   'BgDie', 'BgBoard', 'BgPawn', 'BgDeck', 'BgTable',
   'registerDie', 'registerBoard', 'registerPawn', 'registerDeck', 'registerTable',
   'registerAll', 'setThemeAll', 'version',
@@ -117,6 +121,7 @@ export function applyTheme(host, overrides) {
   const HEADLESS_ORDER = [
     'kit/rng.js', 'kit/hex.js', 'kit/engine.js', 'kit/zones.js', 'kit/deck.js', 'kit/bag.js',
     'kit/session.js', 'kit/ember-duel.js', 'kit/package.js', 'kit/ruleset.js', 'kit/rules-test.js',
+    'kit/dice-stats.js', 'kit/dice-notation.js', 'kit/dice-physics.js',
   ]
   const HEADLESS_NAMES = [
     'Game', 'makeRng', 'randInt', 'shuffle', 'sfc32', 'hashSeed',
@@ -128,6 +133,9 @@ export function applyTheme(host, overrides) {
     'loadManifest', 'manifestRegistry',
     'defineRules', 'defineGame', 'rulesChecklist', 'actionTable',
     'runRulesetTests', 'assertRuleset', 'formatRulesetReport',
+    'DiceStats', 'DICE_FACES', 'STATS_STORAGE_KEY', 'rollValues', 'chiSquareCritical', 'loadStats', 'saveStats',
+    'parseDiceNotation', 'formatDiceNotation',
+    'PHYS_DEFAULTS', 'createBody', 'launchBody', 'stepBodies', 'isSettled', 'trayBounds',
   ]
 
   const bundle = (order, names) => {
@@ -159,6 +167,8 @@ export function applyTheme(host, overrides) {
     `${fullBundle}\n\nexport { ${PUBLIC_NAMES.join(', ')} };\n`)
   writeFileSync(join(DIST, 'kit', 'bgp-headless.mjs'),
     `${headlessBundle}\n\nexport { ${HEADLESS_NAMES.join(', ')} };\n`)
+  // shared decorative background layer (plain classic script, no bundle needed)
+  writeFileSync(join(DIST, 'kit', 'mosaic.js'), readFileSync(join(ROOT, 'kit', 'mosaic.js'), 'utf8'))
 
   // ---- 4. demo pages -------------------------------------------------------
   mkdirSync(join(DIST, 'play'), { recursive: true })
@@ -171,8 +181,10 @@ export function applyTheme(host, overrides) {
   writeFileSync(join(DIST, 'scrub', 'index.html'), readFileSync(join(ROOT, 'kit', 'scrub.html'), 'utf8'))
   mkdirSync(join(DIST, 'rules'), { recursive: true })
   writeFileSync(join(DIST, 'rules', 'index.html'), readFileSync(join(ROOT, 'kit', 'rules.html'), 'utf8'))
+  mkdirSync(join(DIST, 'dice'), { recursive: true })
+  writeFileSync(join(DIST, 'dice', 'index.html'), readFileSync(join(ROOT, 'kit', 'dice.html'), 'utf8'))
 
-  console.log(`  kit           : ${Object.keys(art).length} art entries → bgp.js + bgp.mjs → play/ + table/ demos`)
+  console.log(`  kit           : ${Object.keys(art).length} art entries → bgp.js + bgp.mjs → play/ + table/ + dice/ demos`)
 }
 
 if (process.argv[1] && process.argv[1].endsWith('kit.mjs')) generateKit()

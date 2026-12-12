@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bgg · TEMPLATE · encounter card (landscape 88x63) — moonlit art band, level
+     badge, title ribbon, three stat chips and a rules box. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 63" width="88mm" height="63mm"
+     class="bgg-card bgg-card--encounter" data-category="cards" data-type="encounter"
+     data-title="Encounter Card (Landscape)" data-size="landscape" data-sizes="landscape bridge-landscape" data-debug="off" style="{{THEME_VARS}}">
+  <style>
+    text { font-family: var(--font-body); fill: var(--ink); }
+    .title { font-family: var(--font-display); font-weight: 700; font-size: calc(4.2px * var(--font-scale, 1)); fill: var(--on-primary); letter-spacing: 0.05px; }
+    .body { font-size: calc(2.9px * var(--font-scale, 1)); }
+    .flavor { font-size: calc(2.7px * var(--font-scale, 1)); font-style: italic; fill: var(--ink-soft); }
+    .footer { font-size: calc(2.2px * var(--font-scale, 1)); letter-spacing: 0.125px; fill: var(--ink-soft); text-anchor: end; }
+    .level-num { font-family: var(--font-display); font-weight: 700; font-size: calc(4.6px * var(--font-scale, 1)); fill: var(--primary); text-anchor: middle; }
+    .stat-label { font-family: var(--font-display); font-weight: 700; font-size: calc(2.3px * var(--font-scale, 1)); letter-spacing: 0.2px; fill: var(--on-primary); }
+    .stat-value { font-family: var(--font-display); font-weight: 700; font-size: calc(3.6px * var(--font-scale, 1)); fill: var(--on-primary); text-anchor: end; }
+    .card-face { fill: var(--paper); stroke: var(--ink); stroke-width: 1.1; }
+    .frame { fill: none; stroke: var(--gold); stroke-width: .5; }
+    .art { fill: url(#night-sky); stroke: var(--ink); stroke-width: .55; }
+    .moon { fill: var(--gold); }
+    .moon-shade { fill: var(--primary); opacity: .25; }
+    .hill-back { fill: var(--primary-2); opacity: .5; }
+    .hill-front { fill: var(--primary); opacity: .35; }
+    .beast { fill: var(--ink); }
+    .antler { fill: none; stroke: var(--ink); stroke-width: .5; stroke-linecap: round; }
+    .eye { fill: var(--gold); }
+    .banner { fill: var(--primary); stroke: var(--gold); stroke-width: .45; }
+    .badge { fill: var(--gold); stroke: var(--ink); stroke-width: .35; }
+    .stat { fill: var(--primary-2); stroke: var(--gold); stroke-width: .35; }
+    .stat-chip { fill: var(--primary); }
+    .panel { fill: var(--paper); stroke: var(--ink-soft); stroke-width: .4; }
+    .divline { stroke: var(--ink-soft); stroke-width: .3; stroke-dasharray: 1 .8; }
+  </style>
+  <defs>
+    <linearGradient id="night-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--primary-2)"/>
+      <stop offset="55%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--paper)"/>
+    </linearGradient>
+  </defs>
+
+  <g id="card-face">
+    <rect class="card-face" x="1" y="1" width="86" height="61" rx="3"/>
+    <rect class="frame" x="2.8" y="2.8" width="82.4" height="57.4" rx="2"/>
+  </g>
+  <g id="art-slot" data-slot="art">
+    <rect class="art" x="4.5" y="4.5" width="79" height="26" rx="1.6"/>
+    <circle class="moon" cx="67" cy="14.5" r="5.6"/>
+    <circle class="moon-shade" cx="64.8" cy="13.2" r="4.6"/>
+    <path class="hill-back" d="M4.5 30.5 17 19.5 28 26 41 16 55 27 69 20 83.5 28 V30.5 Z"/>
+    <path class="hill-front" d="M4.5 30.5 20 24 33 28 47 22 62 30 76 24 83.5 27 V30.5 Z"/>
+    <g id="warden" transform="translate(43 21)">
+      <path class="beast" d="M-6.2 7.5 C-6.2 2.6 -3.2 -.4 0 -.4 S6.2 2.6 6.2 7.5 Z"/>
+      <circle class="beast" cx="0" cy="-3.8" r="3.2"/>
+      <path class="antler" d="M-2.4 -6.2 -4.8 -9.6 M-1.1 -6.9 -2 -10.6 M2.4 -6.2 4.8 -9.6 M1.1 -6.9 2 -10.6"/>
+      <circle class="eye" cx="-1.1" cy="-4.3" r=".5"/>
+      <circle class="eye" cx="1.1" cy="-4.3" r=".5"/>
+    </g>
+  </g>
+  <g id="level-badge" data-slot="icon">
+    <circle class="badge" cx="76.5" cy="10" r="5.2"/>
+    <text class="level-num" x="76.5" y="11.8">4</text>
+  </g>
+  <g id="title-band">
+    <rect class="banner" x="4.5" y="26" width="55" height="8" rx="1.6"/>
+    <text class="title" x="7" y="31.4">THE HOLLOW WARDEN</text>
+  </g>
+  <g id="stat-row">
+    <rect class="stat" x="4.5" y="37.5" width="24.5" height="6" rx="3"/>
+    <rect class="stat-chip" x="4.5" y="37.5" width="8.5" height="6" rx="3"/>
+    <text class="stat-label" x="6.4" y="41.4">HP</text>
+    <text class="stat-value" x="26.6" y="41.6">12</text>
+    <rect class="stat" x="31.25" y="37.5" width="24.5" height="6" rx="3"/>
+    <rect class="stat-chip" x="31.25" y="37.5" width="8.5" height="6" rx="3"/>
+    <text class="stat-label" x="33.15" y="41.4">ATK</text>
+    <text class="stat-value" x="53.35" y="41.6">4</text>
+    <rect class="stat" x="58" y="37.5" width="24.5" height="6" rx="3"/>
+    <rect class="stat-chip" x="58" y="37.5" width="8.5" height="6" rx="3"/>
+    <text class="stat-label" x="59.9" y="41.4">DEF</text>
+    <text class="stat-value" x="80.1" y="41.6">2</text>
+  </g>
+  <g id="text-box">
+    <rect class="panel" x="4.5" y="46.5" width="79" height="11.5" rx="1.4"/>
+    <text class="body" x="6.5" y="50.3">When the Warden takes damage, each hero</text>
+    <text class="body" x="6.5" y="54">loses 1 stamina unless they rolled 5+.</text>
+    <line class="divline" x1="6.5" y1="55.8" x2="81.5" y2="55.8"/>
+    <text class="flavor" x="6.5" y="58.7">"Nothing hollow ever dies once."</text>
+  </g>
+  <g id="footer">
+    <text class="footer" x="83.5" y="60.4">ENCOUNTER · 207</text>
+  </g>
+</svg>

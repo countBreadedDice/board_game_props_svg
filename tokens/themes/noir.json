@@ -10,6 +10,7 @@
     "--ink-soft": "#7d7e89",
     "--on-primary": "#eaeaf0",
     "--gold": "#b3162b",
+    "--font-scale": "0.84",
     "--font-display": "Georgia, 'Times New Roman', serif",
     "--font-body": "'Courier New', monospace"
   }

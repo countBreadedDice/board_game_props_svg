@@ -40,15 +40,34 @@ export class BgDie extends HTMLElement {
     if (this._pending) return this._pending;
     const v = value ?? Math.floor((game ? game.random() : Math.random()) * this._faces) + 1;
     const readout = this.querySelector('.bgp-readout');
-    if (readout) readout.hidden = true;
-    this.classList.remove('rolling');
+    const width = this.offsetWidth || 110;
+    if (readout) {
+      readout.hidden = false;
+      readout.classList.add('flicker');
+      readout.classList.toggle('long', String(v).length > 2);
+      readout.style.fontSize = `${Math.max(12, Math.min(28, Math.round(width * 0.24)))}px`;
+    }
+    this.classList.remove('rolling', 'landed');
     void this.offsetWidth; // force style flush so the animation restarts
     this.classList.add('rolling');
+    // cosmetic face flicker while tumbling; the final value is authoritative
+    const flick = readout && setInterval(() => {
+      readout.textContent = String(1 + Math.floor(Math.random() * this._faces));
+    }, 70);
     this._pending = new Promise((resolve) => {
       setTimeout(() => {
+        if (flick) clearInterval(flick);
         this.classList.remove('rolling');
+        this.classList.add('landed');
         const r2 = this.querySelector('.bgp-readout');
-        if (r2) { r2.textContent = String(v); r2.hidden = false; }
+        if (r2) {
+          r2.classList.remove('flicker');
+          r2.textContent = String(v);
+          r2.hidden = false;
+          r2.style.animation = 'none';
+          void r2.offsetWidth;
+          r2.style.animation = '';
+        }
         this.dispatchEvent(new CustomEvent('bg-roll', {
           bubbles: true, composed: true, detail: { faces: this._faces, value: v },
         }));

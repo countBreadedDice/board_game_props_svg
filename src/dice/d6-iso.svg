@@ -60,12 +60,12 @@
       <use class="pip" href="#pip" x="20.5" y="37"/>
     </g>
     <g id="pips-face3">
-      <use class="pip-lip" href="#pip" x="29.5" y="27.6"/>
-      <use class="pip-lip" href="#pip" x="34" y="25.6"/>
-      <use class="pip-lip" href="#pip" x="38.5" y="23.6"/>
-      <use class="pip" href="#pip" x="29.5" y="27"/>
-      <use class="pip" href="#pip" x="34" y="25"/>
-      <use class="pip" href="#pip" x="38.5" y="23"/>
+      <use class="pip-lip" href="#pip" x="29.5" y="28.6"/>
+      <use class="pip-lip" href="#pip" x="34" y="30.6"/>
+      <use class="pip-lip" href="#pip" x="38.5" y="32.6"/>
+      <use class="pip" href="#pip" x="29.5" y="28"/>
+      <use class="pip" href="#pip" x="34" y="30"/>
+      <use class="pip" href="#pip" x="38.5" y="32"/>
     </g>
 
     <!-- crisp outer rim over the soft body edge -->

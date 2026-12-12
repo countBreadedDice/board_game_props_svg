@@ -15,7 +15,7 @@ import { join, dirname, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadThemes, loadMaterials, themeVars } from './lib/theme.mjs'
 import { injectVars, namespaceIds, readMeta, optimize, svgoActive, scopeStyles, rescaleSvg } from './lib/svg.mjs'
-import { hexBoardSvg, squareBoardSvg, raceTrackSvg } from './lib/boards.mjs'
+import { hexBoardSvg, hexHiveSvg, circularBoardSvg, squareBoardSvg, raceTrackSvg } from './lib/boards.mjs'
 import { generateRegistry } from './registry.mjs'
 import { generateKit } from './kit.mjs'
 import { polyNetSvg } from './lib/polyhedra.mjs'
@@ -189,7 +189,9 @@ for (const key of ['d10', 'd20', 'd12']) {
 mkdirSync(join(DIST, 'svg', 'boards'), { recursive: true })
 const boardGenerators = [
   ['hex-grid-8x6', 'Hex Board 8x6', (tv) => hexBoardSvg(tv, { cols: 8, rows: 6, r: 5 })],
+  ['hex-hive-4', 'Hex Hive Board 4', (tv) => hexHiveSvg(tv, { n: 4, r: 5 })],
   ['square-grid-8x8', 'Square Grid 8x8', (tv) => squareBoardSvg(tv, { cols: 8, rows: 8, cell: 7 })],
+  ['circular-board-3x12', 'Circular Board 3x12', (tv) => circularBoardSvg(tv, { rings: 3, sectors: 12 })],
   ['race-track-28', 'Race Track 28', (tv) => raceTrackSvg(tv, { cells: 28, rx: 52, ry: 34, cell: 7 })],
 ]
 for (const [slug, title, gen] of boardGenerators) {

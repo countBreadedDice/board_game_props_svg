@@ -117,7 +117,9 @@ export async function optimize(markup) {
   if (svgoModule === null) return markup
   if (!svgoModule) {
     try {
-      ;({ default: svgoModule } = await import('svgo'))
+      const mod = await import('svgo')
+      // svgo 3 exposed a default export; svgo 4 exposes named exports only.
+      svgoModule = mod.default && mod.default.optimize ? mod.default : mod
     } catch {
       svgoModule = null
       return markup
@@ -139,7 +141,6 @@ const SVGO_CONFIG = {
           cleanupIds: false,
           minifyStyles: false,
           mergePaths: false,
-          removeViewBox: false,
           inlineStyles: false,
         },
       },

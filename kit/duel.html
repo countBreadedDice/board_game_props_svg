@@ -31,6 +31,7 @@
 </style>
 </head>
 <body>
+<div class="mosaic" data-mosaic aria-hidden="true"></div>
 <header>
   <h1>Ember Duel</h1>
   <span class="tag">Session kernel · rules-as-data · deterministic replay</span>
@@ -187,5 +188,6 @@
   if (location.search.indexOf('bots') >= 0) { document.getElementById('mode').value = 'bots'; mode = 'bots'; newMatch(); }
 })();
 </script>
+<script src="../kit/mosaic.js"></script>
 </body>
 </html>
